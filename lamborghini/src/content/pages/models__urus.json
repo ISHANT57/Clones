@@ -1,0 +1,219 @@
+{
+ "route": "/models/urus",
+ "kind": "pageModelFamily",
+ "title": "Lamborghini Urus- Technical Specifications, Pictures, Videos",
+ "description": "Lamborghini Urus is the first Super Sport Utility Vehicle in the world to merge the soul of a super sports car with the functionality of an SUV.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_gw/urus/2022/08_19_urus_perf/gate_urus_og.jpg",
+ "date": null,
+ "disclaimer": "<ul><li>Urus SE, Urus SE Performante: Combined energy consumption: 21,4 kWh/100 Km plus 5,71 l/100km; Combined CO2 emissions: 140 g/km; Combined CO2 efficiency class: E; Combined fuel consumption with discharged battery: 12,9 l/100km; CO2 class with discharged battery: G; Urus SE Performante: Under approval, not available for sale</li></ul>",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "MODELS",
+     "subtitle": "URUS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/hero1-desktop.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/hero1-mobile.png",
+       "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+       "w": 1440,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "type": "heroBannerSlide",
+     "title": "Models",
+     "subtitle": "Urus",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/hero2-desktop.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/hero2-mobile.png",
+       "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+       "w": 1440,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "type": "heroBannerSlide",
+     "title": "Models",
+     "subtitle": "Urus",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/hero3-desktop.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/hero3-mobile.png",
+       "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+       "w": 1440,
+       "h": 900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "text": "<p>Lamborghini Urus is the first Super Sport Utility Vehicle in the world, merging the soul of a super sports car with the practical functionality of an SUV. Powered by Lamborghini’s 4.0-liter twin turbo V8 engine and, in the case of Urus SE, a powerful electric motor, the Urus embodies a performance mindset that combines Fun-to-Drive with astounding vehicle capabilities. The design, performance, driving dynamics, and unbridled emotion flow effortlessly into this visionary realization of authentic Lamborghini DNA, revolutionizing an entire segment.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/Logo.png",
+     "mobile": null,
+     "alt": "",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "modelsChooser",
+   "title": "CHOOSE YOUR URUS",
+   "items": [
+    {
+     "type": "modelChooserObject",
+     "title": "Urus SE Performante",
+     "subtitle": "Configure your",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/Urus%20SE%20Performante-modelChooser-desktop_v2.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/Urus%20SE%20Performante-modelChooser-mobile_v2.png",
+       "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+       "w": 3240,
+       "h": 1230
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24727-2027",
+       "external": true,
+       "style": "accent"
+      },
+      {
+       "label": "Explore the model",
+       "href": "/models/urus/urus-se-performante",
+       "external": false,
+       "style": "secondary"
+      }
+     ]
+    },
+    {
+     "type": "modelChooserObject",
+     "title": "Urus SE",
+     "subtitle": "Discover",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/UrusSE.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/UrusSE-mobile_0.png",
+       "alt": "",
+       "w": 2430,
+       "h": 923
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24717-2027",
+       "external": true,
+       "style": "accent"
+      },
+      {
+       "label": "Explore the model",
+       "href": "/models/urus/urus-se",
+       "external": false,
+       "style": "secondary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "DESIGN",
+   "text": "<p>A declaration of freedom, Urus enables you to discover any terrain, from track to sand, ice, gravel or rocks. It is the absolute all-round super sports car and more. It allows you to explore new paths and new ways to express yourself—to accept challenges confidently and to live life to the fullest. You are not afraid to go far: this is what you aspire to. Unlock any road, unlock your personality.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/Design.png",
+     "mobile": null,
+     "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+     "w": 800,
+     "h": 800
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/gallery1-desktop.png",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/gallery1-mobile.png",
+     "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+     "w": 1440,
+     "h": 823
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/gallery2-desktop.png",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/gallery2-mobile.png",
+     "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+     "w": 1440,
+     "h": 823
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/gallery4-desktop.png",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/gallery4-mobile.png",
+     "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+     "w": 1440,
+     "h": 823
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/gallery5-desktop.png",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/gallery5-mobile.png",
+     "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+     "w": 1440,
+     "h": 823
+    }
+   ]
+  },
+  {
+   "type": "smartTitle",
+   "title": "Discover more about Lamborghini"
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Pre-owned",
+     "subtitle": "Your Next Lamborghini",
+     "href": "/models/pre-owned",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/crosslink-preowned-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/crosslink-preowned-mobile.jpg",
+       "alt": "Lamborghini Urus - Technical Specifications, Pictures, Videos",
+       "w": 972,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Ad personam",
+     "subtitle": "MAKE IT UNIQUE MAKE IT YOURS",
+     "href": "https://www.lamborghini.com/en-en/customization",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/crosslink-adpersonam-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/crosslink-adpersonam-mobile.jpg",
+       "alt": "",
+       "w": 972,
+       "h": 900
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

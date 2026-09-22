@@ -1,0 +1,302 @@
+{
+ "route": "/models/concept/asterion",
+ "kind": "pageModelDetail",
+ "title": "Lamborghini Asterion | Lamborghini.com",
+ "description": "Lamborghini concept cars: technical specifications for the Lamborghini Asterion. Pictures, features, and performance of this Lamborghini concept car",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/concept/asterion/header/header_Asterion.jpg",
+ "date": null,
+ "disclaimer": "The vehicle shown is a concept car that is not available as a production vehicle",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "specs": [
+    {
+     "k": "POWER (CV) / POWER (KW)",
+     "v": "< p > 6 1 0   C V   ( 4 4 9   k W ) < / p >"
+    },
+    {
+     "k": "MAX. SPEED",
+     "v": "< p > 3 2 0   k m / h < / p >"
+    },
+    {
+     "k": "0-100 km/h",
+     "v": "< p > 3 , 0   s < / p >"
+    }
+   ],
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "Concept car",
+     "subtitle": "Asterion",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/hero/hero1-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/hero/hero1-mobile.jpg",
+       "alt": "Lamborghini Asterion | Lamborghini.com",
+       "w": 2160,
+       "h": 1350
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "valuesBanner",
+   "items": [
+    {
+     "type": "valuesBannerObject",
+     "title": "Max power",
+     "value": "449",
+     "unit": "kW"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "Max speed",
+     "value": "320",
+     "unit": "km/h"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "0-100 km/h",
+     "value": "3.0",
+     "unit": "s"
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Drivability",
+   "text": "<p>The Lamborghini Asterion is a unique vehicle, exploring unchartered territories with its curvy and sensual design. The luxury and the elegance are at the heart of the Asterion driving experience, as demonstrated by the use of special materials such as aluminium, forged carbon fiber and titanium.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/img_txt/Img1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Asterion | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Design",
+   "text": "<p>The Asterion carries with it the stylistic features and the advanced engineering solutions that characterize Lamborghini, complementing them with an innovative hybrid technology: for the Asterion, Lamborghini has chosen Plug-in Hybrid (PHEV) technology. Thanks to this solution, the Asterion can nimbly handle urban driving under electric power only, yet those looking for excitement can also enjoy the unique driving experience of a Lamborghini with a powerful aspirated engine. </p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/img_txt/Img2.jpg",
+     "mobile": null,
+     "alt": "",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "technicalSpecification",
+   "items": [
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TECHNICAL SPECIFICATIONS",
+     "specs": [
+      {
+       "k": "DISPLACEMENT",
+       "v": "5,204 cm³ (317.6 cu.in.)"
+      },
+      {
+       "k": "MAX. POWER",
+       "v": "610 CV (449 kW) @ 8,250 RPM"
+      },
+      {
+       "k": "MAX. SPEED",
+       "v": "320 km/h (199 mph)"
+      },
+      {
+       "k": "ACCELERATION 0-100 KM/H (0-62 MPH)",
+       "v": "3,0 s"
+      },
+      {
+       "k": "TRANSMISSION",
+       "v": "4 wheel drive system, front wheels driven by electric motors"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "CONSUMPTION",
+     "specs": [
+      {
+       "k": "Combined consumption",
+       "v": "4,1 l/100 km"
+      },
+      {
+       "k": "CO2 emission",
+       "v": "98 g/km"
+      },
+      {
+       "k": "EMISSION LAW",
+       "v": "Reg. (EC) No. 715/2007"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "ENGINE",
+     "specs": [
+      {
+       "k": "Type",
+       "v": "Plug-in hybrid (PHEV): V10 aspirated engine 90° with selective IDS (Iniezione Diretta Stratificata) + 3 electric motors"
+      },
+      {
+       "k": "Displacement",
+       "v": "5,204 cm³ (317.6 cu.in.) - internal combustion engine"
+      },
+      {
+       "k": "Bore x stroke",
+       "v": "84.5 mm x 92.8 mm"
+      },
+      {
+       "k": "Battery",
+       "v": "Lithium (placed under the center console)"
+      },
+      {
+       "k": "Compression ratio",
+       "v": "12.7 : 1 - internal combustion engine"
+      },
+      {
+       "k": "MAXIMUM POWER",
+       "v": "610 CV (449 kW) @ 8,250 RPM - internal combustion engine"
+      },
+      {
+       "k": "Maximum power",
+       "v": "300 CV (221 kW) - electric engines"
+      },
+      {
+       "k": "Total maximum power",
+       "v": "910 CV (669 kW)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TRANSMISSION",
+     "specs": [
+      {
+       "k": "Type of transmission",
+       "v": "4 wheel drive system, front wheels driven by electric motors"
+      },
+      {
+       "k": "Gearbox",
+       "v": "Lamborghini Doppia Frizione (LDF) 7-speeds dual clutch gearbox"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "PERFORMANCE",
+     "specs": [
+      {
+       "k": "Top speed",
+       "v": "320 km/h (199 mph)"
+      },
+      {
+       "k": "Acceleration 0-100 km/h (0-62 mph)",
+       "v": "3,0 s"
+      },
+      {
+       "k": "Pure electric range",
+       "v": "50 km"
+      },
+      {
+       "k": "Top speed in electric mode",
+       "v": "125 km/h (78 mph)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BODY AND CHASSIS",
+     "specs": [
+      {
+       "k": "Frame",
+       "v": "Carbon fiber monocoque with Aluminium front and rear frames"
+      },
+      {
+       "k": "Body",
+       "v": "Lightweight body in aluminium and carbon fiber"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "WHEELS",
+     "specs": [
+      {
+       "k": "Front wheels",
+       "v": "20\" with carbon fiber elements"
+      },
+      {
+       "k": "Rear wheels",
+       "v": "21\" with carbon fiber elements"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BRAKING SYSTEM",
+     "specs": [
+      {
+       "k": "Brake",
+       "v": "Carbo-ceramic brake discs, internally ventilated and cross-drilled"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/gallery/gallery1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/gallery/gallery1-mobile.jpg",
+     "alt": "Lamborghini Asterion | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/gallery/gallery2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/gallery/gallery2-mobile.jpg",
+     "alt": "Lamborghini Asterion | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/gallery/gallery3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/gallery/gallery3-mobile.jpg",
+     "alt": "Lamborghini Asterion | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Company",
+     "subtitle": "Automobili Lamborghini",
+     "href": "https://www.lamborghini.com/en-en/company-old",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/asterion/cross/company.png",
+       "mobile": null,
+       "alt": "Lamborghini Asterion | Lamborghini.com",
+       "w": 2880,
+       "h": 1921
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

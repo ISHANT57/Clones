@@ -1,0 +1,133 @@
+{
+ "route": "/news/lamborghini-appoints-francesco-milicia-marketing-director",
+ "kind": "pageNews",
+ "title": "Lamborghini appoints Francesco Milicia as Marketing Director",
+ "description": "Milicia will lead the brand’s global marketing strategy, further strengthening its positioning",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_23_milicia/cover.jpg",
+ "date": "23 July 2026",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Lamborghini appoints Francesco Milicia as Marketing Director",
+   "text": "Milicia will lead the brand’s global marketing strategy, further strengthening its positioning",
+   "label": "NEWS",
+   "date": "23 July 2026",
+   "variant": "normal",
+   "tags": [
+    "People"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_23_milicia/cover.jpg",
+     "mobile": null,
+     "alt": "Lamborghini appoints Francesco Milicia as Marketing Director",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Automobili Lamborghini announces the appointment of Francesco Milicia as Marketing Director, following Christian Mastro's transition to his new role as CEO of Automobili Lamborghini America. Effective 1 September 2026, Milicia will lead the brand's global marketing strategy, contributing to the consolidation of its positioning across international markets.<br><br>Francesco Milicia joins Automobili Lamborghini with significant international experience gained in the automotive sector, particularly within Ducati, a company within the Volkswagen Group. During his career he has led business development, commercial growth, digital transformation and organisational change initiatives across global markets. He also lived and worked in Asia for several years, developing a deep understanding of the dynamics and cultures of international markets.<br><br><em>\"We welcome Francesco Milicia to Lamborghini as Marketing Director,\"</em> said Federico Foschini, Chief Marketing &amp; Sales Officer of Automobili Lamborghini. <em>\"His managerial experience, gained in an environment of excellence such as Ducati, combined with the international vision and strategic expertise he has developed throughout his career, will make a valuable contribution to the further strengthening of the brand's positioning and to supporting the development of our global marketing strategy.\"</em></p>"
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Holding a degree in Mechanical Engineering from the University of Bologna and a Master of Business Administration, Francesco Milicia completed his executive education across Europe and China at INSEAD, CEIBS and the London Business School.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_23_milicia/corpo.jpg",
+     "mobile": null,
+     "alt": "Lamborghini appoints Francesco Milicia as Marketing Director",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>After beginning his professional career at Ducati in the Operations area, from 2005 to 2012 he gained significant international experience holding various managerial positions in China within a multinational group. At the end of 2012, he returned to Ducati as Managing Director of Ducati Motor Thailand, where he led the implementation of a cutting-edge vertical production process. Returning to Italy in 2015, he joined the Ducati Board of Management as Purchasing Director, before taking on global responsibility for Sales and After Sales activities in 2018.<br><br><em>\"Joining Automobili Lamborghini is an honour and a privilege,\"</em> said Francesco Milicia. <em>\"I have always admired the brand and I am thrilled to contribute to the journey of a company that inspires people around the world through innovation, audacity and uncompromising excellence. I look forward to working alongside the Lamborghini team, learning from their experience and contributing together to writing the next chapter of the brand's growth and success.\"</em><br><br>In his role as Marketing Director, Francesco Milicia will contribute to translating the vision and values of Automobili Lamborghini into marketing strategies capable of enhancing its uniqueness, its constant capacity for innovation, and the distinctive connection the brand creates with customers and enthusiasts around the world.</p>"
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "People"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "People"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "People"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

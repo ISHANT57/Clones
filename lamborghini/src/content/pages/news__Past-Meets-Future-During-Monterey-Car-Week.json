@@ -1,0 +1,244 @@
+{
+ "route": "/news/Past-Meets-Future-During-Monterey-Car-Week",
+ "kind": "pageNews",
+ "title": "Past Meets Future During Monterey Car Week",
+ "description": "Record-breaking gathering of 43 Miuras honors the model’s 60th anniversary as the brand showcases the ultimate in Lamborghini performance",
+ "ogImage": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/cover.jpg",
+ "date": "17 August 2026",
+ "disclaimer": "The vehicle is not yet offered for sale and is therefore not subject to Directive 1999/94/EC. The fuel consumption and emissions data is in the type approval stage",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Past Meets Future During Monterey Car Week",
+   "text": "Record-breaking gathering of 43 Miuras honors the model’s 60th anniversary as the brand showcases the ultimate in Lamborghini performance",
+   "label": "NEWS",
+   "date": "17 August 2026",
+   "variant": "normal",
+   "tags": [
+    "Events",
+    "Corporate"
+   ],
+   "images": [
+    {
+     "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/cover.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 2880,
+     "h": 1800
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>During Monterey Car Week 2026, Automobili Lamborghini celebrated both its rich heritage and its future, bringing together iconic models, groundbreaking innovation and Italian craftsmanship across a series of exclusive experiences. On the 3rd fairway at the Pebble Beach Concours d'Elegance, Lamborghini commemorated the 60th anniversary of the legendary Miura - the world’s first supercar - with an unprecedented gathering of 43 Lamborghini Miuras, the largest assembly of Miuras ever brought together anywhere in the world. The historic display paid tribute to the car that forever changed automotive history, establishing the architecture of the modern super sports car and setting the foundation for generations of Lamborghini V12 icons. </p><p><br>Fittingly, the milestone celebration took place on the heels of the global debut of the new Revuelto SV and the U.S. debut of the Urus SE Performante at The Quail, A Motorsports Gathering, underscoring Lamborghini's continued commitment to pushing the boundaries of performance and innovation six decades after the Miura's introduction. The Miura display was anchored by the newly unveiled Revuelto Miura 60° Homage, an exclusive series of just 99 examples created to honor the 60th anniversary of the model that defined an entirely new segment of automotive excellence.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/1.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/10.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/7.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Throughout the weekend, Lamborghini welcomed clients, collectors and guests to the exclusive Lamborghini Villa, where the brand showcased the next chapter in its evolution. At the heart of the Villa was the recently unveiled Revuelto SV, the latest expression of Lamborghini's legendary Super Veloce lineage. Alongside the Revuelto SV, guests experienced Lamborghini's complete hybridized lineup, including the Temerario, Lamborghini's High Performance Electrified Vehicle powered by a twin-turbo V8 hybrid powertrain, and the new Urus SE Performante, the fastest and most powerful Super SUV in the world. </p><p><br>The Lamborghini Ad Personam program once again invited guests to explore the nearly limitless possibilities of Lamborghini personalization through an interactive display of exterior paint samples, leather samples, rims, brake calipers and interior materials. The immersive experience demonstrates the craftsmanship and individuality that define every customized Lamborghini.</p><p><br>Reflecting Lamborghini's commitment to delivering extraordinary experiences beyond the automotive world, the Lamborghini Villa brought together a distinguished collection of luxury partners united by a shared passion for Italian craftsmanship, innovation and uncompromising performance. Guests discovered the artistry of Xerjoff through an exclusive fragrance experience and masterclass, celebrating the U.S. debut of Lamborghini x Xerjoff Blends collection featuring Avanguardia, Fierezza and Perseveranza. </p><p>The collaboration reflects a shared belief that design is an expression of character and identity. Roger Dubuis showcased its avant-garde timepieces, while Sonus faber, the renowned Italian artisan of handcrafted loudspeakers, showcased its signature acoustic artistry throughout the Villa, with its audio systems also featured in the Lamborghini Revuelto and Temerario. Elevating the hospitality experience, private aviation leader Wheels Up hosted a bespoke cocktail bar, offering attendees a taste of the brand's Wheels Down programming. Returning for a second consecutive year, the experience featured Wheels Up ambassador Tyler Zielinski's signature tiny cocktails, reflecting the brand's continued investment in creating thoughtful, hospitality-driven experiences that extend beyond the inflight journey.<br> </p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/wheel.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/22.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/roger.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Lamborghini's presence extended across the Pebble Beach Concours d'Elegance, where the Revuelto SV was featured on the prestigious Concept Lawn among the world's most anticipated automotive debuts, reinforcing the brand's vision for the future of high-performance mobility.</p><p><br>Continuing an established tradition, Stephan Winkelmann, Chairman and Chief Executive Officer of Automobili Lamborghini, and Mitja Borkert, Director of Design, returned as Honorary Judges for the Pebble Beach Concours d'Elegance. Their participation reflects Lamborghini's enduring commitment to automotive excellence and design. Together, the record-breaking gathering of 43 Miuras and the public debut of the Revuelto SV embodied Lamborghini's unique ability to honor six decades of innovation while continuing to define the future of the super sports car.<br> </p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/9.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/19.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/8.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/g.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/g4.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/g2.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/g9.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/g10.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/g6.jpg",
+     "mobile": null,
+     "alt": "Past Meets Future During Monterey Car Week",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "Corporate"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "Corporate"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "Corporate"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

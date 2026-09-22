@@ -1,0 +1,872 @@
+{
+ "route": "/models",
+ "kind": "pageModels",
+ "title": "Lamborghini Models",
+ "description": "All the new Lamborghini models: choose your new Lamborghini",
+ "ogImage": "/mirror/sites/it-en/files/DAM/lamborghini/facelift_2019/models_gw/2025/hero.jpg",
+ "date": null,
+ "disclaimer": "<ul><li>Aventador LP 780-4 Ultimae Roadster, Countach LPI 800-4: Combined energy consumption: 19,5-18 l/100km; Combined CO2 emissions: 442-440 g/km; Combined CO2 efficiency class: G</li><li>Fenomeno: Fenomeno: Under approval, not available for sale</li><li>Huracán Evo Spyder, Huracán Tecnica: Combined energy consumption: 14,9-14,5 l/100km; Combined CO2 emissions: 338-328 g/km; Combined CO2 efficiency class: G</li><li>Huracán STO: Combined energy consumption: 13,85 l/100km; Combined CO2 emissions: 331 g/km; Combined CO2 efficiency class: G</li><li>Revuelto: Combined energy consumption: 4,7 kWh/100 Km plus 15 l/100km; Combined CO2 emissions: 350 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 17,9 l/100km; CO2 class with discharged battery: G; Revuelto SV: Under approval, not available for sale</li><li>Temerario: Combined energy consumption: 6,4 kWh/100 Km plus 11,2 l/100km; Combined CO2 emissions: 272 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 14 l/100km; CO2 class with discharged battery: G</li><li>Urus SE: Combined energy consumption: 21,4 kWh/100 Km plus 5,71 l/100km; Combined CO2 emissions: 140 g/km; Combined CO2 efficiency class: E; Combined fuel consumption with discharged battery: 12,9 l/100km; CO2 class with discharged battery: G</li></ul>",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "Lamborghini",
+     "subtitle": "Models",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/hero/08_14/cover_models.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/hero/08_14/cover_models_m.jpg",
+       "alt": "Lamborghini Models",
+       "w": 2880,
+       "h": 1800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "wrapperWithTabs",
+   "items": [
+    {
+     "type": "wrapperWithTabsObject",
+     "title": "Range",
+     "items": [
+      {
+       "type": "familiesGallery",
+       "items": [
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Revuelto",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/revuelto_center_desktop_dark.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/revuelto_center_mobile_dark.svg",
+           "alt": "Lamborghini models",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Explore the models",
+           "href": "/models/revuelto-models",
+           "external": false,
+           "style": "accent"
+          },
+          {
+           "label": "Start configuration",
+           "href": "https://configurator.lamborghini.com/configurator/model/32006-20111/MBV-21717-2027",
+           "external": true,
+           "style": "tertiary"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Revuelto SV",
+           "subtitle": "The quantum of driving",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/Revuelto%20PM-familyChooser.png",
+             "mobile": null,
+             "alt": "Revuelto SV",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the models",
+             "href": "/models/revuelto-models",
+             "external": false,
+             "style": "accent"
+            },
+            {
+             "label": "Start configuration",
+             "href": "https://configurator.lamborghini.com/configurator/model/32006-20111/MBV-21717-2027",
+             "external": true,
+             "style": "tertiary"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Urus",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/urus_center_desktop_dark.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/urus_center_mobile_dark.svg",
+           "alt": "Lamborghini Models",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Explore the models",
+           "href": "/models/urus",
+           "external": false,
+           "style": "accent"
+          },
+          {
+           "label": "Start configuration",
+           "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24727-2027",
+           "external": true,
+           "style": "tertiary"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Urus",
+           "subtitle": "Urus at its peak",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/2026/Urus%20SE%20Performante-familyChooser_v3.png",
+             "mobile": null,
+             "alt": "Lamborghini Models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the models",
+             "href": "/models/urus",
+             "external": false,
+             "style": "accent"
+            },
+            {
+             "label": "Start configuration",
+             "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24727-2027",
+             "external": true,
+             "style": "tertiary"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Temerario",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/temerario_center_desktop_dark.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/temerario_center_mobile_dark.svg",
+           "alt": "Lamborghini models",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Explore the model",
+           "href": "/models/temerario",
+           "external": false,
+           "style": "accent"
+          },
+          {
+           "label": "Start configuration",
+           "href": "https://configurator.lamborghini.com/configurator/model/32007-20111/MBV-20007-2027",
+           "external": true,
+           "style": "tertiary"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Temerario",
+           "subtitle": "You can't hide who you are",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/models/temerario/familyChooser-Temerario_0.png",
+             "mobile": null,
+             "alt": "",
+             "w": 1350,
+             "h": 390
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "/models/temerario",
+             "external": false,
+             "style": "accent"
+            },
+            {
+             "label": "Start configuration",
+             "href": "https://configurator.lamborghini.com/configurator/model/32007-20111/MBV-20007-2027",
+             "external": true,
+             "style": "tertiary"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "wrapperWithTabsObject",
+     "title": "Few-off",
+     "items": [
+      {
+       "type": "familiesGallery",
+       "items": [
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Fenomeno",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/fenomeno/fenomeno_center_dark.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/fenomeno/fenomeno_center_dark_m.svg",
+           "alt": "Lamborghini models",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Fenomeno Roadster",
+           "href": "/models/few-off/fenomeno-roadster",
+           "external": false,
+           "style": "accent"
+          },
+          {
+           "label": "Fenomeno",
+           "href": "/models/few-off/fenomeno",
+           "external": false,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Fenomeno roadster",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-Fenomeno%20Roadster.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "/models/few-off/fenomeno-roadster",
+             "external": false,
+             "style": "accent"
+            }
+           ]
+          },
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Fenomeno",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-Fenomeno.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "/models/few-off/fenomeno",
+             "external": false,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Countach LPI 800-4",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/countach_center_desktop_dark.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/countach_left_mobile_dark.svg",
+           "alt": "Lamborghini Models",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Countach LPI 800-4",
+           "href": "/models/few-off/countach-lpi-800-4",
+           "external": false,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Countach LPI 800-4",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-Countach.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "/models/few-off/countach-lpi-800-4",
+             "external": false,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Sián FKP 37",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/LOGHI%20MODELLI/Model%3DSian%2C%20Align%3DCenter%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/LOGHI%20MODELLI/Model%3DSian%2C%20Align%3DCenter%2C%20Size%3DMobile%2C%20Mode%3DDark.svg",
+           "alt": "Sián FKP 37",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Sián Roadster",
+           "href": "/models/few-off/sian-roadster",
+           "external": false,
+           "style": "accent"
+          },
+          {
+           "label": "Sián FKP 37",
+           "href": "/models/few-off/sian-fkp-37",
+           "external": false,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Sián Roadster",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-Sian%20Roadster.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "/models/few-off/sian-roadster",
+             "external": false,
+             "style": "accent"
+            }
+           ]
+          },
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Sián Fkp 37",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-Sian.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "/models/few-off/sian-fkp-37",
+             "external": false,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Sesto Elemento",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/sesto_elemento/Model%3DSesto%20Elemento%2C%20Alignment%3DCenter%2C%20Breakpoint%3DDesktop_0.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/sesto_elemento/Model%3DSesto%20Elemento%2C%20Alignment%3DCenter%2C%20Breakpoint%3DMobile_0.svg",
+           "alt": "Lamborghini Models",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Sesto Elemento",
+           "href": "https://www.lamborghini.com/en-en/history/few-off/sesto-elemento",
+           "external": true,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Sesto Elemento",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-Sesto%20Elemento.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "https://www.lamborghini.com/en-en/history/few-off/sesto-elemento",
+             "external": true,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Centenario",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/centenario/Model%3DCentenario%2C%20Alignment%3DCenter%2C%20Breakpoint%3DDesktop_0.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/centenario/Model%3DCentenario%2C%20Alignment%3DLeft%2C%20Breakpoint%3DMobile_0.svg",
+           "alt": "Lamborghini Models",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Centenario Roadster",
+           "href": "https://www.lamborghini.com/en-en/history/few-off/centenario-roadster",
+           "external": true,
+           "style": "accent"
+          },
+          {
+           "label": "Centenario",
+           "href": "https://www.lamborghini.com/en-en/history/few-off/centenario",
+           "external": true,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Centenario Roadster",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-CentenarioRoadster.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "https://www.lamborghini.com/en-en/history/few-off/centenario-roadster",
+             "external": true,
+             "style": "accent"
+            }
+           ]
+          },
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Centenario",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-Centenario.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "https://www.lamborghini.com/en-en/history/few-off/centenario",
+             "external": true,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Veneno",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/veneno/Model%3DVeneno%2C%20Alignment%3DCenter%2C%20Breakpoint%3DDesktop_0.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/veneno/Model%3DVeneno%2C%20Alignment%3DLeft%2C%20Breakpoint%3DMobile_0.svg",
+           "alt": "Lamborghini Models",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Veneno Roadster",
+           "href": "https://www.lamborghini.com/en-en/history/few-off/veneno-roadster",
+           "external": true,
+           "style": "accent"
+          },
+          {
+           "label": "Veneno",
+           "href": "https://www.lamborghini.com/en-en/history/few-off/veneno",
+           "external": true,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Veneno Roadster",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-VenenoRoadster.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "https://www.lamborghini.com/en-en/history/few-off/veneno-roadster",
+             "external": true,
+             "style": "accent"
+            }
+           ]
+          },
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Veneno",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-Veneno.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "https://www.lamborghini.com/en-en/history/few-off/veneno",
+             "external": true,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Reventón",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/reventon/Model%3DReventon%2C%20Alignment%3DCenter%2C%20Breakpoint%3DDesktop_0.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/reventon/Model%3DReventon%2C%20Alignment%3DLeft%2C%20Breakpoint%3DMobile_0.svg",
+           "alt": "Lamborghini Models",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Reventón Roadster",
+           "href": "https://www.lamborghini.com/en-en/history/few-off/reventon-roadster",
+           "external": true,
+           "style": "accent"
+          },
+          {
+           "label": "Reventón",
+           "href": "https://www.lamborghini.com/en-en/history/few-off/reventon",
+           "external": true,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Reventón Roadster",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-ReventonRoadster.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "https://www.lamborghini.com/en-en/history/few-off/reventon-roadster",
+             "external": true,
+             "style": "accent"
+            }
+           ]
+          },
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Reventón",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_few-off/familyChooser-Reventon.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1800,
+             "h": 520
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "https://www.lamborghini.com/en-en/history/few-off/reventon",
+             "external": true,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "wrapperWithTabsObject",
+     "title": "Concept",
+     "items": [
+      {
+       "type": "familiesGallery",
+       "items": [
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Terzo millennio",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/LOGHI%20MODELLI/Model%3DTerzo%20Millennio%2C%20Align%3DCenter%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/LOGHI%20MODELLI/Model%3DTerzo%20Millennio%2C%20Align%3DCenter%2C%20Size%3DMobile%2C%20Mode%3DDark.svg",
+           "alt": "Terzo Millennio",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Explore the model",
+           "href": "/models/concept/terzo-millennio",
+           "external": false,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Terzo millennio",
+           "subtitle": "CONCEPT CAR",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/familyChooser-Terzo%20Millennio.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1350,
+             "h": 390
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "/models/concept/terzo-millennio",
+             "external": false,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Asterion",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/LOGHI%20MODELLI/Model%3DAsterion%2C%20Align%3DCenter%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/LOGHI%20MODELLI/Model%3DAsterion%2C%20Align%3DCenter%2C%20Size%3DMobile%2C%20Mode%3DDark.svg",
+           "alt": "Asterion",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Explore the model",
+           "href": "/models/concept/asterion",
+           "external": false,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Asterion",
+           "subtitle": "CONCEPT CAR",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/familyChooser-Asterion.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1350,
+             "h": 390
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "/models/concept/asterion",
+             "external": false,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "familiesGalleryFamilyObject",
+         "title": "Estoque",
+         "images": [
+          {
+           "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/LOGHI%20MODELLI/Model%3DEstoque%2C%20Align%3DCenter%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+           "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/LOGHI%20MODELLI/Model%3DEstoque%2C%20Align%3DCenter%2C%20Size%3DMobile%2C%20Mode%3DDark.svg",
+           "alt": "Estoque",
+           "w": null,
+           "h": null
+          }
+         ],
+         "ctas": [
+          {
+           "label": "Explore the model",
+           "href": "/models/concept/estoque",
+           "external": false,
+           "style": "accent"
+          }
+         ],
+         "items": [
+          {
+           "type": "familiesGalleryModelObject",
+           "title": "Estoque",
+           "subtitle": "CONCEPT CAR",
+           "images": [
+            {
+             "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/familyChooser-Estoque.png",
+             "mobile": null,
+             "alt": "Lamborghini models",
+             "w": 1350,
+             "h": 390
+            }
+           ],
+           "ctas": [
+            {
+             "label": "Explore the model",
+             "href": "/models/concept/estoque",
+             "external": false,
+             "style": "accent"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Masterpieces",
+     "subtitle": "Lamborghini",
+     "href": "https://www.lamborghini.com/en-en/history",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/refresh_11_27/banner.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/refresh_11_27/banner_m.jpg",
+       "alt": "Lamborghini Models",
+       "w": 1980,
+       "h": 900
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Company",
+     "subtitle": "Automobili Lamborghini",
+     "href": "https://www.lamborghini.com/en-en/company-old",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/crosslink-company-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/crosslink-company-mobile.jpg",
+       "alt": "Lamborghini models",
+       "w": 972,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Ad personam",
+     "subtitle": "Make it unique make it yours",
+     "href": "https://www.lamborghini.com/en-en/customization",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/crosslink-adpersonam-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/crosslink-adpersonam-mobile.jpg",
+       "alt": "Lamborghini models",
+       "w": 972,
+       "h": 900
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

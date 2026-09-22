@@ -1,0 +1,998 @@
+{
+ "route": "/models/urus/urus-se-performante",
+ "kind": "pageModelDetail",
+ "title": "Lamborghini Urus SE Performante | Lamborghini.com",
+ "description": "Urus SE Performante redefines the standards of the plug-in hybrid Super SUV with 812 CV of power.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/URUS_SE_PERFORMANTE.jpg",
+ "date": null,
+ "disclaimer": "The vehicle is not yet offered for sale and is therefore not subject to Directive 1999/94/EC. The fuel consumption and emissions data is in the type approval stage",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "variant": "right",
+     "title": "Urus at its peak",
+     "subtitle": "URUS SE PERFORMANTE",
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24727-2027",
+       "external": true,
+       "style": "primary"
+      }
+     ],
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/URUS_SE_PERFORMANTE.jpg",
+       "mobile": null,
+       "alt": "URUS SE PERFORMANTE",
+       "w": 1200,
+       "h": 630
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "text": "Urus SE Performante redefines the standards of the plug-in hybrid Super SUV with 812 CV of power. Advanced aerodynamic efficiency and driving dynamics combine to deliver absolute precision, made possible by an innovative suspension system.",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/urus/urus_se_performante/Model%3DUrus%20SE%20Performante%2C%20Alignment%3DCenter%2C%20Breakpoint%3DDesktop-dark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/urus/urus_se_performante/Model%3DUrus%20SE%20Performante%2C%20Alignment%3DCenter%2C%20Breakpoint%3DMobile-dark.svg",
+    "alt": "Urus SE Performante | Lamborghini.com",
+    "w": null,
+    "h": null
+   }
+  },
+  {
+   "type": "valuesBanner",
+   "items": [
+    {
+     "type": "valuesBannerObject",
+     "title": "Max power (combined ICE+EE)",
+     "value": "597",
+     "unit": "kW"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "Max speed",
+     "value": "312",
+     "unit": "km/h"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "0-100 km/h",
+     "value": "3.3",
+     "unit": "s"
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Carbon front hood",
+     "text": "The carbon fiber hood blends aesthetics with engineering to enhance the car's supersport soul. Large air intakes give the front end a bold, sleek appearance while serving an essential aerodynamic function.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/UrusSE-Performante_02-Exterior-H_Card-Cofano-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/UrusSE-Performante_02-Exterior-V_Card-Cofano-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Front bumper",
+     "text": "The new front bumper, meticulously designed to optimize airflow both along the sides and under the body, helps improve fuel economy and overall efficiency, refining dynamic responsiveness and styling of the new Urus SE Performante.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/UrusSE-Performante_02-Exterior-H_Card-ParaurtiAnteriore-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/UrusSE-Performante_02-Exterior-V_Card-ParaurtiAnteriore-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Rear bumper",
+     "text": "The adoption of carbon fiber for the rear bumper makes the rear end lighter and better performing. Working in synergy with the two rear spoilers, the bumper also contributes to increasing aerodynamic efficiency and brake system cooling.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/06_07_refresh/UrusSE-Performante_02-Exterior-H_Card-ParaurtiRear-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/06_07_refresh/UrusSE-Performante_02-Exterior-V_Card-ParaurtiRear-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Wheel arches",
+     "text": "The side panel evolves with carbon fiber wheel arches, a technical intervention aimed at minimizing overall weight. Reducing peripheral weight is essential to refine cornering and overall dynamics, combining bold looks with unrivaled performance.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/06_07_refresh/UrusSE-Performante_02-Exterior-H_Card-Passaruota-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/06_07_refresh/UrusSE-Performante_02-Exterior-V_Card-Passaruota-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Spoiler",
+     "text": "Flow balance is achieved with the carbon double spoiler, where the upper and lower wings act in harmony. This coordinated system maximizes rear downforce, giving the car high stability that allows it to dominate even the highest speeds.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/UrusSE-Performante_02-Exterior-H_Card-Spoiler-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/exterior/UrusSE-Performante_02-Exterior-V_Card-Spoiler-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/1d.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/1m.jpg",
+     "alt": "Lamborghini Urus SE Performante | Lamborghini.com",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/2d.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/2m.jpg",
+     "alt": "Lamborghini Urus SE Performante | Lamborghini.com",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/3d.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/3m.jpg",
+     "alt": "Lamborghini Urus SE Performante | Lamborghini.com",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/4d.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/4m.jpg",
+     "alt": "Lamborghini Urus SE Performante | Lamborghini.com",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/5d.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus/urus_perf/gallery/04_09_26/5m.jpg",
+     "alt": "Lamborghini Urus SE Performante | Lamborghini.com",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Aerodynamics",
+   "text": "Flow engineering harmonizes downforce and cooling, reducing drag and ensuring mathematical stability as well as optimal dynamic balance.",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Downforce",
+     "text": "Front downforce is, at the same rear load, 22% higher than the previous Urus Performante model, thus ensuring absolute stability. The synergy between the splitter and the double spoiler balances the flows between the axles, ensuring a stable stance and precise driving even at high speeds.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/aero/UrusSE-Perfprmante_01-Aero-H_Card-Downforce-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/aero/UrusSE-Performante_01-Aero-V_Card-Downforce-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Brake cooling",
+     "text": "Air intakes on the hood and NACA ducts elevate braking efficiency by 8%. This system directs cool air to disks and calipers to prevent overheating, ensuring hard-hitting braking and consistent performance during even the most extreme driving sessions.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/aero/UrusSE-Performante_01-Aero-H_Card-BrakeCooling-last-optim_0.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/aero/UrusSE-Performante_01-Aero-V_Card-BrakeCooling-last-optim_0.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Lateral flows",
+     "text": "The synergy between the wheel arch volumes and the bumper design guides the air smoothly, ensuring less drag, stability and control in all conditions.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/aero/UrusSE-Performante_01-Aero-H_Card-FlussiLaterali-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/aero/UrusSE-Performante_01-Aero-V_Card-FlussiLaterali-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Interior",
+   "text": "\"Feel like a pilot\" cockpit with Corsa Tex and carbon. Avionic keys and digital HMI shape a pure technical essence.",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-H_Chapter-Main_Still-B-last-optim.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-V_Chapter-Main_Tr-AB-last-optim.jpg",
+     "alt": "Urus SE Performante | Lamborghini.com",
+     "w": 2640,
+     "h": 1300
+    }
+   ]
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Carbon steering wheel",
+     "text": "It combines a sporty character with refined luxury, enhanced by an exclusive carbon fiber insert. Its sleek, modern design lends a bold touch to the interior, enhancing both the driving experience and the unmistakable style of the cockpit.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-H_Card-Volante_Still-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-V_Card-Volante_Still-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Driving experience: rally mode",
+     "text": "Designed for gravel surfaces, Rally mode enhances driving pleasure where the asphalt ends. A specific calibration that harmonizes stability and control, allowing you to tackle slippery surfaces with confidence and grip that redefine the boundaries of off-road sportiness.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-H_Card-Tamburo_Still-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-V_Card-Tamburo_Loop-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Trim",
+     "text": "Corsa Tex trim lines the interior of the new Urus SE Performante. This technical fiber enhances the \"Feel like a pilot\" sensation, creating an environment where structural lightness blends with a racing look for a pure, immersive driving experience.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-H_Card-Trim_Still-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-V_Card-Trim_Still-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "HMI",
+     "text": "12.3-inch screens with evolved graphics and dedicated telemetry. The integration of aviation-derived physical controls ensures instinctive handling, where every technological input immediately responds to the driver’s needs.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-H_Card-Hmi_Still-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-V_Card-Hmi_Loop-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Connectivity",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-H_Card-Connectivity_Still-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/interior/02_07/UrusSE-Performante_03-Interior-V_Card-Connectivity_Loop-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Powertrain and performance",
+   "text": "The V8 engine and electric unit combination delivers 812 CV and 1000 Nm. At 3 kg/CV, it sprints from 0 to 100 km/h in 3.3 seconds, with a steady progression to 312 km/h.",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Suspension",
+     "text": "The dual-chamber set-up and bi-stage valves neutralize roll by 55%, ensuring constant grip. Using predictive logic, the system anticipates irregularities while improving comfort by 25%, resulting in driving dynamics that blend the agility of the track with a smooth ride. Moreover, the track now 16 mm wider markedly improves lateral stability, reducing roll and keeping the car steady when changing direction quickly.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-H_Card-Suspenions-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-V_Card-Suspensions-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Brake system",
+     "text": "The IPB (Integrated Power Brake) modulates braking without jolting, ensuring track-like consistency of performance. It takes less than 130 meters to tame 200 km/h, thanks to intelligence that analyzes every moment of driving.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-H_Card-Brakes-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-V_Card-Brakes-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Engine",
+     "text": "Two souls come together in a system with 812 CV and 1,000 Nm. The character of the V8 engine and the immediate response of the electric unit propel 0 to 100 km/h in just 3.3 seconds. Over 60 km of electric range join extreme performance and advanced efficiency, without compromising on character.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-H_Card-Engine-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-V_Card-Engine-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Akrapovič Exhaust",
+     "text": "Included in the standard equipment is the sporty Akrapovič exhaust made of lightweight titanium, designed to amplify driving pleasure with a more intriguing sound. Deep at low speeds to become increasingly stronger during acceleration, its distinctive sound amplifies involvement at the wheel, while the new tailpipes underscore the sporty design.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-H_Card-Scarico-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-V_Card-Scarico-last-optim.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Feel the Engine",
+     "text": "Let yourself be immersed in the sound experience of Urus SE Performante.",
+     "items": [
+      {
+       "type": "feelTheEngineObject",
+       "audio": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/engine_sound/Exhaust_corsa_cut.mp3",
+       "images": [
+        {
+         "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-H_Card-EngineSound-last-optim.jpg",
+         "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/mecha/UrusSE-Performante_00-Mecha-V_Card-EngineSound_Still-last-optim.jpg",
+         "alt": "Urus SE Performante | Lamborghini.com",
+         "w": 1744,
+         "h": 1000
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/2m.jpg",
+     "alt": "Urus SE Performante | Lamborghini.com",
+     "w": 1440,
+     "h": 823
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/centrostile1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/centrostile1-mobile.jpg",
+     "alt": "Urus SE Performante | Lamborghini.com",
+     "w": 1440,
+     "h": 823
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/3.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/3m.jpg",
+     "alt": "Urus SE Performante | Lamborghini.com",
+     "w": 1440,
+     "h": 823
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/centrostile2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/centrostile2-mobile.jpg",
+     "alt": "Urus SE Performante | Lamborghini.com",
+     "w": 1440,
+     "h": 823
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/4.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/4m.jpg",
+     "alt": "Urus SE Performante | Lamborghini.com",
+     "w": 1440,
+     "h": 823
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/centrostile3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/centro_stile/centrostile3-mobile.jpg",
+     "alt": "Urus SE Performante | Lamborghini.com",
+     "w": 1440,
+     "h": 823
+    }
+   ]
+  },
+  {
+   "type": "gridWrapper",
+   "items": [
+    {
+     "type": "card",
+     "title": "Introducing Urus SE Performante: Watch the full Unveiling",
+     "variant": "simple",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/snap_desk.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/snap_mob_v2.jpg",
+       "alt": "Urus SE Performante | Lamborghini.com",
+       "w": 2640,
+       "h": 952
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "technicalSpecification",
+   "items": [
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TECHNICAL SPECIFICATIONS",
+     "specs": [
+      {
+       "k": "Displacement",
+       "v": "3996 cm³"
+      },
+      {
+       "k": "Max power @ rpm (ICE+EE)",
+       "v": "597 kW / 812 CV @ 6000 rpm"
+      },
+      {
+       "k": "TOP SPEED",
+       "v": "312 km/h"
+      },
+      {
+       "k": "ACCELERATION 0-100 KM/H (0-62 MPH)",
+       "v": "3,3 s"
+      },
+      {
+       "k": "Combined consumption*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined power consumption*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined fuel consumption with discharged battery*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "CO2 efficiency class with discharged battery*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "CONSUMPTION",
+     "specs": [
+      {
+       "k": "Combined consumption*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined power consumption*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined fuel consumption with discharged battery*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "CO2 efficiency class with discharged battery*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "ENGINE",
+     "specs": [
+      {
+       "k": "Engine",
+       "v": "V8, 90°"
+      },
+      {
+       "k": "Valves per cylinder",
+       "v": "4"
+      },
+      {
+       "k": "Displacement",
+       "v": "3996 cm³"
+      },
+      {
+       "k": "Bore",
+       "v": "86 mm"
+      },
+      {
+       "k": "Stroke",
+       "v": "86 mm"
+      },
+      {
+       "k": "Compression Ratio ICE",
+       "v": "9.7:1"
+      },
+      {
+       "k": "Max Power ICE",
+       "v": "620 CV / 456 kW"
+      },
+      {
+       "k": "Max Power ICE+EE",
+       "v": "597 kW / 812 CV"
+      },
+      {
+       "k": "Max Power @ rpm (ICE+EE)",
+       "v": "597 kW / 812 CV @ 6000 rpm"
+      },
+      {
+       "k": "Specific Output (ICE)",
+       "v": "155 CV/L"
+      },
+      {
+       "k": "Max revs (ICE)",
+       "v": "6800 rpm"
+      },
+      {
+       "k": "Max torque (ICE)",
+       "v": "800 Nm"
+      },
+      {
+       "k": "Max torque @ rpm (ICE)",
+       "v": "800 Nm @ 2250-4500 rpm"
+      },
+      {
+       "k": "Minimum Engine Rev - Idle",
+       "v": "550 +/- 100 rpm"
+      },
+      {
+       "k": "Maximum Engine Rev - Limiter",
+       "v": "6800 rpm"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "GEARBOX & TRANSMISSION",
+     "specs": [
+      {
+       "k": "Transmission",
+       "v": "4WD with integrated front differential, hang-on central differential electronic rear differential with torque vectoring"
+      },
+      {
+       "k": "Gearbox",
+       "v": "8-speed automatic gearbox with torque converter"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "PERFORMANCE",
+     "specs": [
+      {
+       "k": "Acceleration 0-100 km/h",
+       "v": "3.3 s"
+      },
+      {
+       "k": "Acceleration 0-200 km/h",
+       "v": "10.8 s"
+      },
+      {
+       "k": "Braking 100-0 km/h",
+       "v": "32.8 m"
+      },
+      {
+       "k": "Vmax",
+       "v": "312 km/h"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "WHEELS",
+     "specs": [
+      {
+       "k": "Standard Rims Front",
+       "v": "10Jx22\""
+      },
+      {
+       "k": "Standard Rims Rear",
+       "v": "11,5Jx22\""
+      },
+      {
+       "k": "Standard Tires Front",
+       "v": "285/40 ZR22"
+      },
+      {
+       "k": "Standard Tires Rear",
+       "v": "325/35 ZR22"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BRAKES",
+     "specs": [
+      {
+       "k": "Carbon ceramic brakes (front)",
+       "v": "CCB Diameter - 440 mm (17.32 in) Thickness - 40 mm (1.57 in)"
+      },
+      {
+       "k": "Carbon ceramic brakes (rear)",
+       "v": "CCB Diameter - 410 mm (16.14 in) Thickness - 32 mm (1.26 in)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "DIMENSIONS",
+     "specs": [
+      {
+       "k": "Wheelbase",
+       "v": "3003 mm"
+      },
+      {
+       "k": "Overall length",
+       "v": "5117 mm"
+      },
+      {
+       "k": "Front overhang",
+       "v": "1060 mm"
+      },
+      {
+       "k": "Rear overhang",
+       "v": "1054 mm"
+      },
+      {
+       "k": "Overall width (excluding mirrors)",
+       "v": "2031 mm"
+      },
+      {
+       "k": "Overall width (including mirrors)",
+       "v": "2181 mm"
+      },
+      {
+       "k": "Overall height",
+       "v": "1638 mm"
+      },
+      {
+       "k": "Track (front)",
+       "v": "1711 mm"
+      },
+      {
+       "k": "Track (rear)",
+       "v": "1717 mm"
+      },
+      {
+       "k": "Area",
+       "v": "2.83 m2"
+      },
+      {
+       "k": "Weight distribution",
+       "v": "54/46 %"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "HYBRID SYSTEM",
+     "specs": [
+      {
+       "k": "Battery",
+       "v": "Lithium-ion with prismatic cells"
+      },
+      {
+       "k": "Electric engines",
+       "v": "AC synchronous EM with PM 141 kW @3200 rpm"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "SUSPENSIONS",
+     "specs": [
+      {
+       "k": "Front Suspension",
+       "v": "front suspension with multilink layout, semi-active dampers with dual valve system, dual chamber air-springs and car height adjustment system."
+      },
+      {
+       "k": "Rear Suspension",
+       "v": "rear suspension with multilink layout, semi-active dampers with dual valve system, dual chamber air-springs and car height adjustment system. Double steering axle (Rear Wheel Steering)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "ELECTRIC ENGINE",
+     "specs": [
+      {
+       "k": "Battery",
+       "v": "BATTERY LI-ION E67 BATTypA27"
+      },
+      {
+       "k": "Battery Total Energy",
+       "v": "25.9 kWh"
+      },
+      {
+       "k": "E-MOTOR – P2 10S PEAK POWER",
+       "v": "141kW @ 3200rpm"
+      },
+      {
+       "k": "E-MOTOR – P2 10S PEAK TORQUE",
+       "v": "483Nm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "title": "DISCOVER MORE",
+   "variant": "slim",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/banner/banner.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/urus_se_performante/banner/bannermobile.jpg",
+     "alt": "Lamborghini Urus SE | Lamborghini.com",
+     "w": 1440,
+     "h": 355
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Start configuration",
+     "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24727-2027",
+     "external": true,
+     "style": "primary"
+    },
+    {
+     "label": "Download the Brochure",
+     "href": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/urus_se/Brochure_Lamborghini_Urus%20PA2_ENG_WCAG.pdf",
+     "external": true,
+     "style": "ghost"
+    }
+   ]
+  },
+  {
+   "type": "connectedCarFeatures",
+   "items": [
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "CONNECTED NAVIGATION SERVICES",
+     "text": "Real-time travel, route, and destination updates.",
+     "points": [
+      "Satellite Maps",
+      "3D City View",
+      "Map Update Over the Air",
+      "Real-Time Traffic Information",
+      "Online Smart Routing",
+      "Traffic Light Information",
+      "Local Hazard Information",
+      "Gas Station Information",
+      "Charging Station Information",
+      "Parking Information",
+      "On-Street Parking",
+      "Online POI Search",
+      "Google™ POI Search",
+      "Google™ POI Voice Search",
+      "Travel Guide & Restaurants",
+      "First/Last Mile Navigation"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "PEACE OF MIND",
+     "text": "The maximum convenience in managing the status and condition of your car. Your Revuelto right at your fingertips, whenever and wherever you need it.",
+     "points": [
+      "Vehicle Status Report",
+      "Car Finder",
+      "Remote Horn and Light",
+      "Remote Trip Statistics",
+      "Remote Lock/Unlock",
+      "Remote Park Assist",
+      "Remote Charging",
+      "Remote Climatization",
+      "Remote Departure Timing"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "SAFETY AND SECURITY",
+     "text": "Advanced assistance services for monitoring the car and ensuring the safety of the people onboard.",
+     "points": [
+      "Emergency Call",
+      "Private Emergency Call",
+      "Online Roadside Assistance",
+      "Anti-Theft Alarm Notification",
+      "Curfew Alert",
+      "Geofencing Alert",
+      "Speed Alert",
+      "Valet Alert",
+      "Stolen Vehicle Locator",
+      "Lamborghini Connect Vehicle Tracking System"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "ENTERTAINMENT",
+     "text": "Cutting-edge features that make the travel experience even more enjoyable and engaging.",
+     "points": [
+      "Wi-Fi® Hotspot",
+      "Smartphone Interface",
+      "Online Radio",
+      "Hybrid Radio",
+      "SiriusXM",
+      "Music Recognition",
+      "Natural Language Interaction"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "smartTitle",
+   "title": "RELATED NEWS",
+   "ctas": [
+    {
+     "label": "View more",
+     "href": "/news",
+     "external": false,
+     "style": "tertiary"
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "tags": [
+    "Urus SE"
+   ],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Urus SE Tettonero: The Most Exclusive Super SUV",
+     "text": "Presented at the 2026 Milano Design Week is a limited-edition Super SUV, with 70 personalization options for liveries and interiors designed by the brand",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/04_23_suv/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Urus SE Tettonero: The Most Exclusive Super SUV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "https://www.lamborghini.com/en-en/news/lamborghini-urus-se-tettonero-most-exclusive-super-suv",
+     "date": "23 April 2026",
+     "ts": 1776960000
+    },
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Esperienza Avventura: Zion National Park",
+     "text": "Esperienza Avventura always creates memories that’ll last a lifetime.",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/09_16_park/coversito.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/09_16_park/coversito.jpg",
+       "alt": "Lamborghini Esperienza Avventura: Zion National Park",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "https://www.lamborghini.com/en-en/news/lamborghini-esperienza-avventura-zion-national-park",
+     "date": "16 September 2025",
+     "ts": 1758024000
+    },
+    {
+     "type": "newsCard",
+     "title": "The Lamborghini hybrid range wins at the 2025 Red Dot Awards",
+     "text": "Revuelto wins the prestigious Best of the Best award, while Urus SE and Temerario receive Red Dot Awards in the Product Design category",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/07_nuove_cover/cover_1.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/07_nuove_cover/cover_1.jpg",
+       "alt": "The Lamborghini hybrid range wins at the 2025 Red Dot Awards",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/the-lamborghini-hybrid-range-wins-at-the-2025-red-dot-awards",
+     "date": "3 July 2025",
+     "ts": 1751527800
+    }
+   ]
+  }
+ ]
+}

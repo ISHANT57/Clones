@@ -1,0 +1,149 @@
+{
+ "route": "/models/concept",
+ "kind": "pageSelezione",
+ "title": "Lamborghini Concepts - Models | Lamborghini.com",
+ "description": "Discover the world of Lamborghini's concept cars: all the futuristic and exclusive models, designed by the Lamborghini team with technological innovations",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-family/concept/2020_06/header_c.jpg",
+ "date": null,
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "MODELS",
+     "subtitle": "CONCEPT",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/hero/hero1-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/hero/hero1-mobile.jpg",
+       "alt": "Lamborghini Concepts - Models | Lamborghini.com",
+       "w": 2160,
+       "h": 1350
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "text": "<p>The Terzo Millennio anticipates the future and projects the emotions of super sports cars into the electrical revolution era.<br>This design concept car features futuristic lines and is designed with the goal of maximizing aerodynamic performance, stylistic pursuit and driving emotions through advanced technological solutions including an energy storage system based on super capacitators, functional materials in carbon fiber and electric propulsion true to the spirit of a super sports car.</p>",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/loghi%20update/Model%3DTerzo%20Millennio%2C%20Align%3DLeft%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/loghi%20update/Model%3DTerzo%20Millennio%2C%20Align%3DLeft%2C%20Size%3DMobile%2C%20Mode%3DDark.svg",
+    "alt": "Terzo Millennio",
+    "w": null,
+    "h": null
+   },
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/img_txt/terzo_millennio.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Concepts - Models | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Explore the model",
+     "href": "/models/concept/terzo-millennio",
+     "external": false,
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "text": "<p>The Asterion is a unique concept car with a sensual design, the soul of a Lamborghini, and the DNA of a hybrid: the styles and cutting-edge engineering solutions typical of Lamborghini are combined with an innovative hybrid technology. The purity of the aspirated V10 engine guarantees the thrill of an exceptional driving experience, while the plug-in hybrid system enables the power of the electric motors to be harnessed for city driving. The result is incredible super sports performance.</p>",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/loghi%20update/Model%3DAsterion%2C%20Align%3DLeft%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/loghi%20update/Model%3DAsterion%2C%20Align%3DLeft%2C%20Size%3DMobile%2C%20Mode%3DDark.svg",
+    "alt": "Asterion",
+    "w": null,
+    "h": null
+   },
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/img_txt/asterion.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Concepts - Models | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Explore the model",
+     "href": "/models/concept/asterion",
+     "external": false,
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "text": "<p>The Estoque is an extremely versatile concept car, which stands apart in terms of innovation, creativity and design: a four-door super sports car, perfect for everyday use, boasting technological features that are one of a kind. Lamborghini’s unmistakable style converges in a revolutionary new sedan concept, at the same time characterized by a very low profile and spaciousness, with luxurious interiors.</p>",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/loghi%20update/Model%3DEstoque%2C%20Align%3DLeft%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/loghi%20update/Model%3DEstoque%2C%20Align%3DLeft%2C%20Size%3DMobile%2C%20Mode%3DDark.svg",
+    "alt": "Estoque",
+    "w": null,
+    "h": null
+   },
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/img_txt/estoque.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Concepts - Models | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Explore the model",
+     "href": "/models/concept/estoque",
+     "external": false,
+     "style": "accent"
+    }
+   ]
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Pre-owned",
+     "subtitle": "Your next Lamborghini",
+     "href": "/models/pre-owned",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/cross/crosslink-preowned-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/cross/crosslink-preowned-mobile.jpg",
+       "alt": "Lamborghini Concepts - Models | Lamborghini.com",
+       "w": 972,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Ad personam",
+     "subtitle": "Make it unique, make it yours",
+     "href": "https://www.lamborghini.com/en-en/customization",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/cross/crosslink-adpersonam-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/concept/cross/crosslink-adpersonam-mobile.jpg",
+       "alt": "Lamborghini Concepts - Models | Lamborghini.com",
+       "w": 972,
+       "h": 900
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

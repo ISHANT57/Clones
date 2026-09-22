@@ -1,0 +1,143 @@
+{
+ "route": "/news/Automobili-Lamborghini-and-Babolat-unveil-new-designs-of-the-BL",
+ "kind": "pageNews",
+ "title": "Automobili Lamborghini and Babolat unveil new designs of the BL.001",
+ "description": "The iconic racket produced as a new edition, reimagined through an explosion of vibrant color",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/news/cover.jpg",
+ "date": "5 May 2026",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Automobili Lamborghini and Babolat unveil new designs of the BL.001",
+   "text": "The iconic racket produced as a new edition, reimagined through an explosion of vibrant color.",
+   "label": "NEWS",
+   "date": "5 May 2026",
+   "variant": "normal",
+   "tags": [
+    "Brand Extension"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/cover.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini and Babolat unveil new designs of the BL.001",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>When two brands sharing the same passion for performance come together, the result is greater than the sum of their parts. Automobili Lamborghini and Babolat build on their collaboration with the evolution of the BL.001 racket, the model that marked the beginning of the partnership and now presented in new exclusive designs. Combining innovation and performance the limited edition of just 50 units returns this year in five new exclusive chromatic variants, unveiled at Lamborghini Arena, the event celebrating the Italian super sports car brand.</p><p><br>The BL.001 embodies the fusion of Babolat’s century-long expertise in racket sports with Automobili Lamborghini’s excellence in engineering, composite materials, and high-performance design. For this new evolution, particular emphasis has been placed on color and finish: iconic and defining elements of Lamborghini’s identity, allowing the racket to express these signature traits in a bold and distinctive way.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/1.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini and Babolat unveil new designs of the BL.001",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/2.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini and Babolat unveil new designs of the BL.001",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/4.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini and Babolat unveil new designs of the BL.001",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Developed using processes and materials inspired by Lamborghini super sports cars, the racket is manufactured and produced at the brand’s Sant’Agata Bolognese facilities. The BL.001 goes beyond the concept of a technical product. It represents the meeting point of two innovation-driven cultures, where performance guides every design choice. The new designs further strengthen Babolat’s connection to the Lamborghini universe, offering players a new dimension of padel in which technology, design, and passion converge in every shot.<br> </p><p>The BL.001 features a 3K carbon surface, a material renowned for its high responsiveness, delivering power and precision with every strike. Its frame is reinforced with KORIDION, a rigid foam derived from patented technology that enhances structural stiffness and optimizes energy transfer at impact. Designed with a clear focus on on-court feel, the racket delivers exceptional control, transforming every shot into a true high-performance experience for the most demanding players.</p><p><br>As at the first unveiling in 2024, the BL001 will be presented and exclusively tested during Lamborghini Arena 2026, taking place on 9 and 10 May at the iconic Imola Circuit. Here media, influencers, and the public will have the opportunity to discover this exceptional racket in the land where it was created, further reinforcing the strong bond between the two iconic brands in their respective fields. </p>"
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

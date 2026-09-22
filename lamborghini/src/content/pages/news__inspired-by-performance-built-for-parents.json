@@ -1,0 +1,183 @@
+{
+ "route": "/news/inspired-by-performance-built-for-parents",
+ "kind": "pageNews",
+ "title": "Inspired by Performance. Built for parents",
+ "description": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+ "ogImage": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+ "date": "27 August 2026",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Inspired by Performance. Built for parents",
+   "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+   "label": "NEWS",
+   "date": "27 August 2026",
+   "variant": "normal",
+   "tags": [
+    "Brand Extension"
+   ],
+   "images": [
+    {
+     "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+     "mobile": null,
+     "alt": "Inspired by Performance. Built for parents",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p><strong>Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design</strong><br><br>Automobili Lamborghini and Silver Cross introduce Reef AL Giallo, the latest evolution of the “Super Stroller”, created in collaboration to continue extending the brand’s design vision beyond the automotive world. Following the success of the original collaboration, this second-generation release introduces a new chromatic interpretation of the design, expressed through an iconic yellow inspired by the Lamborghini colour range. The result is a statement piece that translates the brand’s unmistakable design DNA into a modern parenting context, bringing its commitment to performance, innovation and craftsmanship into new areas of everyday excellence.<br><br>At the intersection of performance and craftsmanship, Reef AL Giallo reflects the same principles that define Automobili Lamborghini’s super sports cars: precision engineering, bold geometry and uncompromising attention to detail. Just as every Lamborghini is designed to deliver exceptional responsiveness and control, Reef AL Giallo has been conceived to offer smooth manoeuvrability, intuitive handling and confidence in everyday movement. Angular forms, faceted surfaces and a dynamic stance echo the visual language seen across Lamborghini models, reinterpreted through the architecture of the stroller. Beyond aesthetics, the engineering approach follows the same philosophy found in Lamborghini vehicles, where performance is not only measured by power but by balance, precision and driver confidence. These principles translate into a stroller designed to feel agile, stable and reassuring whenever confidence matters most.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s01.jpg",
+     "mobile": null,
+     "alt": "Inspired by Performance. Built for parents",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s03.jpg",
+     "mobile": null,
+     "alt": "Inspired by Performance. Built for parents",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s02_0.jpg",
+     "mobile": null,
+     "alt": "Inspired by Performance. Built for parents",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Material innovation plays a central role in the collaboration. Automotive-inspired finishes; including performance suede, premium leather and high-gloss polycarbonate are integrated throughout, ensuring both technical performance and elevated comfort. The focus on material innovation also reflects the meticulous standards applied to every Lamborghini, where performance, comfort and safety are engineered to coexist seamlessly. Signature Lamborghini design cues are embedded at every touchpoint. From the sculpted profile to the distinctive Y-pattern detailing, drawn directly from the brand’s interior design language, each element reinforces the connection between the two worlds.<br><br>Produced in a strictly limited edition of 500 units worldwide, Reef AL Giallo represents exclusivity and collectability – core values shared by both brands. Together with Reef AL Arancio, it forms part of a highly curated collection. This collaboration embodies a shared commitment to innovation, craftsmanship and bold expression, delivering a product that stands at the crossroads of design and lifestyle. </p>"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s04.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s04_m.jpg",
+     "alt": "Inspired by Performance. Built for parents",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s05.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s05_m.jpg",
+     "alt": "Inspired by Performance. Built for parents",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s06.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s06_m.jpg",
+     "alt": "Inspired by Performance. Built for parents",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s07.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s07_m.jpg",
+     "alt": "Inspired by Performance. Built for parents",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s08.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/s08_m.jpg",
+     "alt": "Inspired by Performance. Built for parents",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+     "text": "An exclusive configuration pays tribute to Italian craftsmanship, design and identity at Monterey Car Week",
+     "label": "NEWS",
+     "date": "24 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_24_temerario_tricolore/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-tricolore-a-celebration-of-italian-excellence",
+     "ts": 1787572800
+    }
+   ]
+  }
+ ]
+}

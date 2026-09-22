@@ -1,0 +1,609 @@
+{
+ "route": "/models/few-off/countach-lpi-800-4",
+ "kind": "pageModelDetail",
+ "title": "Lamborghini Countach LPI 800-4| Lamborghini.com",
+ "description": null,
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/countach/hb/countach_hp%20%281%29.jpg",
+ "date": null,
+ "disclaimer": "Energy consumption (combined): 19,5 l/100km; CO2 emissions (combined): 440 g/km; CO2 class: G",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "specs": [
+    {
+     "k": "POWER (CV) / POWER (KW)",
+     "v": "814 CV / 599 kW"
+    },
+    {
+     "k": "MAX. SPEED",
+     "v": "355 km/h"
+    },
+    {
+     "k": "0-100 km/h",
+     "v": "2.8 s"
+    }
+   ],
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "Future is our legacy",
+     "subtitle": "COUNTACH LPI 800-4",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/countach/hb/countach_hp%20%281%29.jpg",
+       "mobile": null,
+       "alt": "COUNTACH LPI 800-4",
+       "w": 1200,
+       "h": 630
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "valuesBanner",
+   "items": [
+    {
+     "type": "valuesBannerObject",
+     "title": "Max power",
+     "value": "599",
+     "unit": "kW"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "Max speed",
+     "value": "355",
+     "unit": "km/h"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "0-100 km/h",
+     "value": "2.8",
+     "unit": "s"
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "text": "Fifty years since its unveiling at the Geneva Motor Show, the legendary Lamborghini Countach is making headlines again with a limited-series hybrid supercar celebrating the visionary design that revolutionized modern sports cars forever and laid the foundations of the Lamborghini legacy. This is the new Countach LPI 800-4. Inspired by the past, made for the future.",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/countach_center_desktop_dark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/countach_left_mobile_dark.svg",
+    "alt": "Countach LPI 800-4",
+    "w": null,
+    "h": null
+   }
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/countach/vlcsnap-2021-08-04-12h09m48s800.png",
+     "mobile": null,
+     "alt": "COUNTACH LPI 800-4",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/countach/vlcsnap-2021-08-04-12h09m48s800.png",
+     "mobile": null,
+     "alt": "COUNTACH LPI 800-4",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Exterior",
+   "text": "Perfect proportions and a futuristic style. The daring, disruptive design that has inspired generations of supercars lives on in this commemorative version, of which only 112 units will be manufactured. The clean lines, the rear longitudinal position of the V12 engine and the iconic scissor doors, now reinterpreted with even sharper edges, make it instantly recognizable and revolutionary at the same time. Exclusive trims have been designed to reflect the car’s unique DNA, such as the solid heritage colors Giallo Countach and Impact White, along with contemporary metallic colors such as Viola Pasifae and Blu Uranus.",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/Exterior.jpg",
+     "mobile": null,
+     "alt": "Countach LPI 800-4",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Interior",
+   "text": "The low, geometric cabin of the Countach LPI 800-4 complements the lines of the exterior, expressing a new design that amplifies the sensation of being in a car from the future. An exclusive range of single-color, two-color and carbon fiber trims preserve the elemental yet unconventional style of a timeless classic. The car’s unique style speaks to you from every angle and combines beautifully with luxury Italian craftsmanship and cutting-edge technology.",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/Interior.jpg",
+     "mobile": null,
+     "alt": "Countach LPI 800-4",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery1-mobile.jpg",
+     "alt": "COUNTACH LPI 800-4",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery2-mobile.jpg",
+     "alt": "COUNTACH LPI 800-4",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery3-mobile.jpg",
+     "alt": "COUNTACH LPI 800-4",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery4-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery4-mobile.jpg",
+     "alt": "COUNTACH LPI 800-4",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery5-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/gallery5-mobile.jpg",
+     "alt": "COUNTACH LPI 800-4",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "drivingDynamics",
+   "items": [
+    {
+     "type": "drivingDynamicsFeatureObject",
+     "title": "FEATURE HIGHLIGHTS",
+     "subtitle": "Electric Engine/Internal Combustion Engine",
+     "text": "Equipped with the same remarkable hybrid motor group as the Sián FKP 37 and the Sián Roadster, the new Countach LPI 800-4 boasts a 780 CV (574 kW) combustion engine that delivers the stunning performance for which Lamborghini’s naturally aspirated V12 is renowned.",
+     "textExtended": [
+      "Equipped with the same remarkable hybrid motor group as the Sián FKP 37 and the Sián Roadster, the new Countach LPI 800-4 boasts a 780 CV (574 kW) combustion engine that delivers the stunning performance for which Lamborghini’s naturally aspirated V12 is renowned. The innovative hybrid system, comprising a supercapacitor and a 34 CV electric motor, weighs just 34 kg (75 lbs) and delivers a power-to-weight ratio of just 1kg/CV for the electric system. This gives a combined power of 814 CV (599 kW) and enables speeds of more than 350 km/h (217 mph). This supercapacitor technology enables storage of 10 times more energy than a lithium-ion battery.",
+      "State-of-the-art Lamborghini technology is everywhere you look in the new Countach LPI 800-4."
+     ],
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/countach/driving_dynamics/countach_engine.png",
+       "mobile": null,
+       "alt": "Lamborghini Countach",
+       "w": 3405,
+       "h": 1280
+      }
+     ]
+    },
+    {
+     "type": "drivingDynamicsFeatureObject",
+     "title": "FEATURE HIGHLIGHTS",
+     "subtitle": "4-Wheel Steering System",
+     "text": "The exceptional combination of the Lamborghini Dynamic and Rear-wheel Steering systems enables the Countach LPI 800-4 to deliver top-level, dynamic performance with greater agility at low speeds and optimum stability and control at higher speeds.",
+     "textExtended": [
+      "The exceptional combination of the Lamborghini Dynamic and Rear-wheel Steering systems enables the Countach LPI 800-4 to deliver top-level, dynamic performance with greater agility at low speeds and optimum stability and control at higher speeds. How does this work? The LDS system adapts to both the speed and the selected driving mode, moving between direct steering and a more indirect mode, while the LRS system manages the rear steering axle by means of two electromechanical actuators. The result is a unique and exhilarating driving experience."
+     ],
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/countach/driving_dynamics/Countach%20DD%20-%204%20ruote%20sterzanti.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Countach",
+       "w": 3405,
+       "h": 1280
+      }
+     ]
+    },
+    {
+     "type": "drivingDynamicsFeatureObject",
+     "title": "FEATURE HIGHLIGHTS",
+     "subtitle": "4-Wheel Drive System",
+     "text": "The new Countach LPI 800-4 has an all-wheel drive system optimized to work specifically with all the new dynamic systems, in particular the Rear-wheel Steering. When grip is otherwise reduced, this innovative system provides excellent performance, assuring the driver of maximum reliability from the Pirelli P Zero tires.",
+     "textExtended": [
+      "The new Countach LPI 800-4 has an all-wheel drive system optimized to work specifically with all the new dynamic systems, in particular the Rear-wheel Steering. When grip is otherwise reduced, this innovative system provides excellent performance, assuring the driver of maximum reliability from the Pirelli P Zero tires. Finally, the torque distribution between the front and rear axles changes dynamically depending on the selected driving mode and road conditions."
+     ],
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/countach/driving_dynamics/countach_Traction.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Countach",
+       "w": 3405,
+       "h": 1280
+      }
+     ]
+    },
+    {
+     "type": "drivingDynamicsFeatureObject",
+     "title": "FEATURE HIGHLIGHTS",
+     "subtitle": "4-Wheel Active Suspension",
+     "text": "On the Countach LPI 800-4, the front and rear magnetorheological shock absorbers with pushrod system can adapt the suspension to road conditions and the chosen driving mode.",
+     "textExtended": [
+      "On the Countach LPI 800-4, the front and rear magnetorheological shock absorbers with pushrod system can adapt the suspension to road conditions and the chosen driving mode. Developed to work with the Rear-wheel Steering system, this suspension system provides ideal response to any conditions and mitigates unwanted chassis movement or rolling."
+     ],
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/countach/driving_dynamics/countach_sospensioni.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Countach",
+       "w": 3405,
+       "h": 1280
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "technicalSpecification",
+   "items": [
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TECHNICAL SPECIFICATIONS",
+     "specs": [
+      {
+       "k": "Displacement",
+       "v": "6,498 cm³ (396.5 cu in)"
+      },
+      {
+       "k": "Max. power",
+       "v": "814 CV (599 kW) @ 8,500 rpm"
+      },
+      {
+       "k": "Max speed",
+       "v": "355 km/h"
+      },
+      {
+       "k": "Acceleration 0-100 km/h (MPH 0-62)",
+       "v": "< p > 2 . 8   s < / p >"
+      },
+      {
+       "k": "Combined consumption*",
+       "v": "19,5 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "440 g/km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "CONSUMPTION",
+     "specs": [
+      {
+       "k": "Combined consumption*",
+       "v": "19,5 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "440 g/km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "IC ENGINE",
+     "specs": [
+      {
+       "k": "Engine",
+       "v": "V12, 60°, MPI (Multi Point Injection)"
+      },
+      {
+       "k": "Displacement",
+       "v": "6,498 cm³ (396.5 cu in)"
+      },
+      {
+       "k": "Bore x Stroke",
+       "v": "95 mm x 76.4 mm (3.74 x 3.01 in)"
+      },
+      {
+       "k": "Compression Ratio",
+       "v": "11.8 ± 0.2"
+      },
+      {
+       "k": "Max. Power",
+       "v": "780 CV (574 kW) @ 8,500 rpm"
+      },
+      {
+       "k": "Max. Torque",
+       "v": "720 Nm @ 6,750 rpm"
+      },
+      {
+       "k": "Lubrification System",
+       "v": "Dry sump"
+      },
+      {
+       "k": "Emission Class",
+       "v": "Euro 6 - LEV 3"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "ELECTRIC MOTOR",
+     "specs": [
+      {
+       "k": "Supercapacitor tension supply",
+       "v": "48V"
+      },
+      {
+       "k": "Supercapacitor power density",
+       "v": "2,400 W/kg"
+      },
+      {
+       "k": "max operating current",
+       "v": "600A"
+      },
+      {
+       "k": "max. power",
+       "v": "34 CV"
+      },
+      {
+       "k": "max. torque",
+       "v": "35 Nm"
+      },
+      {
+       "k": "e-machine weight + Supercapacitor",
+       "v": "34 kg"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "ENGINE",
+     "specs": [
+      {
+       "k": "combined power",
+       "v": "814 CV (599 kW)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TRANSMISSION",
+     "specs": [
+      {
+       "k": "TRANSMISSION TYPE",
+       "v": "Electronically controlled all-wheel drive system (Haldex gen. IV) with rear mechanical self-locking differential"
+      },
+      {
+       "k": "Gearbox",
+       "v": "ISR (Independent Shifting Rods) gearbox with 7 speeds, shifting characteristic depending on drive select mode, electric motor works during the shifting and as boost"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "PERFORMANCE",
+     "specs": [
+      {
+       "k": "Max. Speed",
+       "v": "355 km/h"
+      },
+      {
+       "k": "Acceleration 0-100 km/h (0-62 mph)",
+       "v": "< p > 2 . 8   s < / p >"
+      },
+      {
+       "k": "ACCELERATION 0-200 KM/H (0-124 MPH)",
+       "v": "8.6 s"
+      },
+      {
+       "k": "BRAKING 100-0 KM/H (62-0 MPH)",
+       "v": "30 m"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BODY AND CHASSIS",
+     "specs": [
+      {
+       "k": "Chassis",
+       "v": "Carbon fiber monocoque with aluminum front and rear frames"
+      },
+      {
+       "k": "Body",
+       "v": "Full carbon fiber body"
+      },
+      {
+       "k": "Top Roof",
+       "v": "Electrochromic glass fixed on the monocoque roof"
+      },
+      {
+       "k": "Mirrors",
+       "v": "Electrically operated, heated and foldable"
+      },
+      {
+       "k": "Aerodynamics",
+       "v": "New active areo electrically powered"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "WHEELS",
+     "specs": [
+      {
+       "k": "front rims",
+       "v": "9”J X 20” H2"
+      },
+      {
+       "k": "rear rims",
+       "v": "13”JX21” H2"
+      },
+      {
+       "k": "front tires",
+       "v": "P Zero 255/30 ZR 20 92Y"
+      },
+      {
+       "k": "rear tires",
+       "v": "P Zero 355/25 ZR 21 107Y"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "STEERING AND SUSPENSION",
+     "specs": [
+      {
+       "k": "Control system",
+       "v": "Electronic Stability Control (integrated ABS and TCS)"
+      },
+      {
+       "k": "Suspensions",
+       "v": "Push rod magneto rheologic active front and rear suspension with horizontal dampers and springs"
+      },
+      {
+       "k": "Steering type / Steering system",
+       "v": "LDS (Lamborghini Dynamic Steering) with variable steering ratio"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BRAKING SYSTEM",
+     "specs": [
+      {
+       "k": "Brakes",
+       "v": "Dual hydraulic circuit brake system with vacuum brake booster; front and rear CCB (6-cylinder brake calipers, 4-cylinder brake calipers)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "SAFETY",
+     "specs": [
+      {
+       "k": "Airbags",
+       "v": "Front dual stage driver airbag and front adaptive passenger airbag; seats with side “head-thorax” airbags; knee airbags in selected markets"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "DIMENSION",
+     "specs": [
+      {
+       "k": "Length",
+       "v": "4,870 mm"
+      },
+      {
+       "k": "Width (Excluding Mirrors)",
+       "v": "2,099 mm"
+      },
+      {
+       "k": "Width (Including Mirrors)",
+       "v": "2,265 mm"
+      },
+      {
+       "k": "Height",
+       "v": "1,139 mm"
+      },
+      {
+       "k": "Wheelbase",
+       "v": "2,700 mm"
+      },
+      {
+       "k": "Dry Weight",
+       "v": "1,595 kg (3,516 lb)"
+      },
+      {
+       "k": "weight distribution",
+       "v": "43 / 57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "smartTitle",
+   "title": "Discover Centro Stile"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/centrostile1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/centrostile1-mobile.jpg",
+     "alt": "COUNTACH LPI 800-4",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/centrostile2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/centrostile2-mobile.jpg",
+     "alt": "COUNTACH LPI 800-4",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/centrostile3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/centrostile3-mobile.jpg",
+     "alt": "COUNTACH LPI 800-4",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "feelTheEngineSection",
+   "title": "Feel the engine",
+   "text": "The throbbing heart is an engineering work of art that provides top-level performance and out of the ordinary driving emotions.",
+   "items": [
+    {
+     "type": "feelTheEngine",
+     "audio": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/Lambo%20Countach_3D_Giro__1.mp3",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/feeltheengine-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/feeltheengine-mobile.jpg",
+       "alt": "COUNTACH LPI 800-4",
+       "w": 1566,
+       "h": 1164
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Company",
+     "subtitle": "Automobili Lamborghini",
+     "href": "https://www.lamborghini.com/en-en/company-old",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/countach-lpi-800-4/company.png",
+       "mobile": null,
+       "alt": "Countach LPI 800-4",
+       "w": 2880,
+       "h": 1921
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

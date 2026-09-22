@@ -1,0 +1,147 @@
+{
+ "route": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+ "kind": "pageNews",
+ "title": "Lamborghini Temerario joins the Italian State Police fleet",
+ "description": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+ "ogImage": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+ "date": "4 September 2026",
+ "disclaimer": "Energy consumption (weighted combined): 4,3-6,4 kWh/100 Km plus 10,3-11,2 l/100km; CO2 emissions (weighted combined): 252-272 g/km; CO2 class (weighted combined): G; CO2 class with discharged battery: G; Fuel consumption with discharged battery (combined): 14 l/100km",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Lamborghini Temerario joins the Italian State Police fleet",
+   "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+   "label": "NEWS",
+   "date": "4 September 2026",
+   "variant": "normal",
+   "tags": [],
+   "images": [
+    {
+     "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Automobili Lamborghini presents the new Temerario destined for the Italian State Police, at its Sant’ Agata Bolognese headquarters in the presence of the Minister of the Interior Matteo Piantedosi, welcomed by Chairman and CEO Stephan Winkelmann and by the company's Board of Directors.<br><br>The ceremony was also attended by Prefect Renato Cortese, Central Director of the traffic, railway and special units police of the Italian State Police, representing the Chief of Police and Director General of Public Security Prefect Vittorio Pisani.<br><br>The super sports car will be used for the most important services to including the emergency transport of organs and medical supplies, joining the Lamborghini cars already in service with the Italian State Police.<br><br>With the new model, Automobili Lamborghini and the Italian State Police renew a collaboration that began in 2004. The journey began with the first Gallardo, which as early as September of that same year carried out its first organ transport. The relationship continued with the Gallardo LP 560-4 and the Huracán, deployed over the years along the country's main motorway arteries, and joined by the Urus Performante, in service since 2023.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/corpo1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/corpo2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>In total, six vehicles have entered the fleet of the Italian State Police over more than twenty years, playing a part in over two hundred organ transport missions across Italy. In several cases the Lamborghini police cars have helped save human lives as well as participating in more than 1,500 road safety education events promoting safe driving.<br><br>With the Temerario, the bond between the House of Sant'Agata Bolognese and the police enters a new phase, confirming a vision in which technological excellence is placed at the service of the community. The car is powered by an all-new 4.0-litre twin-turbo V8 engine paired with three electric motors, for a total output of 920 CV, and represents a new milestone in the technological history of Lamborghini. The Temerario delivers a combination of performance and efficiency which, in the hands of the police, translates into a tool capable of accomplishing the most delicate missions in the shortest possible time.<br><br>During the event, the book “I motori della Polizia” was also presented. Produced by the Institutional Communications Office of the Italian State Police and published by Giunti Editore and Giorgio Nada Editore, the volume traces the history of the vehicles that have supported the Institution’s activities over the decades. Through cars, motorcycles and special vehicles, it also recounts a significant part of the history of the Italian State Police and of the country itself.<br><br>The new Temerario Polizia marks a collaboration between Automobili Lamborghini and the Italian State Police that pairs technological excellence with social value, placing the brand’s performance and innovation at the service of the institution and its daily commitment to protecting citizens.</p>"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/s1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/s1m.jpg",
+     "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/s2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/s2m.jpg",
+     "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    },
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+     "text": "An exclusive configuration pays tribute to Italian craftsmanship, design and identity at Monterey Car Week",
+     "label": "NEWS",
+     "date": "24 August 2026",
+     "variant": "normal",
+     "tags": [],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_24_temerario_tricolore/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-tricolore-a-celebration-of-italian-excellence",
+     "ts": 1787572800
+    }
+   ]
+  }
+ ]
+}

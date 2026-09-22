@@ -1,0 +1,235 @@
+{
+ "route": "/news/Esperienza-Terra-Sardegna_-a-journey-beyond-the-road",
+ "kind": "pageNews",
+ "title": "Esperienza Terra Sardegna: a journey beyond the road",
+ "description": "From rugged terrains and raw nature to refined experiences, Lamborghini showcases the all-encompassing versatility and performance of the Urus SE",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/cover%20%2810%29.jpg",
+ "date": "26 May 2026",
+ "disclaimer": "<ul><li>Revuelto: Combined energy consumption: 4,7 kWh/100 Km plus 15 l/100km; Combined CO2 emissions: 350 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 17,9 l/100km; CO2 class with discharged battery: G</li><li>Temerario: Combined energy consumption: 6,4 kWh/100 Km plus 11,2 l/100km; Combined CO2 emissions: 272 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 14 l/100km; CO2 class with discharged battery: G</li><li>Urus SE: Combined energy consumption: 21,4 kWh/100 Km plus 5,71 l/100km; Combined CO2 emissions: 140 g/km; Combined CO2 efficiency class: E; Combined fuel consumption with discharged battery: 12,9 l/100km; CO2 class with discharged battery: G</li></ul>",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Esperienza Terra Sardegna: a journey beyond the road",
+   "text": "From rugged terrains and raw nature to refined experiences, Lamborghini showcases the all-encompassing versatility and performance of the Urus SE",
+   "label": "NEWS",
+   "date": "26 May 2026",
+   "variant": "normal",
+   "tags": [
+    "Events",
+    "Urus"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/cover%20%2810%29.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Automobili Lamborghini brought its most elemental driving journey to life with Esperienza Terra Sardegna, an exclusive 2-day luxury and lifestyle moment beyond the road that immersed select group of international guests in the untamed heart of the Mediterranean on board the Lamborghini Urus SE. Set among granite highlands, coastal panoramas and wild off-road trails, the program blended the hybrid performance of the Super SUV, part of Lamborghini’s fully hybridized product range, with raw nature and diverse terrains, offering a setting where instinct, striking landscapes and different environments came together in perfect harmony.</p><p><em>“Esperienza Terra represents one of the most authentic expressions of Lamborghini’s DNA beyond the product itself,” said Federico Foschini, Chief Marketing and Sales Officer of Automobili Lamborghini. “Through these experiences, we create a deeper connection between our cars, our clients and extraordinary environments, combining performance, innovation and Italian craftsmanship. With Urus SE, part of our fully hybridized product range alongside Revuelto and Temerario, Lamborghini is today the only super sports car manufacturer offering an entirely hybrid lineup—demonstrating how we can deliver uncompromising emotion across every terrain while advancing a more responsible future.”</em></p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/29.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/28.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/31.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Esperienza Terra is part of Lamborghini’s broader Esperienza platforms, a global program designed to connect clients with the brand through immersive and true-to-place expedition. The program  embodies a distinctive approach to engagement worldwide: on-track formats such as Esperienza Corsa refine driving skills, while Esperienza Avventura explores remote destinations, immersing guests in the authenticity of diverse landscapes and cultures. Esperienza Giro events unfold across picturesque routes where nature, gastronomy and heritage meet the emotion of Lamborghini driving. Within this ecosystem, Esperienza Terra stands out as the most elemental expression—where raw environments, instinctive driving and contemporary luxury converge into a singular journey.<br><br>Esperienza Terra Sardegna reaffirmed Lamborghini’s approach to experiential excellence, translating the brand’s core DNA into a fully immersive environment where performance, Italian identity and exclusivity merge. Designed for a global community of clients, the engaging event combined driving emotion with curated lifestyle moments, creating lasting connections between people, places and Lamborghini super sports cars.</p><p>The adventure began at Petra Segreta Resort &amp; Spa, a secluded five-star retreat nestled in the hills of San Pantaleo. Surrounded by Mediterranean vegetation and sculpted granite formations, the resort offered a refined yet unspoiled Sardinian atmosphere, where contemporary luxury meets natural beauty. From welcome aperitivo to evening gatherings, the location became a gateway to the island’s most genuine spirit.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/34.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/30.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Over the course of the two days, guests explored Sardegna through a dynamic route combining winding asphalt roads and demanding off-road terrains. From rally-inspired tracks to hidden paths carved into the landscape, every stage of the itinerary emphasized a dialogue between driver and environment, where precision, control and emotion defined the drive.</p><p>The Lamborghini Urus SE, the brand’s first plug-in hybrid Super SUV, once again demonstrated its ability to deliver uncompromising performance across every terrain, both on-road and off-road, with versatility and confidence. Its re-engineered 4.0-liter twin-turbo V8, paired with an electric powertrain delivering a combined 800 CV, allowed guests to immerse in a new dimension of performance. With dedicated driving modes and enhanced dynamics, the Urus SE is a benchmark in its segment, seamlessly shifting from near-silent electric driving in the city to the unmistakable roar of Lamborghini power across rugged terrain, reflecting the brand’s forward-looking approach to performance and sustainability.</p><p>Beyond driving, Esperienza Terra Sardegna unfolded as a true lifestyle immersion, offering guests a genuine taste of Sardegna’s atmosphere and character.  During their exploration on board the Urus SE, guests discovered the island through its landscapes, local traditions and authentic moments, embracing Sardegna not as a destination to visit, but as a land to cross, to feel and to listen to. Carefully curated culinary and evening activities further reflected Lamborghini’s commitment to exclusivity and value creation through unique, tailor-made encounters, reinforcing Lamborghini’s concept of luxury as a broader vision of it beyond the car.</p><p>The overall program unfolded as a sensory progression shaped by wind, stone and silence, where the road was never just a route, but a journey of discovery through the untamed spirit of Sardegna.</p><p>This was not simply a destination to reach, but an experience to be lived.</p>"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/55.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/54.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/56.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/51.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/48.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/50.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/58.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/57.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/33.jpg",
+     "mobile": null,
+     "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "Urus"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "Urus"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "Urus"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

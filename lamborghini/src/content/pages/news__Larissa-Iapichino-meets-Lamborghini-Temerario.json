@@ -1,0 +1,218 @@
+{
+ "route": "/news/Larissa-Iapichino-meets-Lamborghini-Temerario",
+ "kind": "pageNews",
+ "title": "Larissa Iapichino meets Lamborghini Temerario",
+ "description": "To celebrate the anniversary, Automobili Lamborghini presents the new Azzurro 20° Ad Personam color",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/cover%20%2816%29.jpg",
+ "date": "27 May 2026",
+ "disclaimer": "Energy consumption (weighted combined): 4,3-6,4 kWh/100 Km plus 10,3-11,2 l/100km; CO2 emissions (weighted combined): 252-272 g/km; CO2 class (weighted combined): G; CO2 class with discharged battery: G; Fuel consumption with discharged battery (combined): 14 l/100km",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Larissa Iapichino meets Lamborghini Temerario",
+   "text": "Super sports athleticism is the perfect blend of beauty, adrenaline and lifestyle in  ‘The Moment Before Performance’, the new video from Lamborghini",
+   "label": "NEWS",
+   "date": "27 May 2026",
+   "variant": "normal",
+   "tags": [
+    "TEMERARIO"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/cover%20%2816%29.jpg",
+     "mobile": null,
+     "alt": "Larissa Iapichino meets Lamborghini Temerario",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>At the first encounter between Italian long jumper Larissa Iapichino and the Lamborghini Temerario, the gold-medallist smiles and says: “She’s a beautiful girl. She is powerful, she has grace and beauty.”<br>The Temerario is in good company. Long jumper Larissa is at the top of her game, most recently winning a gold medal for Italy at the 2025 European Athletics Indoor Championships and a silver medal at the 2026 World Indoor Championships, and is the only Italian woman to reach two Diamond League finals in 2024 and 2025. She now heads into the 2026 outdoor season, culminating in the European Championships and the World Athletics Ultimate Championships.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/1_0.jpg",
+     "mobile": null,
+     "alt": "",
+     "w": 536,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/cover%20%2815%29.jpg",
+     "mobile": null,
+     "alt": "",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Like the Temerario, Larissa is mesmerising: physically honed and focused not only on performance but how her sporting prowess and deep sense of self-knowledge is reflected in her lifestyle. She works daily to produce exceptional athletic achievements while continuing her law studies and, when not in her team’s sporting uniform is a fashionista with a refined sense of personal colour and style. <br><br>“I like to be a lot of things at the same time, it’s important to know yourself, to trust in your abilities,” says Larissa. “That shows in how I approach life, my athletics, my studies, how I look. I express my own style. I like to be prepared, dressed and ready for anything. I can be quiet, elegant, defined but with boldness, a spice. Sport, design, fashion are all similar: to be the best, to produce that special something that sets one apart, there must be the utmost attention to detail.”</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/8.jpg",
+     "mobile": null,
+     "alt": "Larissa Iapichino meets Lamborghini Temerario",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/4.jpg",
+     "mobile": null,
+     "alt": "Larissa Iapichino meets Lamborghini Temerario",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/2.jpg",
+     "mobile": null,
+     "alt": "Larissa Iapichino meets Lamborghini Temerario",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>In the new video from Lamborghini ‘The Moment Before Performance’ Larissa Iapichino encounters the Temerario. Two remarkable personalities with sports, power and a zest for life at their heart… <br>“I am many things at the same time, a split personality. In sport I am fearless, strong and motivated, but there must also be power, elegance and poise in long jump. My engine roars into life the moment I commence the run-up: without the right impulsion and precision it won’t be a successful jump. And the moment before take-off, everything must come together. It is an instant suspended in time, combining every moment of preparation, every hour of training. I convert the pressure to push through the limits and for a second the world stops: this is my launch control moment.”  </p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/2_0.jpg",
+     "mobile": null,
+     "alt": "Larissa Iapichino meets Lamborghini Temerario",
+     "w": 536,
+     "h": 600
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>When the chequered flag control button on its steering wheel is turned, and the driver selects Corsa ‘race’ mode, the Lamborghini Temerario activates its own launch control, propelling itself from 0 to 100 km/h in just 2.7 seconds. Like an athlete at the top of their game, the Lamborghini Temerario fuses power, performance and turns heads with its confident, instantly definable appearance and lifestyle credentials: the Temerario as capable on the track as it is in everyday life. It combines a new V8 twin-turbo engine with three electric motors for a total power output of 920 CV, and is the first and only production super sports car able to reach 10,000 rpm. The High-Performance Electrified Vehicle (HPEV) delivers Lamborghini’s electrification philosophy: ultimate sporting performance with emissions reduction and a super sports car for every day of life.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/3.jpg",
+     "mobile": null,
+     "alt": "Larissa Iapichino meets Lamborghini Temerario",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/5.jpg",
+     "mobile": null,
+     "alt": "Larissa Iapichino meets Lamborghini Temerario",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/img.jpg",
+     "mobile": null,
+     "alt": "Larissa Iapichino meets Lamborghini Temerario",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/Lamborghini%20Temerario%20and%20Larissa%20Iapichino%20%2814%29.jpg",
+     "mobile": null,
+     "alt": "Larissa Iapichino meets Lamborghini Temerario",
+     "w": 9520,
+     "h": 6336
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "TEMERARIO"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "TEMERARIO"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "TEMERARIO"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

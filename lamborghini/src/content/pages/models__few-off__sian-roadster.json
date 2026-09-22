@@ -1,0 +1,593 @@
+{
+ "route": "/models/few-off/sian-roadster",
+ "kind": "pageModelDetail",
+ "title": "Lamborghini Sián Roadster - Technical Specifications, Pictures, Videos",
+ "description": "The first open-top hybrid Lamborghini super sports car to feature a supercapacitor, the Sián Roadster roars with electrified intensity, resonating with the inimitable V12 sound from the most powerful Lamborghini engine to date. Limited to only 19 examples",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian_rds/header_SIAN_rds.jpg",
+ "date": null,
+ "disclaimer": "Energy consumption (combined): 18,5 l/100km; CO2 emissions (combined): 447 g/km; CO2 class: G",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "specs": [
+    {
+     "k": "POWER (CV) / POWER (KW)",
+     "v": "< p > 8 1 9   C V   /   6 0 2   k W < / p >"
+    },
+    {
+     "k": "MAX. SPEED",
+     "v": "< p > & g t ; 3 5 0   k m / h < / p >"
+    },
+    {
+     "k": "0-100 km/h",
+     "v": "< p > & l t ; 2 . 9   s < / p >"
+    }
+   ],
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "Ahead of its time",
+     "subtitle": "Sián Roadster",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian_rds/header_SIAN_rds.jpg",
+       "mobile": null,
+       "alt": "Sián Roadster",
+       "w": 1200,
+       "h": 630
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "valuesBanner",
+   "items": [
+    {
+     "type": "valuesBannerObject",
+     "title": "Max power",
+     "value": "602",
+     "unit": "kW"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "Max speed",
+     "value": ">350",
+     "unit": "km/h"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "0-100 km/h",
+     "value": "<p>&lt;2.9</p>",
+     "unit": "s"
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "text": "The first open-top hybrid Lamborghini super sports car to feature a supercapacitor, the Sián Roadster roars with electrified intensity, resonating with the inimitable V12 sound from the most powerful Lamborghini engine to date. Limited to only 19 examples, the Sián Roadster advances hybrid technology with the world’s first use of a supercapacitor in a materials-science application unique to the industry.",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/Model%3DSian%20Roadster%2C%20Align%3DCenter%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/Model%3DSian%20Roadster%2C%20Align%3DLeft%2C%20Size%3DMobile%2C%20Mode%3DDark.svg",
+    "alt": "Sián Roadster",
+    "w": null,
+    "h": null
+   }
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian_rds/snap_sian_rds.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Sián Roadster",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian_rds/snap_sian_rds.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Sián Roadster",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Exterior",
+   "text": "<p>The futuristic Lamborghini design features long, sculptured contours and distinctive aero wings to define a commanding and powerful profile, a shape that is pure and purposeful. The very low front, enhanced by an integrated carbon fiber splitter and the iconic Lamborghini Y-shaped headlights, optimizes aerodynamic efficiency, for a sensation perceptible from within the open-air cabin.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/model/sian_rds_refresh_2023/overview_desk_2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/model/sian_rds_refresh_2023/ov_m.jpg",
+     "alt": "Lamborghini Sián Roadster",
+     "w": 1920,
+     "h": 707
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Interior",
+   "text": "Lamborghini elevates the design of its hybrid cars with sophisticated aluminum details painted in Oro Electrum (gold), the color Lamborghini has chosen to identify it’s hybrid cars. The purposeful interior of the Sián Roadster embraces this elegant effect with Y-shaped features and distinctive hexagonal accents harkening back to the first Lamborghini Miura. Every touch reflects meticulous attention to detail, from the driver controls to the newly designed air vents produced by special 3D printing, a technology that allows a customer’s initials to be incorporated into the vent design.",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/Interior.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Sián Roadster",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/gallery1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/gallery1-mobile.jpg",
+     "alt": "Lamborghini Sián Roadster",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/gallery2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/gallery2-mobile.jpg",
+     "alt": "Lamborghini Sián Roadster",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/gallery3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/gallery3-mobile.jpg",
+     "alt": "Lamborghini Sián Roadster",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/gallery4-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/gallery4-mobile.jpg",
+     "alt": "Lamborghini Sián Roadster",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "drivingDynamics",
+   "items": [
+    {
+     "type": "drivingDynamicsFeatureObject",
+     "title": "FEATURE HIGHLIGHTS",
+     "subtitle": "MOTOR/IC ENGINE",
+     "text": "<p>The Sián Roadster sports Lamborghini’s innovative supercapacitor application: a world-first technology storing ten times the power of a lithium-ion battery.</p>",
+     "textExtended": [
+      "<p>The Sián Roadster sports Lamborghini’s innovative supercapacitor application: a world-first technology storing ten times the power of a lithium-ion battery. Three times more powerful than a battery of the same weight and three times lighter than a battery producing the same power, the electric system with the supercapacitor and 34 CV e-motor weighs only 34 kg, thus delivering a remarkable weight-to-power ratio of 1.0 kg/CV. The indomitable V12 engine of the Sián Roadster incorporates titanium intake valves and is uprated to 785 CV (577 kW) at 8,500 rpm, thus becoming the most powerful Lamborghini engine ever made, delivering a total of 819 CV (602 kW) and reaching a top speed of over 350 km/h.<br> </p>"
+     ],
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian_rds/driving_dynamics/sian_rds_Engine.png",
+       "mobile": null,
+       "alt": "Lamborghini Sián Roadster",
+       "w": 3405,
+       "h": 1280
+      }
+     ]
+    },
+    {
+     "type": "drivingDynamicsFeatureObject",
+     "title": "FEATURE HIGHLIGHTS",
+     "subtitle": "SMART MATERIALS",
+     "text": "<p>Active cooling vanes on the rear are made with unique materials-science technology patented by Lamborghini.</p>",
+     "textExtended": [
+      "<p>Active cooling vanes on the rear are made with unique materials-science technology patented by Lamborghini. Operation of the vanes is triggered by the reaction of smart-material elements to the temperature generated by the exhaust system, causing them to rotate and providing an elegant and lightweight cooling solution.</p>\r\n\r\n<p> </p>"
+     ],
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian_rds/driving_dynamics/sian_rds_smart_materials.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Sián Roadster",
+       "w": 3405,
+       "h": 1280
+      }
+     ]
+    },
+    {
+     "type": "drivingDynamicsFeatureObject",
+     "title": "FEATURE HIGHLIGHTS",
+     "subtitle": "4-WHEEL STEERING",
+     "text": "<p>The Sián Roadster offers a unique combination of the active steering system (Lamborghini Dynamic Steering) and the rear-steering system (Lamborghini Rear-wheel Steering), delivering maximum dynamic performance.</p>",
+     "textExtended": [
+      "<p>The Sián Roadster offers a unique combination of the active steering system (Lamborghini Dynamic Steering) and the rear-steering system (Lamborghini Rear-wheel Steering), delivering maximum dynamic performance. The LDS system adapts to the speed and the selected driving mode, moving between direct steering and a more indirect mode, while the LRS system manages the rear-steering axle through two electromechanical actuators. This system improves agility at low speeds, while providing optimum vehicle control and greater stability at highway speeds.</p>"
+     ],
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian_rds/driving_dynamics/sian_rds_4ruo_sterz.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Sián Roadster",
+       "w": 3405,
+       "h": 1280
+      }
+     ]
+    },
+    {
+     "type": "drivingDynamicsFeatureObject",
+     "title": "FEATURE HIGHLIGHTS",
+     "subtitle": "4-WHEEL DRIVE",
+     "text": "<p>The 4-wheel-drive system on the Sián Roadster is optimized to work specifically with the new active systems, in particular rear-wheel steering.</p>",
+     "textExtended": [
+      "<p>The 4-wheel-drive system on the Sián Roadster is optimized to work specifically with the new active systems, in particular rear-wheel steering. This system is able to maximize performance and driving pleasure in poor grip situations. Here, torque distribution between the front and rear axles is varied dynamically in real time depending on the selected driving mode and the driving conditions. Additionally, the Sián Roadster makes use of a brand-new Pirelli P Zero Corsa tire design, specifically developed to further enhance the vehicle’s active driver-assistance systems.</p>"
+     ],
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian_rds/driving_dynamics/sian_rds_Traction.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Sián Roadster",
+       "w": 3405,
+       "h": 1280
+      }
+     ]
+    },
+    {
+     "type": "drivingDynamicsFeatureObject",
+     "title": "FEATURE HIGHLIGHTS",
+     "subtitle": "4 ACTIVE SUSPENSION",
+     "text": "<p>The Sián Roadster features magneto-rheological front and rear shock absorbers with pushrod systems, which constantly modify suspension behavior according to the road conditions and the selected driving mode.</p>",
+     "textExtended": [
+      "<p>The Sián Roadster features magneto-rheological front and rear shock absorbers with pushrod systems, which constantly modify suspension behavior according to the road conditions and the selected driving mode. In addition to compensating for roll and undesired movements of the vehicle body, the system is specifically designed to work in concert with the rear-wheel steering system, thus ensuring an ideal response under all conditions.</p>\r\n\r\n<p> </p>"
+     ],
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian_rds/driving_dynamics/sian_rds_Sospensioni.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Sián Roadster",
+       "w": 3405,
+       "h": 1280
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "technicalSpecification",
+   "items": [
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TECHNICAL SPECIFICATIONS",
+     "specs": [
+      {
+       "k": "DISPLACEMENT",
+       "v": "6,498 cm³ (396.5 cu in)"
+      },
+      {
+       "k": "MAX. POWER",
+       "v": "819 CV (602 kW) @ 8,500 rpm"
+      },
+      {
+       "k": "MAX. SPEED",
+       "v": ">350 km/h (217 mph)"
+      },
+      {
+       "k": "ACCELERATION 0-100 KM/H (0-62 MPH)",
+       "v": ""
+      },
+      {
+       "k": "NUMBER OF CYLINDERS",
+       "v": "12"
+      },
+      {
+       "k": "TRANSMISSION",
+       "v": "Electronically controlled all-wheel drive system (Haldex gen. IV) with rear mechanical self-locking differential"
+      },
+      {
+       "k": "Combined consumption*",
+       "v": "18,5 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "447 g/km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "CONSUMPTION",
+     "specs": [
+      {
+       "k": "Combined consumption*",
+       "v": "18,5 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "447 g/km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "IC ENGINE",
+     "specs": [
+      {
+       "k": "engine",
+       "v": "V12, 60°, MPI (Multi Point Injection)"
+      },
+      {
+       "k": "displacement",
+       "v": "6,498 cm³ (396.5 cu in)"
+      },
+      {
+       "k": "bore x stroke",
+       "v": "95 mm x 76.4 mm (3.74 x 3.01 in)"
+      },
+      {
+       "k": "compression ratio",
+       "v": "11.8 ± 0.2"
+      },
+      {
+       "k": "max. power",
+       "v": "785 CV (577 kW) @ 8,500 rpm"
+      },
+      {
+       "k": "max. torque",
+       "v": "720 Nm @ 6,750 rpm"
+      },
+      {
+       "k": "lubrification system",
+       "v": "Dry sump"
+      },
+      {
+       "k": "emission class",
+       "v": "Euro 6 - LEV 3"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "ELECTRIC MOTOR",
+     "specs": [
+      {
+       "k": "Supercapacitor tension supply",
+       "v": "48V"
+      },
+      {
+       "k": "Supercapacitor power density",
+       "v": "2,400 W/kg"
+      },
+      {
+       "k": "max operating current",
+       "v": "600A"
+      },
+      {
+       "k": "max. power",
+       "v": "34 CV"
+      },
+      {
+       "k": "max. torque",
+       "v": "35 Nm"
+      },
+      {
+       "k": "e-machine weight + Supercapacitor",
+       "v": "34 kg"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "ENGINE",
+     "specs": [
+      {
+       "k": "combined power",
+       "v": "819 CV"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TRANSMISSION",
+     "specs": [
+      {
+       "k": "transmission",
+       "v": "Electronically controlled all-wheel drive system (Haldex gen. IV) with rear mechanical self-locking differential"
+      },
+      {
+       "k": "gearbox",
+       "v": "ISR (Independent Shifting Rods) gearbox with 7 speeds, shifting characteristic depending on drive select mode, electric motor works during the shifting and as boost"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "PERFORMANCE",
+     "specs": [
+      {
+       "k": "max. speed",
+       "v": ">350 km/h (217 mph)"
+      },
+      {
+       "k": "acceleration 0-100 km/h (0-62 mph)",
+       "v": ""
+      },
+      {
+       "k": "Acceleration 0-200 km/h (0-124 MPH)",
+       "v": ""
+      },
+      {
+       "k": "braking 100-0 km/h (62-0  mph)",
+       "v": ""
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BODY AND CHASSIS",
+     "specs": [
+      {
+       "k": "chassis",
+       "v": "Carbon fiber monocoque with aluminum front and rear frames"
+      },
+      {
+       "k": "body",
+       "v": "Full carbon fiber body"
+      },
+      {
+       "k": "top roof",
+       "v": "Electrochromic glass fixed on the monocoque roof"
+      },
+      {
+       "k": "mirrors",
+       "v": "Electrically operated, heated and foldable"
+      },
+      {
+       "k": "aerodynamics",
+       "v": "New active areo electrically powered"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "WHEELS",
+     "specs": [
+      {
+       "k": "front rims",
+       "v": "9”J X 20” H2"
+      },
+      {
+       "k": "rear rims",
+       "v": "13”JX21” H2"
+      },
+      {
+       "k": "front tires",
+       "v": "P Zero Corsa 255/30 ZR 20 92Y"
+      },
+      {
+       "k": "rear tires",
+       "v": "P Zero Corsa 355/25 ZR 21 107Y"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "STEERING AND SUSPENSION",
+     "specs": [
+      {
+       "k": "control system",
+       "v": "Electronic Stability Control (integrated ABS and TCS)"
+      },
+      {
+       "k": "suspensions",
+       "v": "Push rod magneto rheologic active front and rear suspension with horizontal dampers and springs"
+      },
+      {
+       "k": "steering type / steering system",
+       "v": "LDS (Lamborghini Dynamic Steering) with variable steering ratio"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BRAKING SYSTEM",
+     "specs": [
+      {
+       "k": "brakes",
+       "v": "Dual hydraulic circuit brake system with vacuum brake booster; front and rear CCB (6-cylinder brake calipers, 4-cylinder brake calipers)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "SAFETY",
+     "specs": [
+      {
+       "k": "airbags",
+       "v": "Front dual stage driver airbag and front adaptive passenger airbag; seats with side “head-thorax” airbags; knee airbags in selected markets"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "DIMENSION",
+     "specs": [
+      {
+       "k": "length",
+       "v": "4,979 mm"
+      },
+      {
+       "k": "width (excluding mirrors)",
+       "v": "2,080 mm"
+      },
+      {
+       "k": "width (including mirrors)",
+       "v": "2,265 mm"
+      },
+      {
+       "k": "height",
+       "v": "1,158 mm"
+      },
+      {
+       "k": "wheelbase",
+       "v": "2,700 mm"
+      },
+      {
+       "k": "DRY WEIGHT",
+       "v": "< p > 1 , 6 4 5   k g < / p >"
+      },
+      {
+       "k": "weight distribution",
+       "v": "43 / 57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "feelTheEngineSection",
+   "title": "Feel the engine",
+   "text": "Plunge yourself into the thrilling sound of an indomitable engine boasting outstanding performance. Raw open-top energy for an unprecedented driving experience.",
+   "items": [
+    {
+     "type": "feelTheEngine",
+     "audio": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/sian_rds_8D.mp3",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/feeltheengine-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/feeltheengine-mobile.jpg",
+       "alt": "Lamborghini Sián Roadster",
+       "w": 1566,
+       "h": 1164
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Company",
+     "subtitle": "Automobili Lamborghini",
+     "href": "https://www.lamborghini.com/en-en/company-old",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/company.png",
+       "mobile": null,
+       "alt": "Lamborghini Sián Roadster",
+       "w": 2880,
+       "h": 1921
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

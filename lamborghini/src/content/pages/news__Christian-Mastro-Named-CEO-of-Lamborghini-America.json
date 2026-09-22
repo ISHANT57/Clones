@@ -1,0 +1,136 @@
+{
+ "route": "/news/Christian-Mastro-Named-CEO-of-Lamborghini-America",
+ "kind": "pageNews",
+ "title": "Christian Mastro Named CEO of Lamborghini America",
+ "description": "Leveraging more than 20 years of experience in the global luxury automotive industry, Mastro brings strong leadership expertise and deep brand knowledge to his new position.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_23_mastro/cover%20%2824%29.jpg",
+ "date": "26 June 2026",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Christian Mastro Named CEO of Lamborghini America",
+   "text": "Leveraging more than 20 years of experience in the global luxury automotive industry, Mastro brings strong leadership expertise and deep brand knowledge to his new position.",
+   "label": "NEWS",
+   "date": "26 June 2026",
+   "variant": "normal",
+   "tags": [
+    "Corporate",
+    "People"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_23_mastro/cover%20%2824%29.jpg",
+     "mobile": null,
+     "alt": "Christian Mastro Named CEO of Lamborghini America",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Automobili Lamborghini has appointed Christian Mastro as Chief Executive Officer of Automobili Lamborghini America, effective July 1. Mastro succeeds Andrea Baldi, who served as CEO of Automobili Lamborghini America since August 2021. Following a period of successful leadership as Interim CEO of Automobili Lamborghini America, Mastro assumes the role on a permanent basis. Based at the company’s regional headquarters in Reston, Virginia, he will lead Lamborghini’s business and operations throughout the Americas as part of the company’s global Marketing and Sales organization, whose strategy is centrally directed from Automobili Lamborghini headquarters in Sant’Agata Bolognese, Italy. <br><br><em>“Christian’s extensive international experience, proven leadership capabilities and comprehensive understanding of the Lamborghini brand make him uniquely positioned to lead the Americas Region into its next chapter,” </em>said Stephan Winkelmann, Chairman and Chief Executive Officer of Automobili Lamborghini. <em>“His strategic vision, customer-centric approach and longstanding commitment to the company will ensure continued success and further strengthen our position across this important market.” </em><br><br>A seasoned automotive executive with more than two decades of international luxury automotive experience, Mastro brings extensive leadership expertise and deep knowledge of the Lamborghini brand to his new role. Starting with Automobili Lamborghini in 2004, Mastro advanced rapidly through the organization, serving as General Manager of the APAC region from 2009 to 2013. He was subsequently appointed EMEA Region Director, a position he held from 2013 to 2018. From 2018 to 2021, he served as Commercial Director at Bugatti, working closely with CEO Stephan Winkelmann. In 2021, Mastro returned to Automobili Lamborghini as Marketing Director, where he has played a pivotal role in shaping the brand’s presence worldwide, including across North America, leading high-profile events and launches such as Monterey Car Week and Art Basel Miami.<br><br>As CEO of Automobili Lamborghini America, Mastro oversees all regional operations, working closely with Lamborghini’s dealer network, clients and partners across North and South America. His appointment reflects the company’s commitment to continued growth, operational excellence and delivering exceptional experiences to customers throughout the region. <br><br>The Americas Region remains one of Lamborghini’s most significant global markets and, under Mastro’s leadership, the company will continue to build on its momentum, supporting its dealer partners, enhancing the customer journey and driving the next phase of growth across North and South America. </p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_23_mastro/2.jpg",
+     "mobile": null,
+     "alt": "Christian Mastro Named CEO of Lamborghini America",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_23_mastro/1.jpg",
+     "mobile": null,
+     "alt": "Christian Mastro Named CEO of Lamborghini America",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate",
+      "People"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate",
+      "People"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate",
+      "People"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

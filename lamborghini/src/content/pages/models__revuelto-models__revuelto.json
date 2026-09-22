@@ -1,0 +1,995 @@
+{
+ "route": "/models/revuelto-models/revuelto",
+ "kind": "pageModelDetail",
+ "title": "Revuelto | Lamborghini.com",
+ "description": "Just before the 60th anniversary of the marque, Lamborghini unveiled Revuelto, the first HPEV (High Performance Electrified Vehicle) hybrid super sports car.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/revuelto/og.jpg",
+ "date": null,
+ "disclaimer": "Energy consumption (weighted combined): 4,7 kWh/100 Km plus 15 l/100km; CO2 emissions (weighted combined): 350 g/km; CO2 class (weighted combined): G; CO2 class with discharged battery: G; Fuel consumption with discharged battery (combined): 17,9 l/100km",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "variant": "right",
+     "title": "FROM NOW ON",
+     "subtitle": "Revuelto",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/revuelto/og.jpg",
+       "mobile": null,
+       "alt": "Revuelto",
+       "w": 1200,
+       "h": 630
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/configuration/ePl9IIpV1dNdcoMgEAfwq-QCmUqaJvrIhwgGDILGDnfp3Qu70HYmmT50-pLMPvxm1yjg37sNW3bbH8i5OdVX-b39nCmyj_a1uZCXps4fnIgkx92ZNPlg5dtpl39dPt3BkaOD_A2OT6lAYkwFGlwqkGpTobpUWVvTpwIRskG6h-3QbJDPYbuRVFlRL6mSRuqlVQgfEJHGiBAVfYUqF8dL7dgROow7HLFIEZxOBdcKz_Bf3Dt8lqCmYsVrxPVa4RGS8QL-BR0KfMWqJ8BCcT1y0_MKqNuRkVUoxKDKUpUwFR5Hhm3YMXzCjlViohmeBxwFtmAn9OXOoddlpMQMxxuMLKPrWrDwindc_MZxp5YyT5zMYsKNKr8pyx3TK6jX5mxfUevcapDVk8_fqDXczfMBpGk7HEGhbz3cz_Gl60xWlLZZ-l8-x7_m8n_S-EzZe77IPUjaz3zdp-o-Nx-fRIs-rQ/exterior?lang=eng&country=it&env=envstudionewday",
+       "external": true,
+       "style": "primary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Revuelto Miura 60° Homage",
+   "text": "Created to celebrate the 60th anniversary of Miura, Revuelto Miura 60° Homage pays tribute to the model that redefined the concept of the super sports car. Limited to 99 examples, it bridges Lamborghini's V12 heritage with the brand's vision.",
+   "video": true,
+   "ctas": [
+    {
+     "label": "DISCOVER MORE",
+     "href": "https://www.lamborghini.com/en-en/models/revuelto-models/revuelto/revuelto-miura-60-homage",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "text": "<p>Unveiled ahead of Lamborghini’s 60th anniversary, Revuelto is the first HPEV hybrid super sports car. Its 1,015 CV powertrain combines a new V12 engine, three electric motors and a dual-clutch e-gearbox, setting new benchmarks in performance, technology and driving emotion.</p>",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/Model%3DRevuelto%2C%20Align%3DCenter%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/revuelto_left_mobile_dark.svg",
+    "alt": "Revuelto | Lamborghini.com",
+    "w": null,
+    "h": null
+   }
+  },
+  {
+   "type": "valuesBanner",
+   "items": [
+    {
+     "type": "valuesBannerObject",
+     "title": "Max power (combined ICE+EE)",
+     "value": "747",
+     "unit": "kW"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "Max speed",
+     "value": ">350",
+     "unit": "km/h"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "0-100 km/h",
+     "value": "2.5",
+     "unit": "s"
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/revuelto/video/video_snap.jpg",
+     "mobile": null,
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 3840,
+     "h": 2160
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/revuelto/video/video_snap.jpg",
+     "mobile": null,
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 3840,
+     "h": 2160
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Monofuselage",
+   "text": "Revuelto introduces a revolutionary carbon-fiber monofuselage inspired by aeronautics, extending the monocoque to the front end. Made with Forged Composites, it improves sustainability while reducing weight, increasing stiffness beyond 40,000 Nm/° and enhancing occupant protection.",
+   "video": true
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Powertrain",
+   "text": "Revuelto redefines Lamborghini engineering with an all-new hybrid V12. Rotated 180° and redesigned for electrification, it features advanced combustion, intake and exhaust systems, reduced weight and higher efficiency. Combined with three e-motors, it delivers 1015 PS and exceeds 350 km/h.",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "V12",
+     "text": "The new naturally aspirated V12, lighter and more powerful than ever, defines the heart of the Revuelto. Paired with the hybrid system, it offers an explosive power delivery and a uniquely emotional soundtrack. A masterpiece of engineering that marks a new era of Lamborghini performance.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_00-Mecha-H_Card-Engine-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_00-Mecha-V_Card-Engine-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Electric Engine",
+     "text": "The Revuelto’s three electric motors deliver instant torque and extreme precision, working in perfect synergy with the V12. This advanced HPEV layout enhances responsiveness and efficiency, turning electrification into a new dimension of performance—pure, immediate, unmistakably Lamborghini.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/mecha/Revuelto_00-Mecha-H_Card-ElectricMotor-last.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/mecha/Revuelto_00-Mecha-V_Card-ElectricMotor-last.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Gearbox",
+     "text": "The compact eight-speed dual-clutch gearbox ensures lightning-fast gear changes and seamless power transfer. Integrated transversely, it enhances weight distribution and agility while working together with the rear electric motor to deliver superior traction and dynamic balance.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/new/Revuelto_00-Mecha-H_Card-Gearbox-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/new/Revuelto_00-Mecha-V_Card-Gearbox-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "LDVI 2.0",
+     "text": "The new LDVI 2.0 enhances vehicle control by managing torque distribution at each wheel in real time. By predicting grip levels and adapting longitudinal and lateral dynamics, it optimizes acceleration, braking and traction to deliver maximum performance and precision.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/mecha/Revuelto_00-Mecha-H_Card-LDVI-last.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/mecha/Revuelto_00-Mecha-V_Card-LDVI-last.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1745,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Feel the Engine",
+     "text": "Use headphones or earphones for an 8D sound experience.",
+     "items": [
+      {
+       "type": "feelTheEngineObject",
+       "audio": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/LB744_Exhaust_MIX8D_230303.m4a",
+       "video": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Aerodynamics",
+   "text": "Revuelto adopts a new aerodynamic strategy focused on efficiency, airflow synergy, brake cooling integration and design-driven solutions, delivering superior performance and pure driving emotion.",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Raised Rear Spoiler",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/27_03_2026/Revuelto_01-Aero-H_Card-RearSpoiler_Opened-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/new/Revuelto_01-Aero-V_Card-RearSpoiler_Opened-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Lowered Rear Spoiler",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/27_03_2026/Revuelto_01-Aero-H_Card-RearSpoiler_Closed-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/new/Revuelto_01-Aero-V_Card-RearSpoiler_Closed-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Vortex Generator",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_01-Aero-H_Card-VortexGenerator-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_01-Aero-V_Card-VortexGenerator-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Side Air Intake",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/27_03_2026/Revuelto_01-Aero-H_Card-SideAirIntake-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/new/Revuelto_01-Aero-V_Card-SideAirIntake_Tr-AB-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery1-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery2-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery3-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery4-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery4-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery5-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/gallery5-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Front lights",
+     "text": "The Y-shaped LED daytime running lights form the unmistakable signature of the Revuelto. Their sharp geometry and advanced lighting technology create a futuristic, assertive presence, illuminating the road with absolute precision while reinforcing the Lamborghini design DNA.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_02-Exterior-H_Card-Headlight-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_02-Exterior-V_Card-Headlight-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "open engine bay",
+     "text": "With the engine bay open, the Revuelto reveals its V12 HPEV in all its sculptural power. Exposed components, premium materials and bold architecture highlight the fusion of innovation and craftsmanship, celebrating the engineering heart of the new flagship.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_02-Exterior-H_Card-EngineBay-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_02-Exterior-V_Card-EngineBay-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "rear / exhausts",
+     "text": "The high-mounted exhausts dominate the rear design, inspired by pure motorsport aesthetics. Combined with the large diffuser and aerodynamic surfaces, they express raw power and functional beauty. The V12 unleashes its signature sound, delivering an unmistakably Lamborghini presence.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_02-Exterior-H_Card-Rear-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/Revuelto_02-Exterior-V_Card-Rear-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Interior",
+   "text": "Revuelto’s interior elevates the “Feel Like a Pilot” philosophy with a driver-centric cockpit, clean volumes and hexagonal elements, creating a futuristic space that connects driver and machine.",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-H_Chapter-Main_Still-B-optim.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-V_Chapter-Main_Still-B-optim.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2640,
+     "h": 1394
+    }
+   ]
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Passenger display",
+     "text": "The passenger display offers an engaging view of the Revuelto’s performance. Real-time data, navigation and entertainment functions allow the passenger to follow every moment of the drive, transforming each journey into a shared Lamborghini experience.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-H_Card-PassengerDisplay_Still-optim.jpg",
+       "mobile": null,
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "HMI",
+     "text": "The new HMI ecosystem features three digital displays with a refined graphic interface designed for clarity and speed. Every interaction is intuitive and driver-focused, enhancing the connection with the Revuelto and delivering a seamless, immersive control experience.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-H_Card-Hmi_Still-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-V_Card-Hmi_Still-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Connect with your Revuelto",
+     "text": "The suite of connected technologies featured in the Revuelto takes the best of two worlds from the services already available for Urus and Huracán to bring driving engagement to a level never experienced before.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-H_Card-Connectivity_Still-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-V_Card-Connectivity_Still-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Driving modes",
+     "text": "Revuelto combines driving and hybrid modes to deliver 13 distinct experiences. Città, Strada, Sport and Corsa adapt the interaction between V12 and e-motors, ranging from all-electric efficiency to uncompromising high-performance driving.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-H_Card-DrivingModes_Still-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/Revuelto_03-Interior-V_Card-DrivingModes_Still-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Virtual cockpit",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/new/Revuelto_03-Interior-H_Card-VirtualCockpit_Still-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_2/cross-fade/new/Revuelto_03-Interior-V_Card-VirtualCockpit_Still-last-optim.jpg",
+       "alt": "Revuelto | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile1-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile2-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile3-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile4-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile4-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile5-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/centrostile5-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "technicalSpecification",
+   "items": [
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TECHNICAL SPECIFICATIONS",
+     "specs": [
+      {
+       "k": "Displacement",
+       "v": "6498.5 cm³ (396.6 cu in)"
+      },
+      {
+       "k": "Max power (combined ICE+EE)",
+       "v": "1015 CV/ 747 kW"
+      },
+      {
+       "k": "Top speed",
+       "v": ">350 km/h"
+      },
+      {
+       "k": "acceleration 0-100 km/h (0-62 mph)",
+       "v": "2.5 s"
+      },
+      {
+       "k": "Combined consumption*",
+       "v": "15 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "350 g/km (WLTP)"
+      },
+      {
+       "k": "Combined power consumption*",
+       "v": "4,7 kWh/100 Km (WLTP)"
+      },
+      {
+       "k": "Combined fuel consumption with discharged battery*",
+       "v": "17,9 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      },
+      {
+       "k": "CO2 efficiency class with discharged battery*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "CONSUMPTION",
+     "specs": [
+      {
+       "k": "Combined consumption*",
+       "v": "15 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "350 g/km (WLTP)"
+      },
+      {
+       "k": "Combined power consumption*",
+       "v": "4,7 kWh/100 Km (WLTP)"
+      },
+      {
+       "k": "Combined fuel consumption with discharged battery*",
+       "v": "17,9 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      },
+      {
+       "k": "CO2 efficiency class with discharged battery*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "INTERNAL COMBUSTION ENGINE",
+     "specs": [
+      {
+       "k": "engine",
+       "v": "V12 NA 6.5 l"
+      },
+      {
+       "k": "displacement",
+       "v": "6498.5 cm³ (396.6 cu in)"
+      },
+      {
+       "k": "bore x stroke",
+       "v": "95 mm x 76.4 mm (3.74 x 3.01 in)"
+      },
+      {
+       "k": "compression ratio",
+       "v": "1:12.6"
+      },
+      {
+       "k": "max. power (kW/CV)",
+       "v": "825 CV (607 kW) @ 9250 rpm"
+      },
+      {
+       "k": "Max power (combined ICE+EE)",
+       "v": "1015 CV/ 747 kW"
+      },
+      {
+       "k": "max. torque",
+       "v": "725 Nm @ 6750 rpm"
+      },
+      {
+       "k": "weight-to-power ratio",
+       "v": "MY26: 1.75 kg/CV MY27: 1.77 kg/CV"
+      },
+      {
+       "k": "lubrication system",
+       "v": "Dry sump"
+      },
+      {
+       "k": "COOLING SYSTEM",
+       "v": "Liquid cooled - dedicated circuit for HV components"
+      },
+      {
+       "k": "ENGINE MANAGEMENT SYSTEM",
+       "v": "PFI - Bosch"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TRANSMISSION",
+     "specs": [
+      {
+       "k": "transmission",
+       "v": "Transversal E-DCT"
+      },
+      {
+       "k": "gearbox",
+       "v": "8 gears"
+      },
+      {
+       "k": "CLUTCH",
+       "v": "Dual clutch"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "HYBRID SYSTEM",
+     "specs": [
+      {
+       "k": "BATTERY",
+       "v": "MY26: Lithium-ion high specific power battery with pouch cells MY27: High Specific Energy Battery with Cylindrical Cells"
+      },
+      {
+       "k": "GENERATOR",
+       "v": "Rear P2-P3 eMotor (110kW @10000rpm)"
+      },
+      {
+       "k": "ELECTRIC ENGINES",
+       "v": "Front e-axle (220kW @3500rpm)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "HYBRID SYSTEM",
+     "specs": [
+      {
+       "k": "BATTERY",
+       "v": "Lithium-ion high specific power battery with pouch cells"
+      },
+      {
+       "k": "Electric Engines",
+       "v": "Rear Axial Flux e-Motor 110 kW 2 Front Axial flux e-Motors 110 kW (each motor)"
+      },
+      {
+       "k": "Capacity of traction battery",
+       "v": "9.5 Ah"
+      },
+      {
+       "k": "Rated voltage of the traction battery",
+       "v": "397.4 V"
+      },
+      {
+       "k": "Manufacturer of the traction battery cells",
+       "v": "LG Energy Solution"
+      },
+      {
+       "k": "Main materials of the traction battery cells",
+       "v": "Nickel, Cobalt, Manganese"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "PERFORMANCE",
+     "specs": [
+      {
+       "k": "top speed",
+       "v": ">350 km/h"
+      },
+      {
+       "k": "acceleration 0-100 km/h (0-62 mph)",
+       "v": "2.5 s"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BODY AND CHASSIS",
+     "specs": [
+      {
+       "k": "FRAME",
+       "v": "Multi-technology carbon fiber monocoque, front structure in Forged Composites"
+      },
+      {
+       "k": "body",
+       "v": "Carbon fiber body, aluminium doors, thermoplastic front and rear bumpers"
+      },
+      {
+       "k": "AERODYNAMICS",
+       "v": "Active rear wing featuring 3 positions according to the different driving modes and driving dynamics"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "WHEELS",
+     "specs": [
+      {
+       "k": "front rims",
+       "v": "20 x 9.5j (21 x 9.5j optional)"
+      },
+      {
+       "k": "rear rims",
+       "v": "21 x 12j (22 x 12.5j optional)"
+      },
+      {
+       "k": "front tires",
+       "v": "265/35 ZRF20 (99Y) XL Bridgestone Potenza Sport RFT (265/30 ZRF21 (96Y) XL Bridgestone Potenza Sport RFT optional)"
+      },
+      {
+       "k": "rear tires",
+       "v": "345/30 ZRF21 (111Y) XL Bridgestone Potenza Sport RFT (355/25 ZRF22 (108Y) XL Bridgestone Potenza Sport RFT optional)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "STEERING AND SUSPENSION",
+     "specs": [
+      {
+       "k": "control system",
+       "v": "ELECTRONIC STABILITY CONTROL (ESC) integrating ABS and TCS with different characteristics according to the driving mode selected"
+      },
+      {
+       "k": "suspension type",
+       "v": "Front and rear double wishbone with LMR dampers - Lamborghini Magneride"
+      },
+      {
+       "k": "steering system",
+       "v": "EPS - Electric Power Steering"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BRAKES",
+     "specs": [
+      {
+       "k": "BRAKES",
+       "v": "CCB Plus (Carbon Ceramic Brakes Plus) brakes with fixed monoblock calipers in aluminum with 10 pistons (front) and 4 pistons (rear)"
+      },
+      {
+       "k": "Carbon ceramic brakes (front)",
+       "v": "410x38mm discs"
+      },
+      {
+       "k": "Carbon ceramic brakes (rear)",
+       "v": "390x32mm discs"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "SAFETY",
+     "specs": [
+      {
+       "k": "airbags",
+       "v": "Driver, passenger, side airbags. Knee airbags only for specific markets"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "DIMENSIONS",
+     "specs": [
+      {
+       "k": "overall length",
+       "v": "4947 mm"
+      },
+      {
+       "k": "overall width (excluding mirrors)",
+       "v": "2038 mm"
+      },
+      {
+       "k": "overall width (including mirrors)",
+       "v": "2266 mm"
+      },
+      {
+       "k": "overall height",
+       "v": "1161 mm"
+      },
+      {
+       "k": "FRONT TRACK",
+       "v": "1720 mm"
+      },
+      {
+       "k": "REAR TRACK",
+       "v": "1701 mm"
+      },
+      {
+       "k": "wheelbase",
+       "v": "2779 mm"
+      },
+      {
+       "k": "dry weight",
+       "v": "< p > M Y 2 6 :   1 7 8 0   k g < b r > M Y 2 7 :   1 7 9 5   k g < / p >"
+      },
+      {
+       "k": "weight distribution (front-rear)",
+       "v": "% 43/57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "title": "DISCOVER MORE",
+   "variant": "slim",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/banner-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/banner-mobile.jpg",
+     "alt": "Revuelto | Lamborghini.com",
+     "w": 2160,
+     "h": 533
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Start configuration",
+     "href": "https://configurator.lamborghini.com/configurator/configuration/ePl9IIpV1dNdcoMgEAfwq-QCmUqaJvrIhwgGDILGDnfp3Qu70HYmmT50-pLMPvxm1yjg37sNW3bbH8i5OdVX-b39nCmyj_a1uZCXps4fnIgkx92ZNPlg5dtpl39dPt3BkaOD_A2OT6lAYkwFGlwqkGpTobpUWVvTpwIRskG6h-3QbJDPYbuRVFlRL6mSRuqlVQgfEJHGiBAVfYUqF8dL7dgROow7HLFIEZxOBdcKz_Bf3Dt8lqCmYsVrxPVa4RGS8QL-BR0KfMWqJ8BCcT1y0_MKqNuRkVUoxKDKUpUwFR5Hhm3YMXzCjlViohmeBxwFtmAn9OXOoddlpMQMxxuMLKPrWrDwindc_MZxp5YyT5zMYsKNKr8pyx3TK6jX5mxfUevcapDVk8_fqDXczfMBpGk7HEGhbz3cz_Gl60xWlLZZ-l8-x7_m8n_S-EzZe77IPUjaz3zdp-o-Nx-fRIs-rQ/exterior?lang=eng&country=it&env=envstudionewday",
+     "external": true,
+     "style": "primary"
+    },
+    {
+     "label": "Download the Brochure",
+     "href": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/revuelto/2026/brochure/03_05/Lamborghini_REVUELTO_DIGITAL_BROCHURE_EN_2026_WCAG.pdf",
+     "external": true,
+     "style": "secondary"
+    }
+   ]
+  },
+  {
+   "type": "connectedCarFeatures",
+   "items": [
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "CONNECTED NAVIGATION SERVICES",
+     "text": "Precise real-time travel, route, and destination updates.",
+     "points": [
+      "First/Last Mile Navigation",
+      "Real-Time Traffic Information / VICS (Japan)",
+      "What3Words",
+      "Map Update Over the Air",
+      "Online POI Search",
+      "Weather Information",
+      "Online Smart Routing",
+      "On/Off Street Parking Information",
+      "Tank Stop Information",
+      "Charging Station Information"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "PEACE OF MIND",
+     "text": "The maximum convenience in managing the status and condition of your car. Your Revuelto right at your fingertips, whenever and wherever you need it.",
+     "points": [
+      "Amazon Alexa Entertainment",
+      "Amazon Alexa Car Management",
+      "Amazon Alexa Home2Car",
+      "Infotainment Over the Air Update",
+      "Online Dealer Appointment",
+      "Car Finder (*)",
+      "Remote Horn & Light (*)",
+      "Remote Lock/Unlock (*)",
+      "Vehicle Status Report (*)",
+      "Remote Trip Statistics (*)"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "SAFETY AND SECURITY",
+     "text": "Advanced assistance services to monitor your vehicle anywhere in the world.",
+     "points": [
+      "Online Roadside Assistance",
+      "Speed Alert (*)",
+      "Curfew Alert (*)",
+      "Valet Alert (*)",
+      "Geofencing Alert (*)",
+      "Stolen Vehicle Locator",
+      "Antitheft Alarm Notification",
+      "Lamborghini Vehicle Tracking System",
+      "Emergency Call"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "ENTERTAINMENT",
+     "text": "Cutting-edge features that make the driving experience even more enjoyable and engaging.",
+     "points": [
+      "Smartphone Interface",
+      "Online Radio"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "FUN-TO-DRIVE",
+     "text": "Innovative services aimed at improving driving pleasure and your skills as a driver.",
+     "points": [
+      "Board Diaries"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "smartTitle",
+   "title": "RELATED NEWS",
+   "ctas": [
+    {
+     "label": "View more",
+     "href": "/news",
+     "external": false,
+     "style": "tertiary"
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "tags": [
+    "Revuelto"
+   ],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Revuelto SV: The Quantum of Driving",
+     "text": "Lamborghini unveils the latest heir to the legendary SV lineage: a 1,065 CV V12 hybrid that redefines the boundaries of driving emotion.",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_14_revuelto_sv/cover1.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Revuelto SV: The Quantum of Driving",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/Lamborghini-Revuelto-SV-The-Quantum-of-Driving",
+     "date": "14 August 2026",
+     "ts": 1786723200
+    },
+    {
+     "type": "newsCard",
+     "title": "Revuelto Impavido: Inspired by Bushido",
+     "text": "A Japan-exclusive series of 25 individually numbered Revuelto super sports cars celebrates Lamborghini's 25th anniversary in the Japanese market",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_20_revuelto/coversito.jpg",
+       "mobile": null,
+       "alt": "Revuelto Impavido: Inspired by Bushido",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/revuelto-impavido-inspired-bushido",
+     "date": "21 July 2026",
+     "ts": 1784620800
+    },
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Revuelto NA63: Tribute to North America",
+     "text": "Automobili Lamborghini presents the Revuelto NA63, a limited-edition of its first V12 High Performance Electrified Vehicle (HPEV), created to celebrate the brand’s most important market.",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_12_rev/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Revuelto NA63: Tribute to North America",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-revuelto-na63-tribute-north-america",
+     "date": "12 May 2026",
+     "ts": 1778590800
+    }
+   ]
+  }
+ ]
+}

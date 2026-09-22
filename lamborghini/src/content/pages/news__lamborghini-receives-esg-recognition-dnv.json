@@ -1,0 +1,147 @@
+{
+ "route": "/news/lamborghini-receives-esg-recognition-dnv",
+ "kind": "pageNews",
+ "title": "Lamborghini receives the ESG Recognition from DNV",
+ "description": "An achievement that establishes the Sant’Agata Bolognese-based company as a leading player in the automotive sector for its structured approach to sustainability.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_13_dnv/cover.jpg",
+ "date": "13 May 2026",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Lamborghini receives the ESG Recognition from DNV",
+   "text": "An achievement that establishes the Sant’Agata Bolognese-based company as a leading player in the automotive sector for its structured approach to sustainability.",
+   "label": "NEWS",
+   "date": "13 May 2026",
+   "variant": "normal",
+   "tags": [
+    "Corporate",
+    "Sustainability"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_13_dnv/cover.jpg",
+     "mobile": null,
+     "alt": "Lamborghini receives the ESG Recognition from DNV",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Automobili Lamborghini announces it has received the ESG Recognition from DNV—a leading global certification body—which is awarded to companies that adopt certified management systems in support of their commitment across the three Environmental, Social, and Governance dimensions. For the House of Sant’Agata Bolognese, this achievement underscores a distinctive commitment in the sector, highlighting a journey founded on international standards and on a comprehensive system of certifications that governs key areas such as environment, health and safety, quality, information security, and privacy.<br><br>DNV's ESG Recognition confirms that a company uses certified management systems to support its ESG practices. It is not an assessment of performance against a specific model or set of metrics, but rather the recognition of a structured approach, based on international standards and on the continuous improvement of business processes. <br><br>The official presentation of the recognition took place at the Automobili Lamborghini headquarters in Sant'Agata Bolognese, in the presence of DNV representatives and the company's management.<br><br><em>\"Achieving DNV's ESG Recognition highlights a journey built over time through international standards, specialized expertise, and management systems integrated into business processes. For Automobili Lamborghini, this achievement confirms the commitment to translate ESG principles into concrete and verifiable practices, consistent with the company's strategy,\"</em> said Ranieri Niccoli, Chief Manufacturing Officer of Automobili Lamborghini.<br><br>Barbara Frencia, CEO of Business Assurance at DNV, adds: <em>\"In a complex landscape such as ESG, leadership is recognized by the ability to translate principles into action. With the ESG Recognition, we are not expressing an opinion but confirming the fact that Automobili Lamborghini has implemented a certifiable approach in support of its sustainability strategy. Having multiple management systems certified to recognized standards, support company commitments in each of the E, S, and G dimensions and demonstrates to stakeholders how these are systematically translated into measurable operational performance.\"</em></p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_13_dnv/c2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini receives the ESG Recognition from DNV",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_13_dnv/c1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini receives the ESG Recognition from DNV",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_13_dnv/c3.jpg",
+     "mobile": null,
+     "alt": "Lamborghini receives the ESG Recognition from DNV",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Underpinning the recognition are certifications to a main standard within each of the three ESG dimensions. Within environment, the ISO 14001 certification attests to the adoption of a structured environmental management system, focused on the control and continuous improvement of environmental performance. ISO 45001 confirms the company's commitment to occupational health and safety management, through processes and tools dedicated to safeguard people and promote a safe working environment. For Governance, ISO 9001 certifies Automobili Lamborghini’s Quality Management System, which governs and improves business processes as well as the organization, documentation, and resources that regulate quality-related activities. <br><br>These are accompanied by additional certifications that expand the scope of the recognition and reinforce Automobili Lamborghini's governance on ESG issues, from ISO 50001 for the energy management system to EMAS for the Eco-Management and Audit Scheme. All management systems and certifications are managed by an Automobili Lamborghini cross-functional team with a process perspective, in support of continuous improvement and compliance with the reference standard.<br><br>The House of Sant’Agata Bolognese has also renewed its company-wide certifications for ISO/IEC 27001 for Information Security and ISO/IEC 27701 for the Personal Information Management System. Extending to the entire business lifecycle, from design and production to after-sales, these certifications confirm the robustness of the processes adopted for information security management and personal data protection, safeguarding corporate know-how and heritage, as well as the privacy of customers and employees.<br><br>The ESG recognition from DNV reflects the structured approach to governance over key areas that Automobili Lamborghini has adopted, from the management of environmental impacts to the health and safety of people, from process quality to information security and personal data protection.<br><br>For Automobili Lamborghini, this achievement confirms the centrality of sustainability issues in the company's vision and reinforces the journey undertaken by the company in integrating these principles into its processes and operational standards.</p>"
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate",
+      "Sustainability"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate",
+      "Sustainability"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate",
+      "Sustainability"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

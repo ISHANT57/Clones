@@ -1,0 +1,162 @@
+{
+ "route": "/news/macron-and-lamborghini-launch-new-activewear-collection",
+ "kind": "pageNews",
+ "title": "Macron and Lamborghini Launch New Activewear Collection",
+ "description": "A high-performance collaboration redefining style in motion, blending technology, comfort and distinctive character",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/cover.jpg",
+ "date": "15 May 2026",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Macron and Lamborghini Launch New Activewear Collection",
+   "text": "A high-performance collaboration redefining style in motion, blending technology, comfort and distinctive character",
+   "label": "NEWS",
+   "date": "15 May 2026",
+   "variant": "normal",
+   "tags": [
+    "Brand Extension"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/cover.jpg",
+     "mobile": null,
+     "alt": "Macron and Lamborghini Launch New Activewear Collection",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Macron and Automobili Lamborghini present the new Activewear collection, the second chapter of a collaboration conceived to bring Lamborghini’s unmistakable DNA into the world of running and fitness by combining performance, innovation and distinctive style. The collection represents the natural evolution of a robust partnership focused on excellence, further expanding the journey already begun with the Lamborghini Squadra Corse collection and the related Replica line.<br><br>Launched just over a year ago, the partnership between Macron and Automobili Lamborghini is built on shared values such as innovation, the pursuit of performance and meticulous attention to detail: two brands operating in different fields, yet united by the same ambition to constantly push boundaries and redefine standards in their respective industries. It’s a bond deeply rooted in the territory they share: the heart of Emilia-Romagna, where Motor Valley and Sport Valley coexist, creating a unique ecosystem of Italian excellence that speaks to the world.<br><br><em>“This new collection stems from a strong bond with the territory we share, a unique environment where performance, innovation and passion take shape every day,”</em> said Christian Mastro, Marketing Director of Automobili Lamborghini. <em>“Together with Macron, we have translated the Lamborghini DNA into a line that best expresses our vision, a project that values authenticity, research and attention to detail, representing the finest Italian craftsmanship.”</em></p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/nuove/c1.jpg",
+     "mobile": null,
+     "alt": "Macron and Lamborghini Launch New Activewear Collection",
+     "w": 1000,
+     "h": 1200
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/nuove/c2.jpg",
+     "mobile": null,
+     "alt": "Macron and Lamborghini Launch New Activewear Collection",
+     "w": 1000,
+     "h": 1200
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/nuove/c3.jpg",
+     "mobile": null,
+     "alt": "Macron and Lamborghini Launch New Activewear Collection",
+     "w": 1000,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>The new Activewear collection is designed for the brand’s community of enthusiasts and for all running and fitness lovers. Created to support every phase of athletic activity, it combines premium materials and advanced technical solutions with a bold, contemporary aesthetic. The range is fully developed for both men and women, featuring garments that express a refined balance between functionality, technology and design, in line with the approach that guides the development of Lamborghini cars and Macron collections.<br><br>The collection also stands out for its use of eco-sustainable fabrics, confirming both companies’ concrete commitment to responsible innovation. All ECO fabrics used are made from 100% recycled polyester yarn derived from PET (polyethylene terephthalate) and are certified by the Global Recycled Standard, the leading international certification for sustainable textile products made from recycled materials.<br><br><em>“This collaboration stems from the coming together of two Italian brands that share the same focus on performance, design and quality,”</em> said Francesco Martinelli, Chief Business Officer, BU Technical Sponsorships. <em>“Together with Lamborghini, we worked on a collection capable of translating these values into a contemporary language, through garments that combine material research, functionality and aesthetics. The final result is a project that expresses a shared vision of activewear, rooted in Italian style.”</em><br><br>All details regarding the new Macron x Automobili Lamborghini Activewear collection, the Lamborghini Squadra Corse collection and the Macron x Automobili Lamborghini Replica line are available at macron.com in a dedicated Lamborghini section, as well as on lamborghinistore.com and at the Lamborghini Store in Sant’Agata Bolognese. </p>"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/nuove/s1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/nuove/s2nm.jpg",
+     "alt": "Macron and Lamborghini Launch New Activewear Collection",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/nuove/s2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/nuove/s1nm.jpg",
+     "alt": "Macron and Lamborghini Launch New Activewear Collection",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

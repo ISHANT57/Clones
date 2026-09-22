@@ -1,0 +1,736 @@
+{
+ "route": "/models/few-off/fenomeno",
+ "kind": "pageModelDetail",
+ "title": "Lamborghini Fenomeno | Lamborghini.com",
+ "description": "The Lamborghini Fenomeno is a groundbreaking super sports car, with a limited-edition of just 29 units.",
+ "ogImage": null,
+ "date": null,
+ "disclaimer": "The vehicle is not yet offered for sale and is therefore not subject to Directive 1999/94/EC. The fuel consumption and emissions data is in the type approval stage",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "variant": "right",
+     "title": "Few-off",
+     "subtitle": "Fenomeno"
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "text": "<p>Lamborghini Fenomeno is the latest Few-Off super sports car, produced in just 29 units to celebrate exclusivity and the 20th anniversary of Centro Stile. It features the most powerful Lamborghini V12 ever, combined with three electric motors for a total output of 1,080 CV.</p>",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/fenomeno/fenomeno_center_dark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/limited_series/fenomeno/fenomeno_center_dark_m.svg",
+    "alt": "Lamborghini Fenomeno | Lamborghini.com",
+    "w": null,
+    "h": null
+   }
+  },
+  {
+   "type": "valuesBanner",
+   "items": [
+    {
+     "type": "valuesBannerObject",
+     "title": "Max power (combined ICE+EE)",
+     "value": "795",
+     "unit": "kW"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "Max speed",
+     "value": ">350",
+     "unit": "km/h"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "0-100 km/h",
+     "value": "2.4",
+     "unit": "s"
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Design",
+   "text": "Fenomeno introduces Hyperdesign, a new style manifesto blending form and function. Bold racing-inspired intakes, futuristic Y-shaped lights and a long-tail profile define a striking, unmistakable silhouette.",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Front",
+     "text": "The front of Fenomeno expresses Hyperdesign through bold, race-inspired air intakes and futuristic Y-shaped signature lights. Aerodynamic elements are fully integrated into the form, emphasizing width, aggression and functional airflow efficiency, while debuting the updated Lamborghini logo.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_02-Exterior-H_Card-Front-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_02-Exterior-V_Card-Front-last-optim.jpg",
+       "alt": "Lamborghini Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Side",
+     "text": "The side profile draws inspiration from the long-tail concept of the Essenza SCV12, reinterpreting the Lamborghini silhouette with sculpted surfaces and powerful volumes. Color contrasts enhance muscularity, while the proportions convey speed, tension and aerodynamic purpose.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_02-Exterior-H_Card-Side-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_02-Exterior-V_Card-Side-last-optim.jpg",
+       "alt": "Lamborghini Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Rear",
+     "text": "The rear design is defined by a continuous line separating the body from the wheels. Vertical Y-shaped signature lights connect the diffuser to the hexagonal exhaust, while carbon-fiber elements and turbine-style single-nut rims reinforce the car’s futuristic identity.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_02-Exterior-H_Card-Rear-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_02-Exterior-V_Card-Rear-last-optim.jpg",
+       "alt": "Lamborghini Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Aerodynamics",
+   "text": "Fenomeno’s aerodynamics maximize efficiency and stability through air curtains, S-Duct technology, NACA-inspired solutions and a concave roof directing airflow to a mobile rear wing.",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Side",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_01-Aero-H_Card-Side-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_01-Aero-V_Card-Side-last-optim.jpg",
+       "alt": "Lamborghini Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Raised Rear Spoiler",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/new/Fenomeno_01-Aero-H_Card-RearSpoiler_Opened-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/new/Fenomeno_01-Aero-V_Card-RearSpoiler_Opened-last-optim.jpg",
+       "alt": "Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Lowered Rear Spoiler",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/30_03_2026/Fenomeno_01-Aero-H_Card-RearSpoiler_Closed-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/30_03_2026/Fenomeno_01-Aero-V_Card-RearSpoiler_Closed-last-optim.jpg",
+       "alt": "Lamborghini Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s1m.jpg",
+     "alt": "Lamborghini Fenomeno | Lamborghini.com",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s2m.jpg",
+     "alt": "Lamborghini Fenomeno | Lamborghini.com",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s3.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s3m.jpg",
+     "alt": "Lamborghini Fenomeno | Lamborghini.com",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s4.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s4m.jpg",
+     "alt": "Lamborghini Fenomeno | Lamborghini.com",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s5.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/s5m.jpg",
+     "alt": "Lamborghini Fenomeno | Lamborghini.com",
+     "w": 2560,
+     "h": 1460
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Powertrain and Performance",
+   "text": "Fenomeno features a hybrid system pairing a 6.5-liter naturally aspirated V12 with three electric motors, delivering 1,080 CV. It accelerates from 0–100 km/h in 2.4 seconds, reaches 200 km/h in 6.7 seconds and exceeds 350 km/h, setting new performance standards.",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Dampers and braking system",
+     "text": "Fenomeno features CCM-R Plus carbon-ceramic brakes with 3D long-fiber technology, ensuring exceptional friction, durability and braking consistency. Racing-derived, manually adjustable suspensions optimize kinematics and precision, delivering extreme performance and control on both road and track.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_00-Mecha-H_Card-Suspensions-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/Fenomeno_00-Mecha-V_Card-DumpersBreakingSystem-last-optim.jpg",
+       "alt": "Lamborghini Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "V12",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/27_03_2026/Fenomeno_00-Mecha-H_Card-Engine-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/new/Fenomeno_00-Mecha-V_Card-Engine-last-optim.jpg",
+       "alt": "Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Electric Motor",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/27_03_2026/Fenomeno_00-Mecha-H_Card-ElectricMotor-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/new/Fenomeno_00-Mecha-V_Card-ElectricMotor-last-optim.jpg",
+       "alt": "Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Gearbox",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/27_03_2026/Fenomeno_00-Mecha-H_Card-Gearbox-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/new/Fenomeno_00-Mecha-V_Card-Gearbox-last-optim.jpg",
+       "alt": "Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Interior",
+   "text": "The Fenomeno cockpit embodies the “Feel like a pilot” philosophy with a racing steering wheel, digital-only interfaces and extensive carbon fiber. Ambient lighting and Ad Personam options create a futuristic, highly personalized environment."
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Carbon racing seats",
+     "text": "The carbon-fiber racing seats emphasize the “Feel like a pilot” philosophy, offering an authentic motorsport driving position. Lightweight construction, sculpted shapes and premium finishes ensure maximum support, control and exclusivity, while remaining fully customizable through Ad Personam.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/Fenomeno_03-Interior-H_Card-Seat_Still-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/Fenomeno_03-Interior-V_Card-Seat_Still-optim.jpg",
+       "alt": "Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Carbon door panels",
+     "text": "Carbon-fiber door panels contribute to the cabin’s minimalist, racing-inspired design. Integrated functional elements, 3D-printed air vents and ambient lighting create a high-tech atmosphere, strengthening the connection between driver and machine with aerospace-inspired precision.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/Fenomeno_03-Interior-H_Card-Door_Still-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/Fenomeno_03-Interior-V_Card-Door_Still-optim.jpg",
+       "alt": "Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "HMI",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/new/Fenomeno_03-Interior-H_Card-Hmi_Still-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/fenomeno_2/cross-fade/new/Fenomeno_03-Interior-V_Card-Hmi_Still-last-optim.jpg",
+       "alt": "Fenomeno | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/cs1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/cs1m.jpg",
+     "alt": "Lamborghini Fenomeno | Lamborghini.com",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/cs2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/cs2m.jpg",
+     "alt": "Lamborghini Fenomeno | Lamborghini.com",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/cs3.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/fenomeno/refresh/cs3m.jpg",
+     "alt": "Lamborghini Fenomeno | Lamborghini.com",
+     "w": 2560,
+     "h": 1460
+    }
+   ]
+  },
+  {
+   "type": "technicalSpecification",
+   "items": [
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TECHNICAL SPECIFICATIONS",
+     "specs": [
+      {
+       "k": "Displacement",
+       "v": "V12 6,498cm³ 60° dry sump"
+      },
+      {
+       "k": "Max Power (combined ICE+EE)",
+       "v": "795 Kw / 1080 CV"
+      },
+      {
+       "k": "Top Speed",
+       "v": ">350 km/h"
+      },
+      {
+       "k": "Acceleration 0-100 km/h",
+       "v": "2.4 s"
+      },
+      {
+       "k": "Combined consumption*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined power consumption*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined fuel consumption with discharged battery*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "CO2 efficiency class with discharged battery*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "CONSUMPTION",
+     "specs": [
+      {
+       "k": "Combined consumption*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined power consumption*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined fuel consumption with discharged battery*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      },
+      {
+       "k": "CO2 efficiency class with discharged battery*",
+       "v": "The fuel consumption and emissions data is in the type approval stage"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "POWERTRAIN",
+     "specs": [
+      {
+       "k": "Engine",
+       "v": "V12"
+      },
+      {
+       "k": "Displacement",
+       "v": "6,498 cm³"
+      },
+      {
+       "k": "Bore and stroke",
+       "v": "95 x 76.4 mm"
+      },
+      {
+       "k": "Compression ratio",
+       "v": "12.6 : 1"
+      },
+      {
+       "k": "Max power @ rpm (ICE)",
+       "v": "835 CV / 623 Kw @ 9,250 rpm"
+      },
+      {
+       "k": "Max power (combined ICE+EE)",
+       "v": "795 Kw / 1080 CV"
+      },
+      {
+       "k": "Max torque @ rpm (ICE)",
+       "v": "725 Nm @ 6,750 rpm"
+      },
+      {
+       "k": "Cooling system",
+       "v": "Liquid-cooled"
+      },
+      {
+       "k": "Electric motors",
+       "v": "Front axle YASA axial flux permanent magnet motors  rear axle radial flux permanent magnet motor (motor / generator / engine starter)"
+      },
+      {
+       "k": "Lubrication system",
+       "v": "Dry sump"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TRANSMISSION",
+     "specs": [
+      {
+       "k": "Transmission",
+       "v": "8-speed dual-clutch automatic transmission (DCT)"
+      },
+      {
+       "k": "Gearbox",
+       "v": "Transverse configuration"
+      },
+      {
+       "k": "Clutch",
+       "v": "Dual-clutch system"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "HYBRID SYSTEM",
+     "specs": [
+      {
+       "k": "Battery",
+       "v": "Lithium-ion high specific power battery with cylindrical cells"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "PERFORMANCE",
+     "specs": [
+      {
+       "k": "Max Speed",
+       "v": ">350 km/h"
+      },
+      {
+       "k": "Acceleration 0-100 km/h",
+       "v": "2.4 s"
+      },
+      {
+       "k": "Acceleration 0-200 km/h",
+       "v": "6.7s"
+      },
+      {
+       "k": "Braking 100-0 km/h",
+       "v": "30 m"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BODY AND CHASSIS",
+     "specs": [
+      {
+       "k": "Frame",
+       "v": "Multi-technology carbon fiber monocoque"
+      },
+      {
+       "k": "Body",
+       "v": "Multi-material approach combining Carbon Fiber Reinforced Plastic (CFRP) and aluminum"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "WHEELS",
+     "specs": [
+      {
+       "k": "Tyres – Front",
+       "v": "265/30"
+      },
+      {
+       "k": "Tyres – Rear",
+       "v": "355/25"
+      },
+      {
+       "k": "Front rims",
+       "v": "21'"
+      },
+      {
+       "k": "Rear rims",
+       "v": "22'"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BRAKING SYSTEM",
+     "specs": [
+      {
+       "k": "Brakes",
+       "v": "CCMR-PLUS"
+      },
+      {
+       "k": "Front brakes",
+       "v": "420 x 40 mm"
+      },
+      {
+       "k": "Rear brakes",
+       "v": "410 x 32 mm"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "SAFETY",
+     "specs": [
+      {
+       "k": "Airbags",
+       "v": "6"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "DIMENSIONS",
+     "specs": [
+      {
+       "k": "Wheelbase",
+       "v": "2,779 mm"
+      },
+      {
+       "k": "Length",
+       "v": "5,036 mm"
+      },
+      {
+       "k": "Width (excluding mirrors)",
+       "v": "2,072 mm"
+      },
+      {
+       "k": "Width (including mirrors)",
+       "v": "2,266 mm"
+      },
+      {
+       "k": "Height",
+       "v": "1,161 mm"
+      },
+      {
+       "k": "Front track",
+       "v": "1,730 mm"
+      },
+      {
+       "k": "Rear track",
+       "v": "1,711 mm"
+      },
+      {
+       "k": "Dry weight*",
+       "v": "1,772 kg"
+      },
+      {
+       "k": "Weight-to-power ratio",
+       "v": "1.64 kg/CV"
+      },
+      {
+       "k": "Weight distribution (front-rear)",
+       "v": "43% front - 57% rear"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "STEERING & SUSPENSION",
+     "specs": [
+      {
+       "k": "Electronic Stability Control (ESC)",
+       "v": ""
+      },
+      {
+       "k": "Steering",
+       "v": "Electric Power Steering (EPS)"
+      },
+      {
+       "k": "Suspension type",
+       "v": "Front and rear double wishbone suspension"
+      },
+      {
+       "k": "Damping system",
+       "v": "Passive dampers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "smartTitle",
+   "title": "RELATED NEWS",
+   "ctas": [
+    {
+     "label": "View more",
+     "href": "/news",
+     "external": false,
+     "style": "tertiary"
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "tags": [
+    "Fenomeno"
+   ],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Fenomeno Roadster: Design Through Mitja Borkert’s Eyes",
+     "text": "Mitja Borkert guides us through the essence of the new Fenomeno Roadster, revealing every design detail.",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_16_design/cover.jpg",
+       "mobile": null,
+       "alt": "Design with Mitja",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "https://www.lamborghini.com/en-en/news/design-mitja",
+     "date": "19 June 2026",
+     "ts": 1781877600
+    },
+    {
+     "type": "newsCard",
+     "title": "Fenomeno Roadster: Lamborghini’s most powerful open-top",
+     "text": "Exclusive run of 15 units for the 1080 CV hybrid V12 open-top",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_09_rds/nuovacover.jpg",
+       "mobile": null,
+       "alt": "Fenomeno Roadster: Lamborghini’s most powerful open-top",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "https://www.lamborghini.com/en-en/news/fenomeno-roadster-lamborghini%E2%80%99s-most-powerful-open-top",
+     "date": "9 May 2026",
+     "ts": 1778349600
+    },
+    {
+     "type": "newsCard",
+     "title": "Elena Salmistraro x Lamborghini Fenomeno: Sculpting the Soul",
+     "text": "Celebrated Italian designer Elena Salmistraro is captivated by the emotive energy of the Lamborghini Fenomeno",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/02_24_soul/cover1.jpg",
+       "mobile": null,
+       "alt": "Elena Salmistraro x Lamborghini Fenomeno: Sculpting the Soul",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "https://www.lamborghini.com/en-en/news/elena-salmistraro-x-lamborghini-fenomeno-sculpting-soul",
+     "date": "24 February 2026",
+     "ts": 1771929000
+    }
+   ]
+  }
+ ]
+}

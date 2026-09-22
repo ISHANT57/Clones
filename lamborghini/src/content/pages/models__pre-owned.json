@@ -1,0 +1,155 @@
+{
+ "route": "/models/pre-owned",
+ "kind": "pageSelezione",
+ "title": "Selezione Lamborghini - Certified Pre-Owned Program",
+ "description": "Selezione Lamborghini Certified Pre-Owned is the official program that guarantees total peace of mind and safety for new buyers of pre-owned Lamborghini cars.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/selezione_slider_02.jpg",
+ "date": null,
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "ctas": [
+    {
+     "label": "Find your used car",
+     "href": "https://preowned.lamborghini.com/en_gb/",
+     "external": true,
+     "style": "primary"
+    }
+   ],
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "SELEZIONE LAMBORGHINI",
+     "subtitle": "CERTIFIED PRE-OWNED PROGRAM",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/overview/09_08/09_08_selezione_slide_01.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/overview/09_08/09_08_selezione_slide_01_m.jpg",
+       "alt": "Selezione Lamborghini - Certified Pre-Owned Program",
+       "w": 1920,
+       "h": 1080
+      }
+     ]
+    },
+    {
+     "type": "heroBannerSlide",
+     "title": "SELEZIONE LAMBORGHINI",
+     "subtitle": "CERTIFIED PRE-OWNED PROGRAM",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/selezione_slider_02.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/selezione_slider_02b_m.jpg",
+       "alt": "Selezione Lamborghini - Certified Pre-Owned Program",
+       "w": 1920,
+       "h": 1080
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "text": "<p>Selezione Lamborghini Certified Pre-Owned is the official program that guarantees total peace of mind and safety for new buyers of pre-owned Lamborghini cars. <br>The pre-owned Lamborghini is selected based on a thorough certification process and prepared for sale by qualified technicians of the House of the Raging Bull, using exclusively original spare parts.<br>Customers can also take advantage of the Lamborghini warranty and roadside assistance service for up to 24 months. <br>The Selezione Lamborghini Certified Pre-Owned program is only available at the Authorized Dealerships and Service Centers. <br> </p>",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/logo%20copy.png",
+    "mobile": null,
+    "alt": "Selezione Lamborghini - Certified Pre-Owned Program",
+    "w": 435,
+    "h": 115
+   },
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/Urus.jpg",
+     "mobile": null,
+     "alt": "Pre-owned | Lamborghini",
+     "w": 800,
+     "h": 800
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Find your used car",
+     "href": "https://preowned.lamborghini.com/en_gb/",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "imagesS",
+   "title": "THE SELEZIONE LAMBORGHINI",
+   "subtitle": "CERTIFIED PRE-OWNED WARRANTY",
+   "text": "<p>Lamborghini pre-owned cars in the Selezione program are covered by an additional Lamborghini warranty ranging from a minimum of 12 to a maximum of 24 months. The warranty covers parts and labor and ensures that all operations are carried out by qualified Lamborghini technicians using only original components. <br>\r\n </p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/s/selezione_s1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/s/selezione_s1_m.jpg",
+     "alt": "Selezione Lamborghini - Certified Pre-Owned Program",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/Huracan.jpg",
+     "mobile": null,
+     "alt": "",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/s/selezione_s3.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/s/selezione_s3_m.jpg",
+     "alt": "Selezione Lamborghini - Certified Pre-Owned Program",
+     "w": 800,
+     "h": 800
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/s/selezione_s4.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/s/selezione_s4_m.jpg",
+     "alt": "Selezione Lamborghini - Certified Pre-Owned Program",
+     "w": 1920,
+     "h": 700
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>DISCLAIMER<br>\r\nTerms and conditions of the Selezione Program may vary from country to country and the language selected. In some countries, the program may be provided by an insurance partner. For detailed information, please consult the official Lamborghini network.</p>"
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "PRE-OWNED CAR",
+     "subtitle": "FIND YOUR",
+     "href": "https://preowned.lamborghini.com/en_gb/",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/pre_owned_loc.jpg",
+       "mobile": null,
+       "alt": "Selezione Lamborghini - Certified Pre-Owned Program",
+       "w": 953,
+       "h": 570
+      }
+     ]
+    },
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "ORIGINALI",
+     "subtitle": "ACCESSORI",
+     "href": "https://www.lamborghini.com/en-en/accessories",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/Selezione/2020/accessori_or.jpg",
+       "mobile": null,
+       "alt": "Selezione Lamborghini - Certified Pre-Owned Program",
+       "w": 953,
+       "h": 570
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

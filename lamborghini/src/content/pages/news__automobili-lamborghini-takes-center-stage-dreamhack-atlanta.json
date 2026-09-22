@@ -1,0 +1,163 @@
+{
+ "route": "/news/automobili-lamborghini-takes-center-stage-dreamhack-atlanta",
+ "kind": "pageNews",
+ "title": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+ "description": "From urban activations to immersive festival experiences, Lamborghini strengthens its presence within the global gaming and digital entertainment ecosystem",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_18_atlanta/coversito.jpg",
+ "date": "18 May 2026",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+   "text": "From urban activations to immersive festival experiences, Lamborghini strengthens its presence within the global gaming and digital entertainment ecosystem",
+   "label": "NEWS",
+   "date": "18 May 2026",
+   "variant": "normal",
+   "tags": [
+    "Events",
+    "Brand Extension"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_18_atlanta/coversito.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Following its US debut in Dallas in May 2025 and its European stop in Stockholm, Automobili Lamborghini returns to the United States for its third participation at DreamHack, the world’s leading gaming lifestyle festival. This time in Atlanta, the brand further consolidates its presence within the international digital entertainment ecosystem. For this edition, Lamborghini joined the event as Main Automotive Partner, marking another strategic step in its journey at the intersection of performance, innovation and new cultural territories. <br><br>In the days leading up to the festival, Atlanta was energised by a dedicated urban activation: two Lamborghini Temerario models, the new benchmark in high-performance hybrid super sports cars, featuring a special livery inspired by Fortnite and Fast ForWorld, the brand’s official virtual universe for gaming, interactive entertainment and digital culture, were placed in iconic city locations. Alongside the vehicles, the public was able to play the dedicated Automobili Lamborghini Fortnite island live via tablets and win DreamHack tickets through gameplay. This initiative successfully combined physical presence, gaming and direct interaction, transforming the Temerario into true experiential hubs and creating an initial touchpoint between the brand, the gaming community and the wider urban audience. <br><br>The two vehicles were then showcased inside the festival, ensuring continuity between the city activation and the on-site experience. Located at the heart of DreamHack, the Automobili Lamborghini area welcomed thousands of visitors with an immersive offering: from the two Temerario models on display, central to numerous photo opportunities, to professional driving simulators, including the exclusive Vesaro x Automobili Lamborghini, as well as a dedicated space to explore Fast ForWorld.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_18_atlanta/4m.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_18_atlanta/5m.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_18_atlanta/3m.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p><em>“Gaming, digital culture and Web3 represent strategic territories for Lamborghini to express a forward-looking vision and engage with new generations,”</em> said Christian Mastro, Marketing Director of Automobili Lamborghini. <em>“Through platforms such as DreamHack, we move beyond the traditional boundaries of the sector, bringing our distinctive DNA into digital and immersive environments. Being the sole automotive partner of this globally recognised event marks a further step in our journey within the digital world.”</em><br><br>The area allowed visitors not only to experience the brand’s design and performance DNA, but also to discover how Lamborghini translates its vision into digital and interoperable environments, connecting with younger audiences through familiar languages and platforms.<br><br>DreamHack once again proves to be a strategic platform for showcasing Lamborghini’s positioning as a pioneering brand in the digital and gaming world. Through esports, Web3 technologies and innovative experiences, the company continues to explore new forms of engagement while remaining true to its core identity: Lamborghini is a dream for many and a reality for few. With initiatives such as this, that dream becomes more tangible, inspiring and accessible, particularly for younger generations. <br><br>By combining physical presence, digital innovation and community-driven experiences, Automobili Lamborghini’s participation at DreamHack Atlanta 2026 reinforces the brand’s ambition to move beyond traditional industry boundaries, leveraging gaming and technology as strategic tools to connect, inspire and redefine the future of brand engagement.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_18_atlanta/2m.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_18_atlanta/1m.jpg",
+     "mobile": null,
+     "alt": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

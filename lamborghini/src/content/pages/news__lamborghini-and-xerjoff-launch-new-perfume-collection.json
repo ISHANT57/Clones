@@ -1,0 +1,176 @@
+{
+ "route": "/news/lamborghini-and-xerjoff-launch-new-perfume-collection",
+ "kind": "pageNews",
+ "title": "Lamborghini and Xerjoff launch a new perfume collection",
+ "description": "Three exclusive fragrances celebrate the meeting between haute perfumery and the automotive world",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_04_xerjoff/cover.jpg",
+ "date": "4 June 2026",
+ "disclaimer": "Energy consumption (weighted combined): 4,7 kWh/100 Km plus 15 l/100km; CO2 emissions (weighted combined): 350 g/km; CO2 class (weighted combined): G; CO2 class with discharged battery: G; Fuel consumption with discharged battery (combined): 17,9 l/100km",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Lamborghini and Xerjoff launch a new perfume collection",
+   "text": "Three exclusive fragrances celebrate the meeting between haute perfumery and the automotive world",
+   "label": "NEWS",
+   "date": "4 June 2026",
+   "variant": "normal",
+   "tags": [
+    "Brand Extension"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_04_xerjoff/cover.jpg",
+     "mobile": null,
+     "alt": "Lamborghini and Xerjoff launch a new perfume collection",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_04_xerjoff/vlcsnap-2026-06-03-16h49m43s795.png",
+     "mobile": null,
+     "alt": "Lamborghini and Xerjoff launch a new perfume collection",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>The world of haute perfumery meets that of super sports cars in an exclusive collaboration between Xerjoff and Automobili Lamborghini, two Italian excellences united by a constant pursuit of innovation, attention to detail, and a shared vision of design as an expression of character and identity.<br><br>This partnership stems from a natural dialogue between two worlds that may appear distant, yet are deeply aligned: both brands transform technology, craftsmanship and emotion into experiences capable of engaging the senses. Just as a Lamborghini is not merely a car but an object of design and performance, so too do the fragrances in this collection translate power, creative tension and determination into an olfactory form.<br><br>The series comprises three fragrances – Avanguardia, Fierezza and Perseveranza – each inspired by values that define the DNA of both brands. The compositions are developed through a design approach reminiscent of the automotive industry: a balance between aesthetics and function; research into materials and ingredients; layering of sensations; and a strong visual identity.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_04_xerjoff/c1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini and Xerjoff launch a new perfume collection",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_04_xerjoff/c2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini and Xerjoff launch a new perfume collection",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_04_xerjoff/c3.jpg",
+     "mobile": null,
+     "alt": "Lamborghini and Xerjoff launch a new perfume collection",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p><em>“This collaboration with Xerjoff is rooted in the sharing of values deeply embedded in our DNA: excellence, research, and attention to detail,”</em> states Christian Mastro, Marketing Director of Automobili Lamborghini. <em>“Unique projects such as this allow Automobili Lamborghini to extend its vision beyond the automotive sphere and reach fans through exclusive products and experiences. Together with Xerjoff we have created a project that interprets the iconic nature and pioneering spirit of Lamborghini in a new sensory dimension.”</em><br><br><em>“When embarking on this collaboration, I knew we could create something truly special together. Xerjoff and Automobili Lamborghini belong to different worlds, yet both embody the essence of Made in Italy. We share the same values and the same ambition to achieve excellence, and this is precisely what we have accomplished with these fragrances,”</em> comments Sergio Momo, Founder and Creative Director of Xerjoff.<br><br>The aesthetics of the collection faithfully reflect the union of the two worlds, even in its design. The iconic Xerjoff bottle is dressed in some of the most representative colors from Lamborghini’s super sports cars and, for the first time, the renowned shield of the Sant’Agata Bolognese company appears on the front plaque, underscoring the unique character of the project. The packaging recalls distinctive elements of Lamborghini’s design language, from the hexagonal motif to details that evoke the cockpit of a super sports car. Each box also contains an authentic fragment of leather sourced directly from the Automobili Lamborghini Selleria department, a component of the creative process transformed into a unique symbol of uncompromising quality.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_04_xerjoff/c4.jpg",
+     "mobile": null,
+     "alt": "Lamborghini and Xerjoff launch a new perfume collection",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_04_xerjoff/c5.jpg",
+     "mobile": null,
+     "alt": "Lamborghini and Xerjoff launch a new perfume collection",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>In this dialogue between automotive and perfumery, the three fragrances become the expression of the sensory values shared by Xerjoff and Automobili Lamborghini, translating vision, research, and character into olfactory form. <strong>Avanguardia</strong> embodies pioneering spirit and the drive toward the future, evoking the energy of ignition and the moment when technology and intuition meet. <strong>Fierezza</strong> conveys identity and pride, expressing through its notes the expressive power of design and the balance between performance and style. <strong>Perseveranza</strong>, finally, reflects determination and the continuity of research, recalling a long-term vision built on precision, dedication, and attention to detail. Together, the three fragrances create a unified narrative in which Xerjoff’s olfactory expertise and Lamborghini’s DNA merge into a coherent, intense, and unmistakable sensory experience.<br><br>With this collaboration, Xerjoff and Automobili Lamborghini demonstrate how two worlds of excellence can meet and enrich one another, giving life to a project that goes beyond the product itself and becomes an expression of vision, style, and a passion for performance, interpreted through a new sensory dimension.</p>"
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Brand Extension"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "route": "/models/few-off/sian-fkp-37",
+ "kind": "pageModelDetail",
+ "title": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+ "description": "Technical specification of the Lamborghini SIÁN FKP 37, on sale at Lamborghini dealers.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/og_image/sian_fkp_37_og.jpg",
+ "date": null,
+ "disclaimer": "Energy consumption (combined): 19,23 l/100km; CO2 emissions (combined): 447 g/km; CO2 class: G",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "Ahead of its time",
+     "subtitle": "SIÁN FKP 37",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian-fkp-37/2024/hero.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian-fkp-37/2024/hero-mobile.jpg",
+       "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+       "w": 1920,
+       "h": 1080
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gridWrapper",
+   "items": [
+    {
+     "type": "card",
+     "title": "Sián roadster",
+     "variant": "minimal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian_roadster/sian_rds.jpg",
+       "mobile": null,
+       "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Discover More",
+       "href": "/models/few-off/sian-roadster",
+       "external": true,
+       "style": "primary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "valuesBanner",
+   "items": [
+    {
+     "type": "valuesBannerObject",
+     "title": "Max power",
+     "value": "602",
+     "unit": "kW"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "Max speed",
+     "value": "355",
+     "unit": "km/h"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "0-100 km/h",
+     "value": "<p>&lt;2.8</p>",
+     "unit": "s"
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "text": "The Sián FKP 37 is the first super sports car powered by a V12 engine and hybrid technology based on supercapacitors. Its powerful V12 engine, coupled with electric boost, creates an unrivaled gem of engineering and technology. Sián—lightning in Bolognese—is a name that captures the car’s true character, foremost its speed, which exceeds 220 mph (350 km/h).",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/Model%3DSian%2C%20Align%3DCenter%2C%20Size%3DDesktop%2C%20Mode%3DDark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/Model%3DSian%2C%20Align%3DLeft%2C%20Size%3DMobile%2C%20Mode%3DDark.svg",
+    "alt": "Sián FKP 37",
+    "w": null,
+    "h": null
+   }
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian-fkp-37/sian_video.jpg",
+     "mobile": null,
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/few_off/sian-fkp-37/sian_video.jpg",
+     "mobile": null,
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Exterior",
+   "text": "<p>The Design DNA of Lamborghini is taken to its peak levels: inspired by the Countach, the Sián FKP 37 has sharp lines, aerodynamic elegance and an unmistakable silhouette. <br>Its totally carbon fiber body leaves you breathless. The electrochromic roof and moving surfaces controlled by smart materials are sculpted by innovative lines. The Terzo Millennio-inspired headlights leave behind an indelible luminous signature that will shape future Lamborghini design.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/Exterior.jpg",
+     "mobile": null,
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Interior",
+   "text": "Inside the Lamborghini Sián FKP 37, luxurious Italian craftsmanship meets state-of-the-art technology with a cabin designed to provide a driving experience that combines adrenaline-charged acceleration with utmost comfort. Additionally, the passenger compartment features recurring design elements that reflect classic Lamborghini style, including Y-shaped features and hexagonal shapes, rendered to perfection with meticulous attention to every detail.",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/Interior.jpg",
+     "mobile": null,
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery1-mobile.jpg",
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery2-mobile.jpg",
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery3-mobile.jpg",
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery4-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery4-mobile.jpg",
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery5-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/gallery5-mobile.jpg",
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Driving dynamics",
+   "text": "<p>The new Sián FKP 37 is a technological tour de force, able to fire up incredibly strong emotions. The most extraordinary innovation is the hybrid system, which delivers maximum power with minimal weight. The innovative, lightweight mild-hybrid architecture uses a lithium-ion supercapacitor, which is three times more powerful than a battery of the same weight. It is a low-voltage 48V system, enabling peak currents of up to 600A. Powered by this current, the electric motor delivers engine torque directly to the rear wheels, and during braking uses the inertia to recharge the capacitor. The electrical power flow is symmetrical, for the same efficiency during the charge and discharge cycles, without overheating. <br><br>With the Sián FKP 37, a new autonomous technology is entering the automotive world. At the back of the engine hood are autonomous vent flaps actuated by smart materials that are temperature sensitive by nature. These flaps open independently when the temperature around the exhausts becomes too extreme, without the aid of electric controls and sensors, relying only on the thermal distortion of the material. With its carbon-fiber monocoque, titanium intake valves, active aerodynamics and rear-wheel steering, the Sián FKP 37 employs cutting-edge technology everywhere—not only in the world’s first supercapacitor hybrid system. </p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/Driving%20Dynamics.jpg",
+     "mobile": null,
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "technicalSpecification",
+   "items": [
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TECHNICAL SPECIFICATIONS",
+     "specs": [
+      {
+       "k": "DISPLACEMENT",
+       "v": "6,498 cm³ (396.5 cu in)"
+      },
+      {
+       "k": "MAX. POWER",
+       "v": "819 CV (602 kW) @ 8,500 rpm"
+      },
+      {
+       "k": "MAX. SPEED",
+       "v": "355 km/h"
+      },
+      {
+       "k": "ACCELERATION 0-100 KM/H (0-62 MPH)",
+       "v": "< p > & l t ; 2 . 8   s < / p >"
+      },
+      {
+       "k": "NUMBER OF CYLINDERS",
+       "v": "12"
+      },
+      {
+       "k": "TRANSMISSION",
+       "v": "Electronically controlled all-wheel drive system (Haldex gen. IV) with rear mechanical self-locking differential"
+      },
+      {
+       "k": "Combined consumption*",
+       "v": "19,23 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "447 g/km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "CONSUMPTION",
+     "specs": [
+      {
+       "k": "Combined consumption*",
+       "v": "19,23 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "447 g/km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "IC ENGINE",
+     "specs": [
+      {
+       "k": "engine",
+       "v": "V12, 60°, MPI (Multi Point Injection)"
+      },
+      {
+       "k": "displacement",
+       "v": "6,498 cm³ (396.5 cu in)"
+      },
+      {
+       "k": "bore x stroke",
+       "v": "95 mm x 76.4 mm (3.74 x 3.01 in)"
+      },
+      {
+       "k": "compression ratio",
+       "v": "11.8 ± 0.2"
+      },
+      {
+       "k": "max. power",
+       "v": "819 CV (602 kW) @ 8,500 rpm"
+      },
+      {
+       "k": "max. torque",
+       "v": "720 Nm @ 6,750 rpm"
+      },
+      {
+       "k": "lubrification system",
+       "v": "Dry sump"
+      },
+      {
+       "k": "emission class",
+       "v": "Euro 6 - LEV 3"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "ELECTRIC MOTOR",
+     "specs": [
+      {
+       "k": "Supercapacitor tension supply",
+       "v": "48V"
+      },
+      {
+       "k": "Supercapacitor power density",
+       "v": "2,400 W/kg"
+      },
+      {
+       "k": "max operating current",
+       "v": "600A"
+      },
+      {
+       "k": "max. power",
+       "v": "34 CV"
+      },
+      {
+       "k": "max. torque",
+       "v": "35 Nm"
+      },
+      {
+       "k": "e-machine weight + Supercapacitor",
+       "v": "34 kg"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "ENGINE",
+     "specs": [
+      {
+       "k": "combined power",
+       "v": "819 CV"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TRANSMISSION",
+     "specs": [
+      {
+       "k": "transmission",
+       "v": "Electronically controlled all-wheel drive system (Haldex gen. IV) with rear mechanical self-locking differential"
+      },
+      {
+       "k": "gearbox",
+       "v": "ISR (Independent Shifting Rods) gearbox with 7 speeds, shifting characteristic depending on drive select mode, electric motor works during the shifting and as boost"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "PERFORMANCE",
+     "specs": [
+      {
+       "k": "max. speed",
+       "v": "355 km/h"
+      },
+      {
+       "k": "acceleration 0-100 km/h (0-62 mph)",
+       "v": "< p > & l t ; 2 . 8   s < / p >"
+      },
+      {
+       "k": "Acceleration 0-200 km/h (0-124 MPH)",
+       "v": "8.6 s"
+      },
+      {
+       "k": "braking 100-0 km/h (62-0  mph)",
+       "v": "30 m"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BODY AND CHASSIS",
+     "specs": [
+      {
+       "k": "chassis",
+       "v": "Carbon fiber monocoque with aluminum front and rear frames"
+      },
+      {
+       "k": "body",
+       "v": "Full carbon fiber body"
+      },
+      {
+       "k": "top roof",
+       "v": "Electrochromic glass fixed on the monocoque roof"
+      },
+      {
+       "k": "mirrors",
+       "v": "Electrically operated, heated and foldable"
+      },
+      {
+       "k": "aerodynamics",
+       "v": "New active areo electrically powered"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "WHEELS",
+     "specs": [
+      {
+       "k": "front rims",
+       "v": "9”J X 20” H2"
+      },
+      {
+       "k": "rear rims",
+       "v": "13”JX21” H2"
+      },
+      {
+       "k": "front tires",
+       "v": "P Zero Corsa 255/30 ZR 20 92Y"
+      },
+      {
+       "k": "rear tires",
+       "v": "P Zero Corsa 355/25 ZR 21 107Y"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "STEERING AND SUSPENSION",
+     "specs": [
+      {
+       "k": "control system",
+       "v": "Electronic Stability Control (integrated ABS and TCS)"
+      },
+      {
+       "k": "suspensions",
+       "v": "Push rod magneto rheologic active front and rear suspension with horizontal dampers and springs"
+      },
+      {
+       "k": "steering type / steering system",
+       "v": "LDS (Lamborghini Dynamic Steering) with variable steering ratio"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BRAKING SYSTEM",
+     "specs": [
+      {
+       "k": "brakes",
+       "v": "Dual hydraulic circuit brake system with vacuum brake booster; front and rear CCB (6-cylinder brake calipers, 4-cylinder brake calipers)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "SAFETY",
+     "specs": [
+      {
+       "k": "airbags",
+       "v": "Front dual stage driver airbag and front adaptive passenger airbag; seats with side “head-thorax” airbags; knee airbags in selected markets"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "DIMENSION",
+     "specs": [
+      {
+       "k": "length",
+       "v": "4,979 mm"
+      },
+      {
+       "k": "width (excluding mirrors)",
+       "v": "2,080 mm"
+      },
+      {
+       "k": "width (including mirrors)",
+       "v": "2,265 mm"
+      },
+      {
+       "k": "height",
+       "v": "1,134 mm"
+      },
+      {
+       "k": "wheelbase",
+       "v": "2,700 mm"
+      },
+      {
+       "k": "Dry Weight",
+       "v": "1,595 kg"
+      },
+      {
+       "k": "weight distribution",
+       "v": "43 / 57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "feelTheEngineSection",
+   "title": "Feel the engine",
+   "text": "The emotions of an extremely powerful aspirated engine are amplified to amaze you like an unexpected flash of lightning.",
+   "items": [
+    {
+     "type": "feelTheEngine",
+     "audio": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/sian_rds_8D.mp3",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/feeltheengine-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/feeltheengine-mobile.jpg",
+       "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+       "w": 1566,
+       "h": 1164
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "AD PERSONAM",
+   "text": "<p>The car has been designed to offer the widest possible range of customizations: from the exterior, which can be configured in fully  exposed carbon fiber, with custom colors, shaded paintwork and specific liveries; to the interior, with special trim and an infinite number of combinations of colors and materials. An innovative “touch and feel” leather is also available, specially developed for the Sián FKP 37, which is extremely pleasant to the touch.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/Ad%20Personam.jpg",
+     "mobile": null,
+     "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ],
+   "ctas": [
+    {
+     "label": "DISCOVER MORE",
+     "href": "https://www.lamborghini.com/en-en/customization",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Company",
+     "subtitle": "Automobili Lamborghini",
+     "href": "https://www.lamborghini.com/en-en/company-old",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/sian-fkp-37/company.png",
+       "mobile": null,
+       "alt": "Lamborghini SIÁN FKP 37",
+       "w": 2880,
+       "h": 1921
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

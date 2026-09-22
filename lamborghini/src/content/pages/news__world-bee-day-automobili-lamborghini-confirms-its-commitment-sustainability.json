@@ -1,0 +1,187 @@
+{
+ "route": "/news/world-bee-day-automobili-lamborghini-confirms-its-commitment-sustainability",
+ "kind": "pageNews",
+ "title": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+ "description": "The Sant’Agata Bolognese-based company continues its environmental biomonitoring project",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/cover.jpg",
+ "date": "20 May 2026",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+   "text": "The Sant’Agata Bolognese-based company continues its environmental biomonitoring project",
+   "label": "NEWS",
+   "date": "20 May 2026",
+   "variant": "normal",
+   "tags": [
+    "Corporate",
+    "Sustainability"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/cover.jpg",
+     "mobile": null,
+     "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>On the occasion of World Bee Day, established by the United Nations in 2017 and celebrated each year on 20 May, Automobili Lamborghini renews its focus on protecting the Planet. This occasion represents an important moment to highlight the essential role bees play in maintaining ecosystem balance and safeguarding biodiversity.<br><br><em>“The biomonitoring project with bees is a concrete example of how Lamborghini interprets sustainability as a commitment that begins at our production site and extends to the surrounding territory,”</em> said Ranieri Niccoli, Chief Manufacturing Officer of Automobili Lamborghini. <em>“Lamborghini’s manufacturing site is not only where our cars take shape, but an ecosystem where innovation, responsibility and environmental care coexist every day.”</em><br><br>With this perspective, and as part of its ongoing commitment to environmental sustainability, Automobili Lamborghini launched an environmental biomonitoring program in 2016 in which bees play a central role. The initiative aims to monitor the quality of the environment surrounding the Sant’Agata Bolognese headquarters through the observation and analysis of these insects’ activity. The apiary created within Lamborghini Park now includes 17 beehives, with a total population of approximately 800,000 bees, more than 120,000 of which fly daily across the surrounding area.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/c1.jpg",
+     "mobile": null,
+     "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/c2.jpg",
+     "mobile": null,
+     "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/c3.jpg",
+     "mobile": null,
+     "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>The bees operate within Lamborghini Park, a further tangible demonstration of the company’s commitment to sustainability. Covering seven hectares and home to more than 10,000 plants, the park is a space made available to employees, the local community and scientific research.<br><br>Through this project, the company—together with academic partners—monitors insect activity using high-technology instruments installed inside the hives. Thanks to their intensive collection of nectar, pollen and water, bees are highly effective natural indicators of the health of the territory within a radius of approximately three kilometers from the hive, encompassing not only Lamborghini Park but also the surrounding countryside.<br><br>This system makes it possible to detect the potential presence of pollutants used in agriculture or urban green areas, while also providing valuable data on air quality and the overall level of environmental pollution.<br><br>The bee project represents a significant corporate social responsibility initiative that Automobili Lamborghini has been carrying out for ten years. It is a commitment aimed not only at its employees but at the wider community and the local territory, with the goal of making a tangible contribution to protecting the Planet and safeguarding ecosystems.</p>"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s1m.jpg",
+     "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s2m.jpg",
+     "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s3.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s3m.jpg",
+     "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s4.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s4m.jpg",
+     "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s5.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/s5m.jpg",
+     "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate",
+      "Sustainability"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate",
+      "Sustainability"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate",
+      "Sustainability"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

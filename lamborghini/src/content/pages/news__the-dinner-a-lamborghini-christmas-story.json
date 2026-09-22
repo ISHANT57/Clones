@@ -1,0 +1,176 @@
+{
+ "route": "/news/the-dinner-a-lamborghini-christmas-story",
+ "kind": "pageNews",
+ "title": "The Dinner: A Lamborghini Christmas Story",
+ "description": "An intimate story showcasing the people of the Sant’Agata Bolognese company through the fragments of life that connect them",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/cover.jpg",
+ "date": "19 December 2025",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "The Dinner: A Lamborghini Christmas Story",
+   "text": "An intimate story showcasing the people of the Sant’Agata Bolognese company through the fragments of life that connect them",
+   "label": "NEWS",
+   "date": "19 December 2025",
+   "variant": "normal",
+   "tags": [
+    "Beyond"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/cover.jpg",
+     "mobile": null,
+     "alt": "The Dinner: A Lamborghini Christmas Story",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/snap.jpg",
+     "mobile": null,
+     "alt": "The Dinner: A Lamborghini Christmas Story",
+     "w": 3840,
+     "h": 2160
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Automobili Lamborghini presents The Dinner, the 2025 Christmas video celebrating its employees and their stories. Each year Automobili Lamborghini creates a Christmas video to express, through a narrative language, its core values and beliefs and in recent years, exploring meaningful social themes that closely reflect the brand’s principles.  In 2024, <em>The Snowball</em> explored the topic of bullying and the power of collective actions. This year, Lamborghini places the people who contribute to its excellence every day, even more firmly at the centre. The Dinner tells the story of their experiences, their passions, and the path that brought them to the House of Sant’Agata Bolognese.<br><br>The story is rooted in daily gestures, shared memories, and diverse identities which, when woven together, become a single narrative of belonging. At its core is a richly laid table, symbolising sharing and togetherness. Around it, Lamborghini employees gather to experience an authentic moment filled with glances, memories, and interlaced traditions. Among the seats appear fragments of real life: photographs, videos, and family clips that reveal different origins and journeys connected by a common bond. In the personal and family challenges, the difficulties overcome, the enthusiasm, pride, passion, and commitment emerging from everyone’s journey, in the wealth of experience and culture each person carries with them, and in the intimate images that portray them, lies the deepest essence of Automobili Lamborghini.<br><br>A passion nurtured in homes, workshops, garages, and in the everyday actions that have shaped generations. A dedication born not only from work, but from the human and emotional context that has shaped those who today help build a symbol of excellence recognised around the world. And it is precisely from these experiences that the company’s core identity emerges. Automobili Lamborghini exists thanks to this invisible heritage: diverse origins converging into a single culture built on pride, care, and a commitment whose roots lie in personal stories even before industrial processes.<br><br>In the video, the protagonists are accompanied by memories that shaped their passions and their journeys, and which now find expression in the roles they play within the House of Sant’Agata Bolognese. There are those who grew up in a workshop and transformed their early familiarity with mechanics into the work of a specialised technician; those who, following dedicated studies, now manage supplier quality within the purchasing department; someone who built prototypes as a boy and is now part of the Research and Development team; someone who nurtured a creative eye that led her to become a designer for the Centro Stile; someone who lives speed as a discipline and applies it to their daily profession; someone who has turned interests born outside the automotive world into skills they now bring to the legal department.<br><br>Different passions, different stories, which together show how personal inclinations and unique paths can converge in the same place and contribute, each in their own way, to the life of Automobili Lamborghini. The message that emerges goes beyond the occasion and conveys something deeper: behind every masterpiece lie the unique stories of those who, every single day, turn a vision into reality. A value that surpasses the Christmas moment and reflects the very identity of Automobili Lamborghini and its community.<br><br>With <em>The Dinner</em>, the House of Sant’Agata Bolognese delivers a simple and sincere story, in which the brand speaks through the community that brings it to life every day.</p>"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s1m.jpg",
+     "alt": "The Dinner: A Lamborghini Christmas Story",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s2m.jpg",
+     "alt": "The Dinner: A Lamborghini Christmas Story",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s3.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s3m.jpg",
+     "alt": "The Dinner: A Lamborghini Christmas Story",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s4.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s4m.jpg",
+     "alt": "The Dinner: A Lamborghini Christmas Story",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s5.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s5m.jpg",
+     "alt": "The Dinner: A Lamborghini Christmas Story",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s6.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/s6m.jpg",
+     "alt": "The Dinner: A Lamborghini Christmas Story",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Beyond"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Beyond"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Beyond"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

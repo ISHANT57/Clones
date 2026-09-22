@@ -1,0 +1,216 @@
+{
+ "route": "/news/Benny-Benassi-at-Lamborghini-Arena",
+ "kind": "pageNews",
+ "title": "Benny Benassi at Lamborghini Arena",
+ "description": "Delivering performance everywhere in the world, but always",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/COVER_NEWS%20LIST_1920x1080%20h.jpg",
+ "date": "11 June 2026",
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Benny Benassi at Lamborghini Arena",
+   "text": "Delivering performance everywhere in the world, but always Italian",
+   "label": "NEWS",
+   "date": "11 June 2026",
+   "variant": "normal",
+   "tags": [
+    "People",
+    "Events"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/COVER_NEWS%20LIST_1920x1080%20h.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/COVER_NEWS%20LIST_1920x1080%20h.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/cover%20%2819%29.jpg",
+     "mobile": null,
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p><strong>Delivering performance everywhere in the world, but always Italian  </strong><br><br>When a Lamborghini leaves its Sant’Agata birthplace in Emilia Romagna, wherever its destination may be around the globe it delivers outstanding performance and a lasting impression on those who encounter it. When DJ Marco ‘Benny’ Benassi left his Emilia Romagna home he was already in love with the automotive industry, but knew his calling was to perform internationally as a DJ. His ability to engage with audiences in clubs and spaces draws people together in a powerful and emotional shared experience, as witnessed when he returned to his homeland and the stage at Lamborghini Arena.<br><br><em>“I love cars and especially Lamborghini,” says Benny. “I was a teenager in the Countach poster generation. I worked in a garage so that I could be a DJ at the weekend. I remember a Diablo coming in and being struck by how design meets engineering. It’s like chemistry: performance plus power to deliver adrenaline. I felt it when I was privileged to first drive a Lamborghini, a Gallardo. It was a concert of emotions and excitement. That is in my mind when I think about my sets, the energy I must deliver so that it absorbs people. Like a Lamborghini, my scene is unexpected, we create consciousness, we make the air move.”</em></p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14605.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14605.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 2560,
+     "h": 1460
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Benny Benassi performs in clubs worldwide, joining people together on the dancefloor through shared momentum and emotion. Headlining at clubs from the USA’s west coast to the Greek islands, he spins his music-making technologies and creates the atmosphere for thousands at festivals as well as elite gatherings. He’s mixed in London’s essential club scene and performed a set in Manhattan’s Times Square. He was responsible for the heady sounds at Lamborghini’s party night during its Arena weekend, when Lamborghini cars and owners from around the globe ‘came home’ for a celebration of the iconic super sports car marque.  </p><p><br><em>“Coming back to Emilia Romagna for Lamborghini was a quintessentially Italian vibe,” says Benny. “We all returned to our birthplace, the home of power and performance. It doesn’t matter where in the world a Lamborghini is delivered, where an owner lives or where I go to make music. During the Lamborghini Arena party-night we were united in our passion for Lamborghini and the power of our music. We were all ‘Made in Italy’.” </em></p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/Image%201200x1000.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/Image%201200x1000.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/Image%201200x10002.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/Image%201200x10002.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/Image%201200x10003.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/Image%201200x10003.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x1460.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x1460.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14602.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14602.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14603.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14603.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14604.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14604.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14607.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14607.jpg",
+     "alt": "",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14606.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/gallery%20260x14606.jpg",
+     "alt": "Benny Benassi at Lamborghini Arena",
+     "w": 2560,
+     "h": 1460
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "People",
+      "Events"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "People",
+      "Events"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "People",
+      "Events"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

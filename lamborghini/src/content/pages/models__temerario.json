@@ -1,0 +1,1046 @@
+{
+ "route": "/models/temerario",
+ "kind": "pageModelDetail",
+ "title": "Temerario | Lamborghini.com",
+ "description": "Lamborghini introduces Temerario, the first super sports car in the history of the Sant’Agata Bolognese-based brand to be equipped with a V8 twin-turbo engine paired with three electric motors, with an overall maximum power of 920 CV",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/temerario/temerario/temerario_og.jpg",
+ "date": null,
+ "disclaimer": "Energy consumption (weighted combined): 4,3-6,4 kWh/100 Km plus 10,3-11,2 l/100km; CO2 emissions (weighted combined): 252-272 g/km; CO2 class (weighted combined): G; CO2 class with discharged battery: G; Fuel consumption with discharged battery (combined): 14 l/100km",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "variant": "right",
+     "title": "YOU CAN'T HIDE WHO YOU ARE",
+     "subtitle": "Temerario",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/temerario/temerario/temerario_og.jpg",
+       "mobile": null,
+       "alt": "Temerario",
+       "w": 1200,
+       "h": 630
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32007-20111/MBV-20007-2027",
+       "external": true,
+       "style": "primary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "overview",
+   "text": "Lamborghini's Temerario is the brand's first super sports car with a V8 twin-turbo engine and three electric motors, delivering 920 CV. As the second vehicle in the HPEV range, it excels in performance and comfort, showcasing new design concepts and unique customization options.",
+   "logo": {
+    "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/temerario_center_desktop_dark.svg",
+    "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/temerario_left_mobile_dark.svg",
+    "alt": "Temerario | Lamborghini.com",
+    "w": null,
+    "h": null
+   }
+  },
+  {
+   "type": "valuesBanner",
+   "items": [
+    {
+     "type": "valuesBannerObject",
+     "title": "Max power (combined ICE+EE)",
+     "value": "677",
+     "unit": "kW"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "Max speed",
+     "value": "343",
+     "unit": "km/h"
+    },
+    {
+     "type": "valuesBannerObject",
+     "title": "0-100 km/h",
+     "value": "2.7",
+     "unit": "s"
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/temerario/temerario/video/vlcsnap.jpg",
+     "mobile": null,
+     "alt": "Temerario | Lamborghini.com",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "POWERTRAIN",
+     "text": "Developed in Sant’Agata, the new 4.0-liter V8 twin-turbo engine delivers 800 CV and up to 10,000 rpm, paired with three e-motors and an 8-speed DCT. The hybrid system produces 920 CV and 730 Nm of torque, enabling 0–100 km/h in 2.7 s and 343 km/h top speed.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/mecha/Temerario_00-Mecha-H_Card-Powertrain-last.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/mecha/Temerario_00-Mecha-V_Card-Powertrain-last.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "LDVI 2.0",
+     "text": "The latest LDVI system enhances control and precision by predicting grip levels and adjusting torque and braking in real time. Integrated Traction Control and adjustable drift modes give drivers greater confidence, agility and driving freedom.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/mecha/Temerario_00-Mecha-H_Card-LDVI-last.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/mecha/Temerario_00-Mecha-V_Card-LDVI-last.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1745,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Spaceframe",
+     "text": "The all-aluminum spaceframe introduces advanced alloys, hydroformed extrusions and hollow castings, reducing complexity, welds and components. The result is over 20% higher torsional stiffness, optimized weight, enhanced safety and outstanding driving dynamics.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/mecha/Temerario_00-Mecha-H_Card-SpaceFrame-last.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/mecha/Temerario_00-Mecha-V_Card-SpaceFrame-last.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "ENGINE SOUND",
+     "text": "Use headphones or earphones for an 8D sound experience.",
+     "items": [
+      {
+       "type": "feelTheEngineObject",
+       "audio": "https://www.lamborghini.com/sites/it-en/files/2026-02/temerario_endotermic%20Sound%208D%20240924.mp3",
+       "video": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Aerodynamics",
+   "text": "<p>Temerario achieves peak aerodynamic efficiency, delivering superior stability, cooling and braking.<br> Aero load increases by +103% vs Huracán EVO, rising to +158% with Alleggerita.</p>",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Front",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/aero/Temerario_01-Aero-H_Card-Front-last.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/aero/Temerario_01-Aero-V_Card-Front-last.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Wing",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_aero/27_03_2026/Temerario_01-Aero-H_Card-Wing-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_aero/27_03_2026/Temerario_01-Aero-V_Card-Wing-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Vortex generator",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_aero/Temerario_01-Aero-H_Card-VortexGenerator-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_aero/Temerario_01-Aero-V_Card-VortexGenerator-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Center",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/aero/Temerario_01-Aero-H_Card-Center-last.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/aero/Temerario_01-Aero-V_Card-Center-last.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Brake cooling",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_aero/Temerario_01-Aero-H_Card-BrakeCooling-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_aero/Temerario_01-Aero-V_Card-BrakeCooling-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Aero bumper",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_aero/Temerario_01-Aero-H_Card-AeroBumper-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_aero/Temerario_01-Aero-V_Card-AeroBumper-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery1-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2560,
+     "h": 1463
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery2-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2560,
+     "h": 1463
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery3-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2560,
+     "h": 1463
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery4-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery4-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2560,
+     "h": 1463
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery5-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/2025/07_29_refresh/gallery5-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2560,
+     "h": 1463
+    }
+   ]
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Exposed engine",
+     "text": "The hybrid twin-turbo V8 is visible through a honeycomb cover designed to ensure ventilation and thermal protection for the upper powertrain components. This configuration enhances heat dissipation while providing clear visual access to the main functional areas of the drivetrain.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_exterior/Temerario_02-Exterior-H_Card-Engine-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_exterior/Temerario_02-Exterior-V_Card-Engine-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Rear",
+     "text": "The rear section combines hexagonal taillights, a central exhaust outlet, and an integrated spoiler. Every component is developed to optimize flow extraction, thermal management, and downforce generation. The layout enhances high-speed stability and improves cooling efficiency for the rear braking system.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_exterior/Temerario_02-Exterior-H_Card-Rear-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_exterior/Temerario_02-Exterior-V_Card-Rear-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Side air intake",
+     "text": "The side air intakes, integrated into the doors, channel airflow toward the V8 radiators, increasing cooling capacity. The surface geometry is shaped to reduce aerodynamic drag and stabilize inlet pressure, improving the system’s thermal efficiency.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_exterior/Temerario_02-Exterior-H_Card-SideIntake-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_exterior/Temerario_02-Exterior-V_Card-SideIntake-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Front headlight",
+     "text": "The front light cluster integrates the new hexagonal lighting signature and a functional air tunnel dedicated to brake cooling. Every element is engineered to optimize airflow, efficiency, and aerodynamic integration, delivering a measurable increase in front-system cooling performance.",
+     "video": true,
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_exterior/Temerario_02-Exterior-H_Card-Headlight-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/still_exterior/Temerario_02-Exterior-V_Card-Headlight-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Alleggerita",
+   "text": "The Alleggerita package makes Temerario track-focused: over 25 kg lighter with carbon rims and enhanced aerodynamics delivering +67% downforce and +62% aero efficiency.",
+   "video": true
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Engine Bonnet",
+     "text": "The Alleggerita carbon-fiber engine bonnet reduces mass by 9.2 kg and introduces a geometry that increases aerodynamic incidence toward the spoiler. Its structure optimizes thermal management of the rear area and contributes to improved high-speed dynamic behavior.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/alleggerita/cards/Temerario_03-Alleggerita-H_Card-EngineBonnet_Still-B_Focus-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/alleggerita/cards/Temerario_03-Alleggerita-V_Card-EngineBonnet_Still-B_Focus-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Rocker cover",
+     "text": "The Alleggerita CFRP side skirts deliver a 0.6-kg weight reduction and optimize airflow along the vehicle’s flanks. The revised profile enhances flow continuity toward the rear section, supporting downforce distribution and overall aerodynamic efficiency.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/alleggerita/cards/Temerario_03-Alleggerita-H_Card-RockerCover_Still-B_Focus-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/alleggerita/cards/Temerario_03-Alleggerita-V_Card-RockerCover_Still-B_Focus-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Carbon rim",
+     "text": "The carbon wheels of the Alleggerita package significantly reduce unsprung mass, contributing to the vehicle’s overall weight saving of more than 25 kg. Their composite structure enhances rigidity, steering responsiveness, and thermal stability under intensive use.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/alleggerita/cards/Temerario_03-Alleggerita-H_Card-CarbonRim_Still-B_Focus-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/alleggerita/cards/Temerario_03-Alleggerita-V_Card-CarbonRim_Still-B_Focus-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Front splitter",
+     "text": "The CFRP front splitter of the Alleggerita package reduces weight by 0.19 kg and increases front aerodynamic efficiency. Its redesigned geometry improves airflow management toward the radiators and underbody, contributing to high-speed stability and sharper front-end precision.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/alleggerita/cards/Temerario_03-Alleggerita-H_Card-FrontSplitter_Still-B_Focus-last-optim.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/alleggerita/cards/Temerario_03-Alleggerita-V_Card-FrontSplitter_Still-B_Focus-last-optim.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "chapterHeader",
+   "title": "Interior",
+   "text": "Temerario redefines the “Feel like a pilot” concept, offering more space, superior comfort, intuitive HMI and connected services for a new onboard driving experience.",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-H_Chapter-Main_Still-B-optim.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-V_Chapter-Main_Still-B-optim.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2640,
+     "h": 1394
+    }
+   ]
+  },
+  {
+   "type": "carousel",
+   "items": [
+    {
+     "type": "carouselSlideObject",
+     "title": "Driving modes",
+     "text": "New driving modes deliver race-inspired emotions, adapting Temerario to every scenario. Città, Strada, Sport and Corsa combine with electric strategies in up to 13 configurations, maximizing hybrid performance, efficiency and driving engagement.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-H_Card-DrivingModes.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-V_Card-DrivingModes.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "HMI & Infotainment",
+     "text": "The new HMI features three coordinated displays driven by a single electronic brain, ensuring a seamless user experience. Advanced 3D graphics, customization options and swipe functionality create an immersive, intuitive cockpit aligned with Lamborghini’s electrified vision.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-H_Card-Hmi.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-V_Card-Hmi.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Connect with your Temerario",
+     "text": "The suite of connected technologies featured in the Temerario brings driving engagement to new levels.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-H_Card-Connectivity.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-V_Card-Connectivity.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    },
+    {
+     "type": "carouselSlideObject",
+     "title": "Passenger Display",
+     "text": "The 9.1” passenger display provides access to driving data and infotainment functions through a shared HMI. Integrated into the dashboard, it supports gesture-based interaction and content transfer, offering direct access to technical information and vehicle configuration features.",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-H_Card-PassengerDisplay.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/Temerario_04-Interior-V_Card-PassengerDisplay.jpg",
+       "alt": "Temerario | Lamborghini.com",
+       "w": 1744,
+       "h": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile1-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile2-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile3-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile4-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile4-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile5-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/centrostile5-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "technicalSpecification",
+   "items": [
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TECHNICAL SPECIFICATIONS",
+     "specs": [
+      {
+       "k": "DISPLACEMENT",
+       "v": "3995.2 cm3 (243.8 cu in)"
+      },
+      {
+       "k": "MAX POWER (COMBINED ICE+EE)",
+       "v": "920 CV/ 677kW"
+      },
+      {
+       "k": "TOP SPEED",
+       "v": "343 km/h"
+      },
+      {
+       "k": "ACCELERATION 0-100 KM/H",
+       "v": "2.7 s"
+      },
+      {
+       "k": "Combined consumption*",
+       "v": "10,3-11,2 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "252-272 g/km (WLTP)"
+      },
+      {
+       "k": "Combined power consumption*",
+       "v": "4,3-6,4 kWh/100 Km (WLTP)"
+      },
+      {
+       "k": "Combined fuel consumption with discharged battery*",
+       "v": "14 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      },
+      {
+       "k": "CO2 efficiency class with discharged battery*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "CONSUMPTION",
+     "specs": [
+      {
+       "k": "Combined consumption*",
+       "v": "10,3-11,2 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 emissions*",
+       "v": "252-272 g/km (WLTP)"
+      },
+      {
+       "k": "Combined power consumption*",
+       "v": "4,3-6,4 kWh/100 Km (WLTP)"
+      },
+      {
+       "k": "Combined fuel consumption with discharged battery*",
+       "v": "14 l/100km (WLTP)"
+      },
+      {
+       "k": "Combined CO2 efficiency class*",
+       "v": "G (WLTP)"
+      },
+      {
+       "k": "CO2 efficiency class with discharged battery*",
+       "v": "G (WLTP)"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "POWERTRAIN",
+     "specs": [
+      {
+       "k": "ENGINE",
+       "v": "V8 Bi-Turbo - Hot-V 4.0l"
+      },
+      {
+       "k": "DISPLACEMENT",
+       "v": "3,995.2 cm3 (243.8 cu in)"
+      },
+      {
+       "k": "BORE AND STROKE",
+       "v": "90 mm x 78.5 mm (3.54 x 3.09 in)"
+      },
+      {
+       "k": "COMPRESSION RATIO",
+       "v": "1 : 9.3"
+      },
+      {
+       "k": "Max power @ rpm (ICE)",
+       "v": "800 CV @ 9000-9750 rpm"
+      },
+      {
+       "k": "Max power (combined ICE+EE)",
+       "v": "920 CV/ 677kW"
+      },
+      {
+       "k": "Max torque @ rpm (ICE)",
+       "v": "730 Nm @ 4000-7000 rpm"
+      },
+      {
+       "k": "COOLING SYSTEM",
+       "v": "Liquid cooled - dedicated circuit for HV components"
+      },
+      {
+       "k": "ENGINE MANAGEMENT SYSTEM",
+       "v": "Central DI - Bosch"
+      },
+      {
+       "k": "LUBRICATION SYSTEM",
+       "v": "Dry sump"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "TRANSMISSION",
+     "specs": [
+      {
+       "k": "TRANSMISSION",
+       "v": "AMT"
+      },
+      {
+       "k": "GEARBOX",
+       "v": "8 gears"
+      },
+      {
+       "k": "CLUTCH",
+       "v": "Dual clutch"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "HYBRID SYSTEM",
+     "specs": [
+      {
+       "k": "BATTERY",
+       "v": "Lithium-ion high specific power battery with pouch cells"
+      },
+      {
+       "k": "GENERATOR",
+       "v": "P1 eMotor"
+      },
+      {
+       "k": "FRONT E-AXLE",
+       "v": "220kW @3500rpm"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "HYBRID SYSTEM",
+     "specs": [
+      {
+       "k": "BATTERY",
+       "v": "Lithium-ion high specific power battery with pouch cells"
+      },
+      {
+       "k": "Electric Engines",
+       "v": "Rear Axial Flux e-Motor 110 kW 2 Front Axial flux e-Motors 110 kW  (each motor)"
+      },
+      {
+       "k": "Capacity of traction battery",
+       "v": "9.5 Ah"
+      },
+      {
+       "k": "Rated voltage of the traction battery",
+       "v": "397.4 V"
+      },
+      {
+       "k": "Manufacturer of the traction battery cells",
+       "v": "LG Energy Solution"
+      },
+      {
+       "k": "Main materials of the traction battery cells",
+       "v": "Nickel, Cobalt, Manganese"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "PERFORMANCE",
+     "specs": [
+      {
+       "k": "MAX SPEED",
+       "v": "343 km/h"
+      },
+      {
+       "k": "ACCELERATION 0-100 KM/H",
+       "v": "2.7 s"
+      },
+      {
+       "k": "BRAKING 100-0 KM/H",
+       "v": "32 m"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BODY AND CHASSIS",
+     "specs": [
+      {
+       "k": "FRAME",
+       "v": "Full Aluminum"
+      },
+      {
+       "k": "BODY",
+       "v": "Aluminum"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "WHEELS",
+     "specs": [
+      {
+       "k": "TIRES – FRONT",
+       "v": "Bridgestone Potenza Sport 255/35 ZR20"
+      },
+      {
+       "k": "TIRES – REAR",
+       "v": "Bridgestone Potenza Sport 325/30 ZR21"
+      },
+      {
+       "k": "FRONT RIMS",
+       "v": "20 x 9J ET37"
+      },
+      {
+       "k": "REAR RIMS",
+       "v": "21 x 11.5J ET42.5"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "STEERING & SUSPENSION",
+     "specs": [
+      {
+       "k": "ELECTRONIC STABILITY CONTROL (ESC)",
+       "v": "ESC integrating ABS and TCS with different characteristics according to the driving mode selected"
+      },
+      {
+       "k": "STEERING",
+       "v": "EPS - Electric Power Steering"
+      },
+      {
+       "k": "SUSPENSION TYPE",
+       "v": "Front and rear double wishbone"
+      },
+      {
+       "k": "DAMPING SYSTEM",
+       "v": "Front and rear LMR - Lamborghini Magneride"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "BRAKING SYSTEM",
+     "specs": [
+      {
+       "k": "BRAKES",
+       "v": "CCB Plus (Carbon Ceramic Brakes Plus) brakes with fixed monoblock calipers in aluminum with 10 pistons (front) and 4 pistons (rear)"
+      },
+      {
+       "k": "FRONT BRAKES",
+       "v": "410x38mm discs"
+      },
+      {
+       "k": "REAR BRAKES",
+       "v": "390x32mm discs"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "SAFETY",
+     "specs": [
+      {
+       "k": "AIRBAGS",
+       "v": "Driver, passenger, side airbags. Knee airbags only for specific markets"
+      }
+     ]
+    },
+    {
+     "type": "technicalSpecificationItemObj",
+     "title": "DIMENSIONS",
+     "specs": [
+      {
+       "k": "WHEELBASE",
+       "v": "2,658 mm (104.6457 in.)"
+      },
+      {
+       "k": "LENGTH",
+       "v": "4,706 mm (185.2756 in.)"
+      },
+      {
+       "k": "WIDTH (EXCLUDING MIRRORS)",
+       "v": "1,996 mm (78.5826 in.)"
+      },
+      {
+       "k": "WIDTH (INCLUDING MIRRORS)",
+       "v": "2,246 mm (88.4252 in.)"
+      },
+      {
+       "k": "HEIGHT",
+       "v": "1,201 mm (47.2834 in.)"
+      },
+      {
+       "k": "FRONT TRACK",
+       "v": "1,722 mm (67.7952 in.)"
+      },
+      {
+       "k": "REAR TRACK",
+       "v": "1,670 mm (65.7480 in.)"
+      },
+      {
+       "k": "DRY WEIGHT",
+       "v": "1,690 kg (3,725.8 lb)"
+      },
+      {
+       "k": "WEIGHT-TO-POWER RATIO",
+       "v": "1.84 kg/CV"
+      },
+      {
+       "k": "WEIGHT DISTRIBUTION (FRONT-REAR)",
+       "v": "43.4% front – 56.6% rear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "connectedCarFeatures",
+   "items": [
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "CONNECTED NAVIGATION",
+     "text": "Precise real-time travel, route, and destination updates.",
+     "points": [
+      "Online Smart Routing",
+      "First/Last Mile Navigation",
+      "Online POI Search",
+      "Over the Air Map Update",
+      "Real Time Traffic Information",
+      "What3Words",
+      "Weather Information",
+      "Parking Information",
+      "Gas Station Information",
+      "Charging Station information"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "PEACE OF MIND",
+     "text": "The maximum convenience in managing the status and condition of your car. Your Temerario right at your fingertips, whenever and wherever you need it.",
+     "points": [
+      "Vehicle Status Report",
+      "Remote Lock/Unlock",
+      "Remote Horn and Light",
+      "Car Finder",
+      "Remote Trip statistics",
+      "Over the Air Software Updates",
+      "Amazon Alexa Integration"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "FUN TO DRIVE",
+     "text": "Innovative services aimed at improving driving pleasure and your skills as a driver.",
+     "points": [
+      "Board Diaries",
+      "Lamborghini Connected Telemetry 2.0"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "ENTERTAINMENT",
+     "text": "Cutting-edge features that make the driving experience even more enjoyable and engaging.",
+     "points": [
+      "Smartphone interface",
+      "Online radio"
+     ]
+    },
+    {
+     "type": "connectedCarFeatureObject",
+     "title": "SAFETY & SECURITY",
+     "text": "Advanced assistance services to monitor your vehicle anywhere in the world.",
+     "points": [
+      "Anti Theft Alarm Notification",
+      "Valet Alert",
+      "Curfew Alert",
+      "Speed Alert",
+      "Geofencing Alert",
+      "Private Emergency Call",
+      "Online Roadside Assistance",
+      "Lamborghini Connected Vehicle Tracking System"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "title": "DISCOVER MORE",
+   "variant": "slim",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/banner-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/temerario/banner-mobile.jpg",
+     "alt": "Temerario | Lamborghini.com",
+     "w": 2160,
+     "h": 533
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Start configuration",
+     "href": "https://configurator.lamborghini.com/configurator/model/32007-20111/MBV-20007-2027",
+     "external": true,
+     "style": "primary"
+    },
+    {
+     "label": "Download the Brochure",
+     "href": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/temerario_2/brochure_2026/Lamborghini%20Temerario_DIGITAL_BROCHURE_2026_EN.pdf",
+     "external": true,
+     "style": "secondary"
+    }
+   ]
+  },
+  {
+   "type": "smartTitle",
+   "title": "RELATED NEWS",
+   "ctas": [
+    {
+     "label": "View more",
+     "href": "/news",
+     "external": false,
+     "style": "tertiary"
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "tags": [
+    "TEMERARIO"
+   ],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+     "text": "An exclusive configuration pays tribute to Italian craftsmanship, design and identity at Monterey Car Week",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_24_temerario_tricolore/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-tricolore-a-celebration-of-italian-excellence",
+     "date": "24 August 2026",
+     "ts": 1787572800
+    },
+    {
+     "type": "newsCard",
+     "title": "Temerario Ad Personam: Sportiness Meets Italian Tailoring",
+     "text": "Two bespoke Temerario cars celebrates the encounter between Italian craftsmanship, Alta moda and performance",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_15_tailoring/cover.jpg",
+       "mobile": null,
+       "alt": "Temerario Ad Personam: Sportiness Meets Italian Tailoring",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/temerario-ad-personam-sportiness-meets-italian-tailoring",
+     "date": "15 July 2026",
+     "ts": 1784102400
+    },
+    {
+     "type": "newsCard",
+     "title": "Larissa Iapichino meets Lamborghini Temerario",
+     "text": "Super sports athleticism is the perfect blend of beauty, adrenaline and lifestyle in  ‘The Moment Before Performance’, the new video from Lamborghini",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/cover%20%2816%29.jpg",
+       "mobile": null,
+       "alt": "Larissa Iapichino meets Lamborghini Temerario",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/Larissa-Iapichino-meets-Lamborghini-Temerario",
+     "date": "27 May 2026",
+     "ts": 1779861600
+    }
+   ]
+  }
+ ]
+}

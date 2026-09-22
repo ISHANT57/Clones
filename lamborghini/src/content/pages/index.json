@@ -1,0 +1,640 @@
+{
+ "route": "/",
+ "kind": "pageHomepage",
+ "title": "Automobili Lamborghini - Official Website | Lamborghini.com",
+ "description": "Lamborghini Official Website: find Lamborghini models, new releases, latest news, events, and the dealers across the world",
+ "ogImage": "/mirror/sites/it-en/files/DAM/lamborghini/logos/2024/03_26/home_og_2024.jpg",
+ "date": null,
+ "disclaimer": "<ul><li>Countach LPI 800-4: Combined energy consumption: 19,5 l/100km; Combined CO2 emissions: 440 g/km; Combined CO2 efficiency class: G</li><li>Huracán Evo Spyder, Huracán Sterrato: Combined energy consumption: 14,9 l/100km; Combined CO2 emissions: 338-337 g/km; Combined CO2 efficiency class: G</li><li>Revuelto: Combined energy consumption: 4,7 kWh/100 Km plus 15 l/100km; Combined CO2 emissions: 350 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 17,9 l/100km; CO2 class with discharged battery: G; Revuelto SV: Under approval, not available for sale</li><li>Temerario: Combined energy consumption: 6,4 kWh/100 Km plus 11,2 l/100km; Combined CO2 emissions: 272 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 14 l/100km; CO2 class with discharged battery: G</li><li>Urus SE, Urus SE Performante: Combined energy consumption: 21,4 kWh/100 Km plus 5,71 l/100km; Combined CO2 emissions: 140 g/km; Combined CO2 efficiency class: E; Combined fuel consumption with discharged battery: 12,9 l/100km; CO2 class with discharged battery: G; Urus SE Performante: Under approval, not available for sale</li></ul>",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "variant": "right",
+     "title": "The Quantum of Driving",
+     "subtitle": "Revuelto SV",
+     "ctas": [
+      {
+       "label": "DISCOVER MORE",
+       "href": "/models/revuelto-models/revuelto-sv",
+       "external": false,
+       "style": "primary"
+      }
+     ],
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/revuelto/og.jpg",
+       "mobile": null,
+       "alt": "Revuelto SV",
+       "w": 1200,
+       "h": 630
+      }
+     ]
+    },
+    {
+     "type": "heroBannerSlide",
+     "variant": "right",
+     "title": "With the astronaut Paolo Nespoli",
+     "subtitle": "Miura SV",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/homepage/2026/slider/09_10/slide1.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/homepage/2026/slider/09_10/slide1m.jpg",
+       "alt": "Automobili Lamborghini - Official Website | Lamborghini.com",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "ctas": [
+      {
+       "label": "DISCOVER MORE",
+       "href": "https://www.lamborghini.com/en-en/news/out-of-this-world-the-lamborghini-miura-sv-at-55",
+       "external": true,
+       "style": "primary"
+      }
+     ]
+    },
+    {
+     "type": "heroBannerSlide",
+     "variant": "right",
+     "title": "The SUV's maximum expression",
+     "subtitle": "Urus SE Performante",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/homepage/2026/slider/09_10/slide2.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/homepage/2026/slider/09_10/slide2m.jpg",
+       "alt": "Automobili Lamborghini - Official Website | Lamborghini.com",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "ctas": [
+      {
+       "label": "DISCOVER MORE",
+       "href": "https://www.lamborghini.com/en-en/news/lamborghini-urus-se-performante-the-super-suv-at-its-peak",
+       "external": true,
+       "style": "primary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "smartTitle",
+   "title": "Models",
+   "ctas": [
+    {
+     "label": "Discover all Models",
+     "href": "/models",
+     "external": false,
+     "style": "tertiary"
+    }
+   ]
+  },
+  {
+   "type": "familiesGallery",
+   "title": "Models",
+   "items": [
+    {
+     "type": "familiesGalleryFamilyObject",
+     "title": "Revuelto",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/revuelto/revuelto_center_light.svg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/revuelto/revuelto_center_light_m.svg",
+       "alt": "Automobili Lamborghini - Official Website | Lamborghini.com",
+       "w": null,
+       "h": null
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Explore the model",
+       "href": "/models/revuelto-models/revuelto-sv",
+       "external": false,
+       "style": "accent"
+      },
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32006-20111/MBV-21717-2027",
+       "external": true,
+       "style": "tertiary"
+      }
+     ],
+     "items": [
+      {
+       "type": "familiesGalleryModelObject",
+       "title": "Revuelto SV",
+       "subtitle": "The quantum of driving",
+       "images": [
+        {
+         "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/Revuelto%20PM-familyChooser.png",
+         "mobile": null,
+         "alt": "Revuelto SV",
+         "w": 1800,
+         "h": 520
+        }
+       ],
+       "ctas": [
+        {
+         "label": "Explore the model",
+         "href": "/models/revuelto-models/revuelto-sv",
+         "external": false,
+         "style": "accent"
+        },
+        {
+         "label": "Start configuration",
+         "href": "https://configurator.lamborghini.com/configurator/model/32006-20111/MBV-21717-2027",
+         "external": true,
+         "style": "tertiary"
+        }
+       ]
+      },
+      {
+       "type": "familiesGalleryModelObject",
+       "title": "Revuelto",
+       "subtitle": "From now on",
+       "images": [
+        {
+         "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/models/revuelto/familyChooser-Revuelto_0.png",
+         "mobile": null,
+         "alt": "Revuelto",
+         "w": 1350,
+         "h": 390
+        }
+       ],
+       "ctas": [
+        {
+         "label": "Explore the model",
+         "href": "/models/revuelto-models/revuelto",
+         "external": false,
+         "style": "accent"
+        },
+        {
+         "label": "Start configuration",
+         "href": "https://configurator.lamborghini.com/configurator/configuration/ePl9IIpV1dNdcoMgEAfwq-QCmUqaJvrIhwgGDILGDnfp3Qu70HYmmT50-pLMPvxm1yjg37sNW3bbH8i5OdVX-b39nCmyj_a1uZCXps4fnIgkx92ZNPlg5dtpl39dPt3BkaOD_A2OT6lAYkwFGlwqkGpTobpUWVvTpwIRskG6h-3QbJDPYbuRVFlRL6mSRuqlVQgfEJHGiBAVfYUqF8dL7dgROow7HLFIEZxOBdcKz_Bf3Dt8lqCmYsVrxPVa4RGS8QL-BR0KfMWqJ8BCcT1y0_MKqNuRkVUoxKDKUpUwFR5Hhm3YMXzCjlViohmeBxwFtmAn9OXOoddlpMQMxxuMLKPrWrDwindc_MZxp5YyT5zMYsKNKr8pyx3TK6jX5mxfUevcapDVk8_fqDXczfMBpGk7HEGhbz3cz_Gl60xWlLZZ-l8-x7_m8n_S-EzZe77IPUjaz3zdp-o-Nx-fRIs-rQ/exterior?lang=eng&country=it&env=envstudionewday",
+         "external": true,
+         "style": "tertiary"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "familiesGalleryFamilyObject",
+     "title": "Urus",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/urus/urus_center_light.svg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/urus/urus_center_light_m.svg",
+       "alt": "Automobili Lamborghini - Official Website | Lamborghini.com",
+       "w": null,
+       "h": null
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Explore the models",
+       "href": "/models/urus",
+       "external": false,
+       "style": "accent"
+      },
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24717-2027",
+       "external": true,
+       "style": "tertiary"
+      }
+     ],
+     "items": [
+      {
+       "type": "familiesGalleryModelObject",
+       "title": "Urus SE Performante",
+       "subtitle": "Urus at its peak",
+       "images": [
+        {
+         "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/Urus%20SE%20Performante-familyChooser_v3.png",
+         "mobile": null,
+         "alt": "Automobili Lamborghini - Official Website | Lamborghini.com",
+         "w": 1800,
+         "h": 520
+        }
+       ],
+       "ctas": [
+        {
+         "label": "Explore the model",
+         "href": "/models/urus/urus-se-performante",
+         "external": true,
+         "style": "accent"
+        },
+        {
+         "label": "Start configuration",
+         "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24727-2027",
+         "external": true,
+         "style": "tertiary"
+        }
+       ]
+      },
+      {
+       "type": "familiesGalleryModelObject",
+       "title": "Urus SE",
+       "subtitle": "Dare to live more",
+       "images": [
+        {
+         "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/models/urus/models_urus_se.png",
+         "mobile": null,
+         "alt": "Automobili Lamborghini - Official Website | Lamborghini.com",
+         "w": 1350,
+         "h": 390
+        }
+       ],
+       "ctas": [
+        {
+         "label": "Explore the model",
+         "href": "/models/urus/urus-se",
+         "external": false,
+         "style": "accent"
+        },
+        {
+         "label": "Start configuration",
+         "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24717-2027",
+         "external": true,
+         "style": "tertiary"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "familiesGalleryFamilyObject",
+     "title": "Temerario",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/temerario/temerario_center_light.svg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/loghi/temerario/temerario_center_light_m.svg",
+       "alt": "Automobili Lamborghini - Official Website | Lamborghini.com",
+       "w": null,
+       "h": null
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Explore the model",
+       "href": "/models/temerario",
+       "external": false,
+       "style": "accent"
+      },
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32007-20111/MBV-20007-2027",
+       "external": true,
+       "style": "tertiary"
+      }
+     ],
+     "items": [
+      {
+       "type": "familiesGalleryModelObject",
+       "title": "Temerario",
+       "subtitle": "You can't hide who you are",
+       "images": [
+        {
+         "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/models/temerario/familyChooser-Temerario_0.png",
+         "mobile": null,
+         "alt": "Temerario",
+         "w": 1350,
+         "h": 390
+        }
+       ],
+       "ctas": [
+        {
+         "label": "Explore the model",
+         "href": "/models/temerario",
+         "external": false,
+         "style": "accent"
+        },
+        {
+         "label": "Start configuration",
+         "href": "https://configurator.lamborghini.com/configurator/model/32007-20111/MBV-20007-2027",
+         "external": true,
+         "style": "tertiary"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "banner",
+   "title": "Dealer Locator",
+   "variant": "slim",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/banner_locator/banner-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/banner_locator/banner-mobile.jpg",
+     "alt": "Automobili Lamborghini - Official Website | Lamborghini.com, follow, Automobili Lamborghini - Official Website | Lamborghini.com",
+     "w": 2160,
+     "h": 533
+    }
+   ],
+   "ctas": [
+    {
+     "label": "FIND YOUR DEALER",
+     "href": "https://www.lamborghini.com/en-en/dealerships",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "modelsChooser",
+   "items": [
+    {
+     "type": "modelChooserObject",
+     "title": "Revuelto SV",
+     "subtitle": "Configure your",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_chooser/revuelto/revuelto-sv/Revuelto%20PM-modelChooser-desktop.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_chooser/revuelto/revuelto-sv/Revuelto%20PM-modelChooser-mobile.png",
+       "alt": "Revuelto SV",
+       "w": 3240,
+       "h": 1230
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32006-20111/MBV-21717-2027",
+       "external": true,
+       "style": "accent"
+      }
+     ]
+    },
+    {
+     "type": "modelChooserObject",
+     "title": "Urus SE Performante",
+     "subtitle": "Configure your",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/Urus%20SE%20Performante-modelChooser-desktop_v2.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/urus/Urus%20SE%20Performante-modelChooser-mobile_v2.png",
+       "alt": "Automobili Lamborghini - Official Website | Lamborghini.com",
+       "w": 3240,
+       "h": 1230
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24727-2027",
+       "external": true,
+       "style": "accent"
+      }
+     ]
+    },
+    {
+     "type": "modelChooserObject",
+     "title": "Temerario",
+     "subtitle": "Configure your",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/model_chooser/model_chooser_temerario.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/model_chooser/model_chooser_temerario_m.png",
+       "alt": "Temerario",
+       "w": 2430,
+       "h": 923
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32007-20111/MBV-20007-2027",
+       "external": true,
+       "style": "accent"
+      }
+     ]
+    },
+    {
+     "type": "modelChooserObject",
+     "title": "Revuelto",
+     "subtitle": "Configure your",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/model_chooser/model_chooser_revuelto.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/model_chooser/model_chooser_revuelto_m.png",
+       "alt": "Revuelto",
+       "w": 2430,
+       "h": 923
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/configuration/ePl9IIpV1dNdcoMgEAfwq-QCmUqaJvrIhwgGDILGDnfp3Qu70HYmmT50-pLMPvxm1yjg37sNW3bbH8i5OdVX-b39nCmyj_a1uZCXps4fnIgkx92ZNPlg5dtpl39dPt3BkaOD_A2OT6lAYkwFGlwqkGpTobpUWVvTpwIRskG6h-3QbJDPYbuRVFlRL6mSRuqlVQgfEJHGiBAVfYUqF8dL7dgROow7HLFIEZxOBdcKz_Bf3Dt8lqCmYsVrxPVa4RGS8QL-BR0KfMWqJ8BCcT1y0_MKqNuRkVUoxKDKUpUwFR5Hhm3YMXzCjlViohmeBxwFtmAn9OXOoddlpMQMxxuMLKPrWrDwindc_MZxp5YyT5zMYsKNKr8pyx3TK6jX5mxfUevcapDVk8_fqDXczfMBpGk7HEGhbz3cz_Gl60xWlLZZ-l8-x7_m8n_S-EzZe77IPUjaz3zdp-o-Nx-fRIs-rQ/exterior?lang=eng&country=it&env=envstudionewday",
+       "external": true,
+       "style": "accent"
+      }
+     ]
+    },
+    {
+     "type": "modelChooserObject",
+     "title": "Urus SE",
+     "subtitle": "Configure your",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/model_chooser/model_chooser_urus_se.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/model_chooser/model_chooser_urus_se_m.png",
+       "alt": "Urus SE",
+       "w": 2430,
+       "h": 923
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32005-20111/MBV-24717-2027",
+       "external": true,
+       "style": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "smartTitle",
+   "title": "News Lamborghini world",
+   "ctas": [
+    {
+     "label": "Read more",
+     "href": "/news",
+     "external": false,
+     "style": "tertiary"
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "date": "4 September 2026",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "date": "1 September 2026",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "date": "27 August 2026",
+     "ts": 1787806800
+    },
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+     "text": "An exclusive configuration pays tribute to Italian craftsmanship, design and identity at Monterey Car Week",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_24_temerario_tricolore/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-tricolore-a-celebration-of-italian-excellence",
+     "date": "24 August 2026",
+     "ts": 1787572800
+    },
+    {
+     "type": "newsCard",
+     "title": "Past Meets Future During Monterey Car Week",
+     "text": "Record-breaking gathering of 43 Miuras honors the model’s 60th anniversary as the brand showcases the ultimate in Lamborghini performance",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/cover.jpg",
+       "mobile": null,
+       "alt": "Past Meets Future During Monterey Car Week",
+       "w": 2880,
+       "h": 1800
+      }
+     ],
+     "href": "/news/Past-Meets-Future-During-Monterey-Car-Week",
+     "date": "17 August 2026",
+     "ts": 1786971600
+    },
+    {
+     "type": "newsCard",
+     "title": "Automobili Lamborghini Holds World Debut of Revuelto SV at The Quail",
+     "text": "Limited to 1,963 units, the Revuelto SV is the fastest accelerating and  most powerful production Lamborghini ever built.",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_17_quail/cover_1.jpg",
+       "mobile": null,
+       "alt": "Automobili Lamborghini Holds World Debut of Revuelto SV at The Quail",
+       "w": 2880,
+       "h": 1800
+      }
+     ],
+     "href": "/news/Automobili-Lamborghini-Holds-World-Debut-of-Revuelto-SV-at-The-Quail",
+     "date": "15 August 2026",
+     "ts": 1786773600
+    },
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Revuelto SV: The Quantum of Driving",
+     "text": "Lamborghini unveils the latest heir to the legendary SV lineage: a 1,065 CV V12 hybrid that redefines the boundaries of driving emotion.",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_14_revuelto_sv/cover1.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Revuelto SV: The Quantum of Driving",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/Lamborghini-Revuelto-SV-The-Quantum-of-Driving",
+     "date": "14 August 2026",
+     "ts": 1786723200
+    },
+    {
+     "type": "newsCard",
+     "title": "Monterey Car Week: A Stage for Lamborghini Legends",
+     "text": "A journey that began in 1998 and has featured Lamborghini world premieres for the past decade",
+     "label": "NEWS",
+     "variant": "normal",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_10_monterey_week/cover_0.jpg",
+       "mobile": null,
+       "alt": "Monterey Car Week: A Stage for Lamborghini Legends",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/monterey-car-week-a-stage-for-lamborghini-legends",
+     "date": "10 August 2026",
+     "ts": 1786341600
+    }
+   ]
+  },
+  {
+   "type": "paragraphs"
+  }
+ ]
+}

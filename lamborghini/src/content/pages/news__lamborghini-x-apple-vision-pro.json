@@ -1,0 +1,233 @@
+{
+ "route": "/news/lamborghini-x-apple-vision-pro",
+ "kind": "pageNews",
+ "title": "Lamborghini x Apple Vision Pro",
+ "description": "Explore automotive masterpieces in a whole new way with the Lamborghini app for Apple Vision Pro.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/cover.jpg",
+ "date": "7 July 2026",
+ "disclaimer": "<ul><li>Revuelto: Combined energy consumption: 4,7 kWh/100 Km plus 15 l/100km; Combined CO2 emissions: 350 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 17,9 l/100km; CO2 class with discharged battery: G</li><li>Temerario: Combined energy consumption: 6,4 kWh/100 Km plus 11,2 l/100km; Combined CO2 emissions: 272 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 14 l/100km; CO2 class with discharged battery: G</li><li>Urus SE, Urus SE Performante: Combined energy consumption: 21,4 kWh/100 Km plus 5,71 l/100km; Combined CO2 emissions: 140 g/km; Combined CO2 efficiency class: E; Combined fuel consumption with discharged battery: 12,9 l/100km; CO2 class with discharged battery: G; Urus SE Performante: Under approval, not available for sale</li></ul>",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Lamborghini x Apple Vision Pro",
+   "text": "Explore automotive masterpieces in a whole new way with the Lamborghini app for Apple Vision Pro.",
+   "label": "NEWS",
+   "date": "7 July 2026",
+   "variant": "normal",
+   "tags": [
+    "Corporate"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/cover.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p><strong>Explore automotive masterpieces in a whole new way with the Lamborghini app for Apple Vision Pro. </strong></p><p>The new release leverages spatial computing technology to take you on an exclusive, highly immersive digital journey. Experience Lamborghini’s unmistakable craftsmanship and cutting-edge technology in never-before-seen detail thanks to Apple Vision Pro’s ultra-high-resolution displays.</p>"
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Go beyond bodywork to the heart of your favorite vehicles, watch 3D streamlines flow over the car’s silhouette to illustrate innovative aerodynamics, view original sketches and learn about behind-the-scenes happenings from the experts at Centro Stile, and listen to the iconic engines through Spatial Audio.<br><br>At launch, the Lamborghini app features four recent masterpieces from the lineup: Temerario, Revuelto, Urus SE, and the new Urus SE Performante. Just unveiled, Urus SE Performante is available for thorough exploration in the app before its worldwide physical debut at Goodwood Festival of Speed in West Sussex, England. Go beneath the carbon fiber skin and discover the technical soul of Lamborghini’s latest super SUV.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/apple_vision_01.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/apple_vision_02.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p><em>“Apple Vision Pro allows us to share the raw emotion and engineering brilliance of Lamborghini in a way that feels completely natural, yet utterly magical”</em> said Tim Bravo, Director of Communications at Automobili Lamborghini.<br><br>The Lamborghini app for Apple Vision Pro is now available to download on the App Store. Don’t miss out on this exclusive opportunity to experience new Lamborghini thrills.</p>"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s3.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s4.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s5.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s6.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s7.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s8.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s9.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s10.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s11.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/gallery/s12.jpg",
+     "mobile": null,
+     "alt": "Lamborghini x Apple Vision Pro",
+     "w": 2560,
+     "h": 1460
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

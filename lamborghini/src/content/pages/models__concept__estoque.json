@@ -1,0 +1,90 @@
+{
+ "route": "/models/concept/estoque",
+ "kind": "pageModelDetail",
+ "title": "Lamborghini Estoque | Lamborghini.com",
+ "description": "Lamborghini Estoque: technical specifications for this Lamborghini concept (with only one specimen built). Discover performance and interior/exterior pictures",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/og_image/estoque_og.jpg",
+ "date": null,
+ "disclaimer": "The vehicle shown is a concept car that is not available as a production vehicle",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "Concept car",
+     "subtitle": "Estoque",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/estoque/hero/hero1-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/estoque/hero/hero1-mobile.jpg",
+       "alt": "Lamborghini Estoque | Lamborghini.com",
+       "w": 2160,
+       "h": 1350
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Performance",
+   "text": "<p>The Estoque concept car is a four-door super sports car that enhances the tradition of the brand with totally new versatility. Suited for daily driving, it is the perfect match for a multi-faceted lifestyle.<br>Conceptually speaking, the Estoque expresses the idea of a Lamborghini which is both a top-class super sports car and a highly practical GT.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/estoque/img_txt/Img1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Estoque | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Design",
+   "text": "<p>The Estoque is a car with unique, unmistakable style. A long wheelbase, wide track and oversize wheels - combined with a low silhouette and a bold appearance - express the typical creativity of the Lamborghini style applied to a groundbreaking concept sedan.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/estoque/img_txt/Img2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Estoque | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/estoque/gallery/gallery1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/estoque/gallery/gallery1-mobile.jpg",
+     "alt": "Lamborghini Estoque | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Company",
+     "subtitle": "Automobili Lamborghini",
+     "href": "https://www.lamborghini.com/en-en/company-old",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/estoque/cross/company.png",
+       "mobile": null,
+       "alt": "Lamborghini Estoque | Lamborghini.com",
+       "w": 2880,
+       "h": 1921
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

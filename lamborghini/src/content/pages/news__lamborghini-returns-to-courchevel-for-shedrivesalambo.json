@@ -1,0 +1,207 @@
+{
+ "route": "/news/lamborghini-returns-to-courchevel-for-shedrivesalambo",
+ "kind": "pageNews",
+ "title": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+ "description": "A drifting Lamborghini Temerario pays tribute to female leadership and the art of performance",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/cover.jpg",
+ "date": "17 December 2025",
+ "disclaimer": "Energy consumption (weighted combined): 4,3-6,4 kWh/100 Km plus 10,3-11,2 l/100km; CO2 emissions (weighted combined): 252-272 g/km; CO2 class (weighted combined): G; CO2 class with discharged battery: G; Fuel consumption with discharged battery (combined): 14 l/100km",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+   "text": "A drifting Lamborghini Temerario pays tribute to female leadership and the art of performance",
+   "label": "NEWS",
+   "date": "17 December 2025",
+   "variant": "normal",
+   "tags": [
+    "Events",
+    "TEMERARIO"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/cover.jpg",
+     "mobile": null,
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Automobili Lamborghini returned to one of the world’s largest linked ski areas, Les Trois Vallées, in the French Alps for the third European edition of #SheDrivesaLambo. The special rendezvous brought together bold and inspirational women for a two-day experience designed to explore the Lamborghini Temerario’s performance – both on road and drifting on snow – alongside the brand’s commitment to the topic and the multifaceted strength of the women shaping the future. Hosted at Le K2 Palace, the event immersed guests in a narrative of empowerment, sharing, innovation, and Italian excellence.<br><br><em>“Lamborghini is more than just a symbol of power and luxury, it’s a brand that stands for pushing boundaries and redefining expectations,”</em> said Stephan Winkelmann, Chairman and CEO of Automobili Lamborghini. <em>“With #SheDrivesaLambo, we demonstrate our commitment to diversity and inclusivity and showcase how our brand resonates with women who are as bold and uncompromising as our cars.”</em><br><br>This year’s edition embraced the theme <em>“Horizon”</em>: a concept chosen to symbolize clarity, elevation, and the instinct to push beyond the expected. The horizon within the #SheDrivesaLambo concept is depicted not as a limit but as an invitation; a line that sharpens as one rises, a metaphor for the women who define the initiative – leaders who move with intention, cultivate perspective, and transcend traditional boundaries. The alpine setting of Courchevel, with its vast openness and shifting light, offered the ideal stage for this narrative, echoing the idea that <em>“true performance is not about numbers; itis about elevating oneself</em> – and others – <em>to reach new heights.”</em></p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/c1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/c2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/c3.jpg",
+     "mobile": null,
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>At the heart of the edition stood the Lamborghini Temerario. Its all-new 4.0-liter twin-turbo V8 paired with three electric motors delivers over 920 CV, demonstrating how Lamborghini interprets electrification: not as compromise, but as a performance amplifier, while preserving the unmistakable emotional engagement that characterizes every Lamborghini. The route through Les Trois Vallées was designed to express the full dynamic spectrum of the Temerario: flowing mountain passes, technical switchbacks, and high-altitude straights offering a clear sense of the model’s agility, usability, and elevated driving precision. Mid-route, a panoramic viewpoint amplified the sense of horizon expansion at the core of the #SheDrivesaLambo narrative. The journey continued on a dedicated ice track, where participants experienced drifting sessions led by Lamborghini’s professional drivers—a direct demonstration of how hybrid technology and the dedicated drift mode enhance control, responsiveness, and driving enjoyment even in low-grip environments, placing fun-to-drive at the forefront.<br><br>#SheDrivesaLambo offered a 360-degree immersion into the Italian super sports brand, including a deep dive into the hybrid masterpieces manufactured in Sant’Agata Bolognese, and featuring a series of unique experiences such as engaging dialogues with both a Lamborghini female expert in technology as well as a professional extreme-expedition explorer and mountaineer.<br><br>Set against the breathtaking backdrop of the French Alps, guests experienced first-hand the exhilaration of driving Temerario, Lamborghini’s latest high-performance hybrid vehicle. The experience was also an opportunity to highlight Lamborghini’s ongoing commitment to diversity, cultural awareness, continuous training, equality, and the courage to go beyond: beyond stereotypes, supporting strong women, challenging the status quo, and persevering for the best. The event featured engaging dialogues with Daniela De Vivo, Project Leader of Whole Vehicle Development at Lamborghini, and Anja Blancha, record-breaking mountaineer and explorer whose achievements include summiting K2 without supplemental oxygen and completing a solo unsupported expedition to the South Pole.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/c4.jpg",
+     "mobile": null,
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/c5.jpg",
+     "mobile": null,
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Lamborghini engineer Daniela De Vivo spoke about the challenges female engineers often face, from feeling lonely during the journey to transforming obstacles into opportunities and earning the esteem of colleagues, while becoming role models for the next generation of women engineers. <em>“As a woman representing a small field in the automotive sector, doing my dream job every day, I couldn’t be happier to share my experiences and receive valuable feedback from empowered and courageous women,”</em> Daniela said. <em>“It’s inspiring to see women with different backgrounds—from automotive to architecture, to fashion and the media industry—challenging the status quo and shaping the future each in their unique way. I am proud to be part of this journey, and I hope to see even more women in engineering, pushing the boundaries of what’s possible.”</em><br><br>Hosted at Le K2 Palace, one of Courchevel’s most prestigious luxury hotels where bespoke hospitality reflected Lamborghini’s dedication to the best in refined sophistication, the program immersed guests in a world where craftsmanship, exclusivity, and curated detail shape every moment. The hotel’s warm, Himalaya inspired refinement and panoramic views aligned authentically with the spirit of this year’s theme: a physical and symbolic ascent into spaces that allow purpose, vision, and leadership to expand.<br><br>Beyond performance and innovation, the event reaffirmed the essence of #SheDrivesaLambo: a platform dedicated to spotlighting stories of leadership, talent, and resilience, and a continuous commitment to women who lead with conviction, embrace authenticity, navigate complexity with intention, and continuously reshape the world around them. The combination of high-altitude driving, meaningful dialogues, and the enveloping luxury of Le K2 Palace created a setting where courage and clarity could coexist, mirroring the very attributes that define both Lamborghini and the women celebrated through the initiative.<br><br>#SheDrivesaLambo demonstrates Automobili Lamborghini’s ongoing efforts to challenge outdated perceptions and promote greater diversity within the automotive industry. It stands as a clear expression of the company’s commitment to advancing gender equality - a mission still in progress, yet one that grows stronger through shared determination.<br><br>She leads. She drives. She elevates the horizon. <strong>#ShedrivesaLambo</strong>.</p>"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s1m.jpg",
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s2m.jpg",
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s3.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s3m.jpg",
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s4.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s4m.jpg",
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s5.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/s5m.jpg",
+     "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "TEMERARIO"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "TEMERARIO"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Events",
+      "TEMERARIO"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

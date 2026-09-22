@@ -1,0 +1,136 @@
+{
+ "route": "/news/lamborghini-revuelto-na63-tribute-north-america",
+ "kind": "pageNews",
+ "title": "Lamborghini Revuelto NA63: Tribute to North America",
+ "description": "Automobili Lamborghini presents the Revuelto NA63, a limited-edition of its first V12 High Performance Electrified Vehicle (HPEV), created to celebrate the brand’s most important market.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_12_rev/cover.jpg",
+ "date": "12 May 2026",
+ "disclaimer": "Energy consumption (weighted combined): 4,7 kWh/100 Km plus 15 l/100km; CO2 emissions (weighted combined): 350 g/km; CO2 class (weighted combined): G; CO2 class with discharged battery: G; Fuel consumption with discharged battery (combined): 17,9 l/100km",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Lamborghini Revuelto NA63: Tribute to North America",
+   "text": "Automobili Lamborghini presents the Revuelto NA63, a limited-edition of its first V12 High Performance Electrified Vehicle (HPEV), created to celebrate the brand’s most important market.",
+   "label": "NEWS",
+   "date": "12 May 2026",
+   "variant": "normal",
+   "tags": [
+    "Revuelto"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_12_rev/cover.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Revuelto NA63: Tribute to North America",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Automobili Lamborghini presents the Revuelto NA63, a limited-edition of its first V12 High Performance Electrified Vehicle (HPEV), created to celebrate the brand’s most important market: North America. Produced in just 63 units, all destined for the United States and Canada, the Revuelto NA63 pays tribute to a number that is deeply embedded in Lamborghini’s DNA. The number 63 recalls the year 1963, when Ferruccio Lamborghini founded the company, and gains further significance in 2026, marking the 63<sup>rd</sup> anniversary of the brand.<br><br>The Revuelto NA63 stands out through a distinctive livery specifically developed to reflect both Lamborghini heritage and the cultural identity of North America. The exterior features bi-color stripes running across the front hood, complemented by coordinated accents on the side skirts, front splitter profiles, and rear diffuser wing elements, creating a cohesive and dynamic visual signature.<br><br>The first of four available configurations presents a Blu Marinus bodywork, enhanced by front stripes in Rosso (Red) Mut and Bianco (White) Monocerus Matt. This tri-color combination is a tribute to the United States flag (Red, White and Blue), while the dual-stripe motif also recalls the Canadian flag (Red and White). Rosso Mut accents are echoed across additional exterior details, including the front splitter profile, the side skirts, and the rear diffuser wing profiles, reinforcing the car’s bold and recognizable character.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_12_rev/c1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Revuelto NA63: Tribute to North America",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_12_rev/c2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Revuelto NA63: Tribute to North America",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Customers can further personalize their Revuelto NA63 by selecting one of three alternative color configurations: Grigio Serget bodywork with Blu Royal and Bianco Monocerus accents; Bianco Sideralis bodywork with Rosso Mars and Blu Royal details on the hood, echoing the colors of the United States flag; Grigio Acheso bodywork with Nero Nemesis and Arancio Xanto accents.<br><br>The Revuelto represents a benchmark in its segment, combining the iconic naturally aspirated Lamborghini V12 engine with a hybrid system delivering a total output of 1,015 CV and 807 Nm of torque. This translates into outstanding performance, with acceleration from 0 to 100 km/h in just 2.5 seconds and a top speed exceeding 350 km/h, redefining performance, driving dynamics, and efficiency. The NA63 edition retains the full technical architecture of the Revuelto, preserving its cutting-edge hybrid powertrain, advanced aerodynamics, and innovative chassis technologies.<br><br>With the Revuelto NA63, Lamborghini celebrates not only a milestone anniversary but also the strength of its connection with North America — a market that continues to play a pivotal role in the brand’s global success.</p>"
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Revuelto"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Revuelto"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Revuelto"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

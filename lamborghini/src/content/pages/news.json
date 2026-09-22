@@ -1,0 +1,775 @@
+{
+ "route": "/news",
+ "kind": "pageNewsList",
+ "title": "Lamborghini world",
+ "description": "All the latest news from Lamborghini.com with articles, facts, and the latest updates from the Lamborghini world",
+ "ogImage": null,
+ "date": null,
+ "disclaimer": null,
+ "blocks": [
+  {
+   "type": "newsList",
+   "title": "Lamborghini world",
+   "subtitle": "News",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "4 September 2026",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "1 September 2026",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "27 August 2026",
+     "ts": 1787806800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-temerario-tricolore-a-celebration-of-italian-excellence",
+     "title": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+     "text": "An exclusive configuration pays tribute to Italian craftsmanship, design and identity at Monterey Car Week",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_24_temerario_tricolore/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario Tricolore: a celebration of Italian excellence",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "24 August 2026",
+     "ts": 1787572800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Past-Meets-Future-During-Monterey-Car-Week",
+     "title": "Past Meets Future During Monterey Car Week",
+     "text": "Record-breaking gathering of 43 Miuras honors the model’s 60th anniversary as the brand showcases the ultimate in Lamborghini performance",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_18_recap/cover.jpg",
+       "mobile": null,
+       "alt": "Past Meets Future During Monterey Car Week",
+       "w": 2880,
+       "h": 1800
+      }
+     ],
+     "date": "17 August 2026",
+     "ts": 1786971600
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Automobili-Lamborghini-Holds-World-Debut-of-Revuelto-SV-at-The-Quail",
+     "title": "Automobili Lamborghini Holds World Debut of Revuelto SV at The Quail",
+     "text": "Limited to 1,963 units, the Revuelto SV is the fastest accelerating and  most powerful production Lamborghini ever built.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_17_quail/cover_1.jpg",
+       "mobile": null,
+       "alt": "Automobili Lamborghini Holds World Debut of Revuelto SV at The Quail",
+       "w": 2880,
+       "h": 1800
+      }
+     ],
+     "date": "15 August 2026",
+     "ts": 1786773600
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Lamborghini-Revuelto-SV-The-Quantum-of-Driving",
+     "title": "Lamborghini Revuelto SV: The Quantum of Driving",
+     "text": "Lamborghini unveils the latest heir to the legendary SV lineage: a 1,065 CV V12 hybrid that redefines the boundaries of driving emotion.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_14_revuelto_sv/cover1.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Revuelto SV: The Quantum of Driving",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "14 August 2026",
+     "ts": 1786723200
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/monterey-car-week-a-stage-for-lamborghini-legends",
+     "title": "Monterey Car Week: A Stage for Lamborghini Legends",
+     "text": "A journey that began in 1998 and has featured Lamborghini world premieres for the past decade",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_10_monterey_week/cover_0.jpg",
+       "mobile": null,
+       "alt": "Monterey Car Week: A Stage for Lamborghini Legends",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "10 August 2026",
+     "ts": 1786341600
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-revenue-grows-first-half-2026",
+     "title": "Lamborghini: revenue grows in the first half of 2026",
+     "text": "Lamborghini closes the first half with revenue up 7.4% compared with the same period in 2025",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini: revenue grows in the first half of 2026",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "29 July 2026",
+     "ts": 1785304800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-appoints-francesco-milicia-marketing-director",
+     "title": "Lamborghini appoints Francesco Milicia as Marketing Director",
+     "text": "Milicia will lead the brand’s global marketing strategy, further strengthening its positioning",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_23_milicia/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini appoints Francesco Milicia as Marketing Director",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "23 July 2026",
+     "ts": 1784786400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/revuelto-impavido-inspired-bushido",
+     "title": "Revuelto Impavido: Inspired by Bushido",
+     "text": "A Japan-exclusive series of 25 individually numbered Revuelto super sports cars celebrates Lamborghini's 25th anniversary in the Japanese market",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_20_revuelto/coversito.jpg",
+       "mobile": null,
+       "alt": "Revuelto Impavido: Inspired by Bushido",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "21 July 2026",
+     "ts": 1784620800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/temerario-ad-personam-sportiness-meets-italian-tailoring",
+     "title": "Temerario Ad Personam: Sportiness Meets Italian Tailoring",
+     "text": "Two bespoke Temerario cars celebrates the encounter between Italian craftsmanship, Alta moda and performance",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_15_tailoring/cover.jpg",
+       "mobile": null,
+       "alt": "Temerario Ad Personam: Sportiness Meets Italian Tailoring",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "15 July 2026",
+     "ts": 1784102400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-x-apple-vision-pro",
+     "title": "Lamborghini x Apple Vision Pro",
+     "text": "Explore automotive masterpieces in a whole new way with the Lamborghini app for Apple Vision Pro.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_07_apple_vision/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini x Apple Vision Pro",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "7 July 2026",
+     "ts": 1783418400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/“esperienza-lamborghini”-world-behind-wheel",
+     "title": "“Esperienza Lamborghini”: the world from behind the wheel",
+     "text": "Twenty-two events across five continents: in 2026, the program takes Lamborghini cars and owners to some of the most spectacular corners of the planet",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_29_world/cover.jpg",
+       "mobile": null,
+       "alt": "“Esperienza Lamborghini”: the world from behind the wheel",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "29 June 2026",
+     "ts": 1782720000
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Christian-Mastro-Named-CEO-of-Lamborghini-America",
+     "title": "Christian Mastro Named CEO of Lamborghini America",
+     "text": "Leveraging more than 20 years of experience in the global luxury automotive industry, Mastro brings strong leadership expertise and deep brand knowledge to his new position.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_23_mastro/cover%20%2824%29.jpg",
+       "mobile": null,
+       "alt": "Christian Mastro Named CEO of Lamborghini America",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "26 June 2026",
+     "ts": 1782464400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Lamborghini-Publishes-2025-Sustainability-Report",
+     "title": "Lamborghini Publishes 2025 Sustainability Report",
+     "text": "Automobili Lamborghini presents its Sustainability Report for 2025, the second chapter in a reporting journey launched last year and now consolidated as a tool for dialogue with stakeholders.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_25_sostenibilit%C3%A0/cover%20%2828%29.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Publishes 2025 Sustainability Report",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "25 June 2026",
+     "ts": 1782360000
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Lamborghini-Miura-from-super-sports-icon-to-gaming-protagonist",
+     "title": "Lamborghini Miura: from super sports icon to gaming protagonist",
+     "text": "From the road to virtual worlds: sixty years of allure, innovation and passion",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_18_miura/cover%20%2821%29.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Miura: from super sports icon to gaming protagonist",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "18 June 2026",
+     "ts": 1781762400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Lamborghini-Opens-New-Dealership-in-Knokke",
+     "title": "Lamborghini Opens New Dealership in Knokke",
+     "text": "The new showroom on Belgium’s North Sea coast expands Lamborghini’s Belgian presence beyond Brussels and Antwerp.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_12_knokke/cover%20%2820%29.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Opens New Dealership in Knokke",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "12 June 2026",
+     "ts": 1781262000
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Benny-Benassi-at-Lamborghini-Arena",
+     "title": "Benny Benassi at Lamborghini Arena",
+     "text": "Delivering performance everywhere in the world, but always Italian",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/COVER_NEWS%20LIST_1920x1080%20h.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/news/BDL_2737-News%20-%20Miami-inspired%20URUS%20SE%20at%20Art%20Basel%202024%20_0/BDL_NEWS%20LAMBORGHINI%20MIURA/BDL_11_06_26/COVER_NEWS%20LIST_1920x1080%20h.jpg",
+       "alt": "Benny Benassi at Lamborghini Arena",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "11 June 2026",
+     "ts": 1781164800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-fenomeno-wins-red-dot-best-best-2026",
+     "title": "Lamborghini Fenomeno wins the Red Dot: Best of the Best 2026",
+     "text": "The ‘hyper elegant’ design of the few-off Lamborghini earns one of the world’s most prestigious style awards",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_05_dot/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Fenomeno wins Red Dot: Best of the Best 2026",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "8 June 2026",
+     "ts": 1780898400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-and-xerjoff-launch-new-perfume-collection",
+     "title": "Lamborghini and Xerjoff launch a new perfume collection",
+     "text": "Three exclusive fragrances celebrate the meeting between haute perfumery and the automotive world",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/06_04_xerjoff/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini and Xerjoff launch a new perfume collection",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "4 June 2026",
+     "ts": 1780585200
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/automobili-lamborghini-motor-valley-fest-2026",
+     "title": "Automobili Lamborghini at Motor Valley Fest 2026",
+     "text": "The company showcases the new Urus SE “Tettonero” Capsule at the event dedicated to the excellence of Made in Italy",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_29_valley/cover.jpg",
+       "mobile": null,
+       "alt": "Automobili Lamborghini at Motor Valley Fest 2026",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "29 May 2026",
+     "ts": 1780041600
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Larissa-Iapichino-meets-Lamborghini-Temerario",
+     "title": "Larissa Iapichino meets Lamborghini Temerario",
+     "text": "Super sports athleticism is the perfect blend of beauty, adrenaline and lifestyle in  ‘The Moment Before Performance’, the new video from Lamborghini",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_27-larissa/cover%20%2816%29.jpg",
+       "mobile": null,
+       "alt": "Larissa Iapichino meets Lamborghini Temerario",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "27 May 2026",
+     "ts": 1779861600
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Esperienza-Terra-Sardegna_-a-journey-beyond-the-road",
+     "title": "Esperienza Terra Sardegna: a journey beyond the road",
+     "text": "From rugged terrains and raw nature to refined experiences, Lamborghini showcases the all-encompassing versatility and performance of the Urus SE",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_26-sardinia-urus/cover%20%2810%29.jpg",
+       "mobile": null,
+       "alt": "Esperienza Terra Sardegna: a journey beyond the road",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "26 May 2026",
+     "ts": 1779775200
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-temerario-adrenaline-patric-niederhauser",
+     "title": "Lamborghini Temerario: adrenaline with Patric Niederhauser",
+     "text": "The mountain roads near the Paul Ricard circuit become the perfect proving ground to experience Temerario",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_20_patric/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario: adrenaline with Patric Niederhauser",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "20 May 2026",
+     "ts": 1779285600
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/world-bee-day-automobili-lamborghini-confirms-its-commitment-sustainability",
+     "title": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+     "text": "The Sant’Agata Bolognese-based company continues its environmental biomonitoring project",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_19_bee/cover.jpg",
+       "mobile": null,
+       "alt": "On World Bee Day, Automobili Lamborghini confirms its commitment to sustainability",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "20 May 2026",
+     "ts": 1779256800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/automobili-lamborghini-takes-center-stage-dreamhack-atlanta",
+     "title": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+     "text": "From urban activations to immersive festival experiences, Lamborghini strengthens its presence within the global gaming and digital entertainment ecosystem",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_18_atlanta/coversito.jpg",
+       "mobile": null,
+       "alt": "Automobili Lamborghini takes center stage at DreamHack Atlanta",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "18 May 2026",
+     "ts": 1779098400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/macron-and-lamborghini-launch-new-activewear-collection",
+     "title": "Macron and Lamborghini Launch New Activewear Collection",
+     "text": "A high-performance collaboration redefining style in motion, blending technology, comfort and distinctive character",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_15_macron/cover.jpg",
+       "mobile": null,
+       "alt": "Macron and Lamborghini Launch New Activewear Collection",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "15 May 2026",
+     "ts": 1778824800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-receives-esg-recognition-dnv",
+     "title": "Lamborghini receives the ESG Recognition from DNV",
+     "text": "An achievement that establishes the Sant’Agata Bolognese-based company as a leading player in the automotive sector for its structured approach to sustainability.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_13_dnv/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini receives the ESG Recognition from DNV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "13 May 2026",
+     "ts": 1778652000
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-revuelto-na63-tribute-north-america",
+     "title": "Lamborghini Revuelto NA63: Tribute to North America",
+     "text": "Automobili Lamborghini presents the Revuelto NA63, a limited-edition of its first V12 High Performance Electrified Vehicle (HPEV), created to celebrate the brand’s most important market.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_12_rev/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Revuelto NA63: Tribute to North America",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "12 May 2026",
+     "ts": 1778590800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/Automobili-Lamborghini-and-Babolat-unveil-new-designs-of-the-BL",
+     "title": "Automobili Lamborghini and Babolat unveil new designs of the BL.001",
+     "text": "The iconic racket produced as a new edition, reimagined through an explosion of vibrant color.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/news/cover.jpg",
+       "mobile": null,
+       "alt": "Automobili Lamborghini and Babolat unveil new designs of the BL.001",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "5 May 2026",
+     "ts": 1777964400
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-partners-take-center-stage-arena-weekend",
+     "title": "Lamborghini partners take center stage at the Arena weekend",
+     "text": "From displays to immersive experiences, partners and licensees will make the Imola weekend even more dynamic and engaging",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/04_30_arena/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini partners take center stage at the Arena weekend",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "30 April 2026",
+     "ts": 1777536000
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-temerario-adventuring-edge",
+     "title": "Lamborghini Temerario: Adventuring on the edge",
+     "text": "“Only 30,000 days of life, and half of that asleep”. Explorer Mike Horn lives every day to the full: he is ‘Born Temerario’.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/04_27_edge/covern.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario: Adventuring on the edge",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "27 April 2026",
+     "ts": 1777291200
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-temerario-gt3-giving-adrenaline-racing-shape",
+     "title": "Lamborghini Temerario GT3: Giving Adrenaline a Racing Shape",
+     "text": "An exclusive insider perspective on the design evolution from the road-going Temerario to its GT3 racing derivative",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/04_08_gt3/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario GT3: Giving Adrenaline a Racing Shape",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "8 April 2026",
+     "ts": 1775656800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/driven-by-dreams",
+     "title": "Driven By Dreams",
+     "text": "Lamborghini cars have been inspiring children’s dreams all around the world since the very beginning.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/01_05_video/DrivenByDreams8_cover.jpg",
+       "mobile": null,
+       "alt": "Video: Driven By Dreams",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "5 January 2026",
+     "ts": 1767628800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/the-dinner-a-lamborghini-christmas-story",
+     "title": "The Dinner: A Lamborghini Christmas Story",
+     "text": "An intimate story showcasing the people of the Sant’Agata Bolognese company through the fragments of life that connect them",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/motorsport/news/2025/12_19_story/cover.jpg",
+       "mobile": null,
+       "alt": "The Dinner: A Lamborghini Christmas Story",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "19 December 2025",
+     "ts": 1766134800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-returns-to-courchevel-for-shedrivesalambo",
+     "title": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+     "text": "A drifting Lamborghini Temerario pays tribute to female leadership and the art of performance",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/12_17_she/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini returns to Courchevel for #SheDrivesaLambo",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "17 December 2025",
+     "ts": 1765980000
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/gender-equality-lamborghini-reconfirms-its-certification",
+     "title": "Gender equality: Lamborghini reconfirms its certification",
+     "text": "The certification, valid for a further three years, confirms the commitment of the Sant’Agata Bolognese-based company to inclusion and equal opportunities",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/11_27_gender_equality/cover.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/11_27_gender_equality/cover.jpg",
+       "alt": "Gender equality: Lamborghini reconfirms its certification",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "28 November 2025",
+     "ts": 1764324000
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/lamborghini-day-japan-fenomeno-and-revuelto-light-up-tokyo",
+     "title": "Lamborghini Day Japan: Fenomeno and Revuelto light up Tokyo",
+     "text": "Where performance meets passion in Japan — an extraordinary celebration of Lamborghini’s iconic supercars, powered by a spectacular parade of over 100 proud owners.",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/10_27_lamborghini_day_japan/cover_v3.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/10_27_lamborghini_day_japan/cover_v3.jpg",
+       "alt": "Lamborghini Day Japan: Fenomeno and Revuelto light up Tokyo",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "27 October 2025",
+     "ts": 1761580800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/the-lamborghini-hybrid-range-wins-at-the-2025-red-dot-awards",
+     "title": "The Lamborghini hybrid range wins at the 2025 Red Dot Awards",
+     "text": "Revuelto wins the prestigious Best of the Best award, while Urus SE and Temerario receive Red Dot Awards in the Product Design category",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/07_nuove_cover/cover_1.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/07_nuove_cover/cover_1.jpg",
+       "alt": "The Lamborghini hybrid range wins at the 2025 Red Dot Awards",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "date": "3 July 2025",
+     "ts": 1751527800
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/ruben-dias-and-revuelto-performance-and-precision",
+     "title": "Rúben Dias and Revuelto: performance and precision",
+     "text": "The talented football player makes every second count, on and off the pitch",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/05_13_dias/coverd.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/05_13_dias/coverm.jpg",
+       "alt": "Rúben Dias and Revuelto: performance and precision",
+       "w": 1586,
+       "h": 700
+      }
+     ],
+     "date": "13 May 2025",
+     "ts": 1747123200
+    },
+    {
+     "type": "newsCard",
+     "href": "/news/a-2024-full-of-awards-for-lamborghinis-new-hybrid-range",
+     "title": "A 2024 full of awards for Lamborghini's new hybrid range",
+     "text": "Revuelto, Urus SE and Temerario receive awards for design, performance and driving experience from the top automotive media",
+     "label": "NEWS",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/01_30_awards/_coverLamborghini%20the%20new%20hybrid%20range%20collects%20awards%20worldwide%20%284%29_edit.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2025/01_30_awards/cover_m.jpg",
+       "alt": "A 2024 full of awards for Lamborghini's new hybrid range",
+       "w": 5678,
+       "h": 4239
+      }
+     ],
+     "date": "30 January 2025",
+     "ts": 1738245600
+    }
+   ]
+  }
+ ]
+}

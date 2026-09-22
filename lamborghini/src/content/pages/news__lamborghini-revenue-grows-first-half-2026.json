@@ -1,0 +1,176 @@
+{
+ "route": "/news/lamborghini-revenue-grows-first-half-2026",
+ "kind": "pageNews",
+ "title": "Lamborghini: revenue grows in the first half of 2026",
+ "description": "Lamborghini closes the first half with revenue up 7.4% compared with the same period in 2025",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/cover.jpg",
+ "date": "29 July 2026",
+ "disclaimer": "<ul><li>Revuelto: Combined energy consumption: 4,7 kWh/100 Km plus 15 l/100km; Combined CO2 emissions: 350 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 17,9 l/100km; CO2 class with discharged battery: G</li><li>Temerario: Combined energy consumption: 6,4 kWh/100 Km plus 11,2 l/100km; Combined CO2 emissions: 272 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 14 l/100km; CO2 class with discharged battery: G</li><li>Urus SE: Combined energy consumption: 21,4 kWh/100 Km plus 5,71 l/100km; Combined CO2 emissions: 140 g/km; Combined CO2 efficiency class: E; Combined fuel consumption with discharged battery: 12,9 l/100km; CO2 class with discharged battery: G</li></ul>",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Lamborghini: revenue grows in the first half of 2026",
+   "text": "Lamborghini closes the first half with revenue up 7.4% compared with the same period in 2025",
+   "label": "NEWS",
+   "date": "29 July 2026",
+   "variant": "normal",
+   "tags": [
+    "Corporate"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/cover.jpg",
+     "mobile": null,
+     "alt": "Lamborghini: revenue grows in the first half of 2026",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>In the first six months of 2026 Automobili Lamborghini recorded revenue of €1.74 billion, up 7.4% compared with the same period in 2025, with 5,422 vehicles delivered: down 4.6% year on year. This result was achieved despite a complex global environment marked by significant geopolitical instability. Tariffs in the United States, the conflict in the Middle East, the overall performance of the luxury market in China and growing uncertainty in the European market led to a contraction of -7.7% in the relevant segment, against which the brand delivered a resilient performance.<br><br>Stephan Winkelmann, Chairman and CEO of Automobili Lamborghini, commented: <em>“Even amid growing disruption across global markets, Automobili Lamborghini has demonstrated its resilience by recording the highest revenue in its history. This strength stems from a unique business model built on exclusivity and brand value. Our priority is clear, to continue protecting and strengthening the brand’s positioning.”</em><br><br>Operating profit stood at €395 million with profitability of 22.7%, confirming the strength of the brand and the consistency of its sustainable growth strategy, despite continuing to be affected by external factors that influenced the entire six-month period.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/16-9.png",
+     "mobile": null,
+     "alt": "Lamborghini: revenue grows in the first half of 2026",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>Paolo Poma, Managing Director and CFO of Automobili Lamborghini, said: <em>“In the first half of the year, we achieved solid results despite a macroeconomic environment that remains volatile and challenging. The negative impact of higher US tariffs, introduced in 2025, together with adverse exchange-rate movements, affected performance without compromising the strength of the brand’s positioning among the leading players in the luxury sector.”</em><br><br>The first-half results reflect the contribution of the entire Sant’Agata Bolognese product range, now comprising Revuelto, Urus SE and Temerario. The start of Temerario deliveries in Q1 marked the full integration of the third product family into the brand’s product line-up, alongside continued strong demand for Revuelto and Urus SE. The order book remains robust, with a waiting time of approximately one year.<br><br>The second half of the year began with the launch of the Urus SE Performante, the most extreme expression of the Urus family and its performance-focused character. With this product debut opening the six-month period, the Sant’Agata Bolognese company looks ahead to the coming months with a clear understanding of an evolving international environment.</p>"
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/s1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/s1m.jpg",
+     "alt": "Lamborghini: revenue grows in the first half of 2026",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/s2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/s2m.jpg",
+     "alt": "Lamborghini: revenue grows in the first half of 2026",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/s3.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/s3m.jpg",
+     "alt": "Lamborghini: revenue grows in the first half of 2026",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/slide.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/c1.jpg",
+     "alt": "Lamborghini: revenue grows in the first half of 2026",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/slide1.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/c2.jpg",
+     "alt": "Lamborghini: revenue grows in the first half of 2026",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/slide2.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/07_29_grows/c3.jpg",
+     "alt": "Lamborghini: revenue grows in the first half of 2026",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "Corporate"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "route": "/models/concept/terzo-millennio",
+ "kind": "pageModelDetail",
+ "title": "Lamborghini Terzo Millennio | Lamborghini.com",
+ "description": "Lamborghini Terzo Millennio develops through 4 pillars: Energy, Innovation in Materials, Powertrain & Vehicle Architecture, Sound & Emotion",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/concept/terzo-millennio/header/header_Terzo-Millennio.jpg",
+ "date": null,
+ "disclaimer": "The vehicle shown is a concept car that is not available as a production vehicle",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "title": "Concept car",
+     "subtitle": "Terzo Millennio",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/hero/hero1-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/hero/hero1-mobile.jpg",
+       "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+       "w": 2160,
+       "h": 1350
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "The super sports car of the future",
+   "text": "<p>Automobili Lamborghini looks to the future with a visionary approach, carrying our core values to extremes. Dictating the requirements of the third millennium, the Terzo Millennio combines energy efficiency and innovative materials to forge a path in the electric super sports car segment, guaranteeing the purest driving experience.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/img_txt/Img1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/concept/terzo-millennio/terzo_mill_video.png",
+     "mobile": null,
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 1920,
+     "h": 1080
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/concept/terzo-millennio/terzo_mill_video.png",
+     "mobile": null,
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Energy",
+   "text": "<p>The power source is electricity instead of gasoline. Electrical systems are extremely efficient, allowing kinetic energy to be recovered to generate power. In order to exploit the opportunities offered by electric drivetrains, the battery system must be symmetrical and oriented toward power in order to ensure high levels of performance and the greatest possible level of energy regeneration. Lamborghini aims to develop an innovative supercapacitor that is able to fill the gap, in terms of energy density, with existing batteries.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/img_txt/Img2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Materials innovation",
+   "text": "<p>The design objectives include a reduction in weight and an increase in the availability of electrical energy through the use of composite structural materials for storing electricity, such as a rechargeable battery. The goal is to perfect nanomaterial technology, distributing nanocharges into the CFK panels that comprise the vehicle’s body and components, which will therefore act as electrical storage devices.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/img_txt/Img3.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Vehicle architecture and powertrain",
+   "text": "<p>Among the advantages of an electrical propulsion system is the possibility to power a system of electrical components through the use of cables. Lamborghini intends to exploit this opportunity to generate torque directly at the wheels. The challenge consists of creating a technology that allows the power density positioned inside the wheels to be increased to the level required by an all-wheel-drive super sports car, while simultaneously keeping unsprung mass under control.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/img_txt/Img4.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "Sound and emotion",
+   "text": "<p>The adoption of an electric drivetrain demands the creation of a new sonic signature to replace that of the current V12 engine. Thorough investigation is required to assess the advantages deriving from the new powertrain, while leaving behind no opportunity to generate a voice unique to  the Terzo Millennio. The visionary design is the fullest expression of a completely new technology, incorporating redesigned aerodynamics, architecture and powertrain. </p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/img_txt/Img5.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery1-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery1-mobile.jpg",
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery2-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery2-mobile.jpg",
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery3-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery3-mobile.jpg",
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery4-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery4-mobile.jpg",
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery5-desktop.jpg",
+     "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/gallery/gallery5-mobile.jpg",
+     "alt": "Lamborghini Terzo Millennio | Lamborghini.com",
+     "w": 2160,
+     "h": 1235
+    }
+   ]
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Company",
+     "subtitle": "Automobili Lamborghini",
+     "href": "https://www.lamborghini.com/en-en/company-old",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details/concept/terzo_millennio/cross/company.png",
+       "mobile": null,
+       "alt": "Lamborghini Terzo Millennio",
+       "w": 2880,
+       "h": 1921
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

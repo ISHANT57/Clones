@@ -1,0 +1,271 @@
+{
+ "route": "/models/revuelto-models",
+ "kind": "pageModelFamily",
+ "title": "Lamborghini Revuelto - Technical Specifications, Pictures, Videos",
+ "description": "Revuelto marks a new era for Lamborghini V12 super sports cars.",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/cover4.jpg",
+ "date": null,
+ "disclaimer": "<ul><li>Revuelto: Combined energy consumption: 4,7 kWh/100 Km plus 15 l/100km; Combined CO2 emissions: 350 g/km; Combined CO2 efficiency class: G; Combined fuel consumption with discharged battery: 17,9 l/100km; CO2 class with discharged battery: G; Revuelto SV: Under approval, not available for sale</li></ul>",
+ "blocks": [
+  {
+   "type": "heroBanner",
+   "items": [
+    {
+     "type": "heroBannerSlide",
+     "variant": "left",
+     "title": "Models",
+     "subtitle": "Revuelto",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/cover4.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/cover%20mobile1.jpg",
+       "alt": "Revuelto Models",
+       "w": 2880,
+       "h": 1800
+      }
+     ]
+    },
+    {
+     "type": "heroBannerSlide",
+     "variant": "left",
+     "title": "Models",
+     "subtitle": "Revuelto",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/cover1.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/cover%20mobile4.jpg",
+       "alt": "Revuelto Models",
+       "w": 2880,
+       "h": 1800
+      }
+     ]
+    },
+    {
+     "type": "heroBannerSlide",
+     "variant": "left",
+     "title": "Models",
+     "subtitle": "Revuelto",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/cover2.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/cover%20mobile3.jpg",
+       "alt": "Revuelto Models",
+       "w": 2880,
+       "h": 1800
+      }
+     ]
+    },
+    {
+     "type": "heroBannerSlide",
+     "variant": "left",
+     "title": "Models",
+     "subtitle": "Revuelto",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/cover3.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/cover%20mobile2.jpg",
+       "alt": "Revuelto Models",
+       "w": 2880,
+       "h": 1800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "text": "Revuelto marks a new era for Lamborghini V12 super sports cars. As the brand’s first High Performance Electrified Vehicle, it combines a naturally aspirated V12 engine with hybrid technology to deliver extraordinary performance, driving emotion and efficiency. The heir to a legendary lineage that began with the first 350GT and continues through Lamborghini’s most iconic V12 models, Revuelto redefines the future of the super sports car while staying true to the brand’s uncompromising DNA.",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/revuelto/logorevuelto.png",
+     "mobile": null,
+     "alt": "",
+     "w": 1200,
+     "h": 1200
+    }
+   ]
+  },
+  {
+   "type": "modelsChooser",
+   "items": [
+    {
+     "type": "modelChooserObject",
+     "title": "Revuelto SV",
+     "subtitle": "Configure your",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_sv/Revuelto%20SV-modelChooser-desktop.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_sv/Revuelto%20SV-modelChooser-mobile.png",
+       "alt": "Lamborghini Revuelto SV",
+       "w": 3240,
+       "h": 1230
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/model/32006-20111/MBV-21717-2027",
+       "external": true,
+       "style": "accent"
+      },
+      {
+       "label": "Explore the model",
+       "href": "/models/revuelto-models/revuelto-sv",
+       "external": false,
+       "style": "secondary"
+      }
+     ]
+    },
+    {
+     "type": "modelChooserObject",
+     "title": "Revuelto",
+     "subtitle": "Configure your",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/model_chooser/model_chooser_revuelto.png",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/homepage/model_chooser/model_chooser_revuelto_m.png",
+       "alt": "",
+       "w": 2430,
+       "h": 923
+      }
+     ],
+     "ctas": [
+      {
+       "label": "Start configuration",
+       "href": "https://configurator.lamborghini.com/configurator/configuration/ePl9IIpV1dNdcoMgEAfwq-QCmUqaJvrIhwgGDILGDnfp3Qu70HYmmT50-pLMPvxm1yjg37sNW3bbH8i5OdVX-b39nCmyj_a1uZCXps4fnIgkx92ZNPlg5dtpl39dPt3BkaOD_A2OT6lAYkwFGlwqkGpTobpUWVvTpwIRskG6h-3QbJDPYbuRVFlRL6mSRuqlVQgfEJHGiBAVfYUqF8dL7dgROow7HLFIEZxOBdcKz_Bf3Dt8lqCmYsVrxPVa4RGS8QL-BR0KfMWqJ8BCcT1y0_MKqNuRkVUoxKDKUpUwFR5Hhm3YMXzCjlViohmeBxwFtmAn9OXOoddlpMQMxxuMLKPrWrDwindc_MZxp5YyT5zMYsKNKr8pyx3TK6jX5mxfUevcapDVk8_fqDXczfMBpGk7HEGhbz3cz_Gl60xWlLZZ-l8-x7_m8n_S-EzZe77IPUjaz3zdp-o-Nx-fRIs-rQ/exterior?lang=eng&country=it&env=envstudionewday",
+       "external": true,
+       "style": "accent"
+      },
+      {
+       "label": "Explore the model",
+       "href": "/models/revuelto-models/revuelto",
+       "external": false,
+       "style": "secondary"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "inlineImageText",
+   "title": "DESIGN",
+   "text": "Revuelto expresses Lamborghini’s visionary approach to design, where performance, technology and emotion merge into a single form. Sculpted surfaces, sharp lines and a distinctive silhouette create an unmistakable presence, while every element is engineered to enhance aerodynamic efficiency and driving dynamics. Inspired by Lamborghini’s heritage and shaped for the future, Revuelto embodies the pure essence of the V12 super sports car.",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/img.jpg",
+     "mobile": null,
+     "alt": "Models Revuelto",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "gallery",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/gallery/img1.jpg",
+     "mobile": null,
+     "alt": "Revuelto",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/gallery/img7.jpg",
+     "mobile": null,
+     "alt": "Revuelto",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/gallery/img9.jpg",
+     "mobile": null,
+     "alt": "Revuelto",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/gallery/img8.jpg",
+     "mobile": null,
+     "alt": "Revuelto",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/gallery/img6.jpg",
+     "mobile": null,
+     "alt": "Revuelto",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/gallery/img2.jpg",
+     "mobile": null,
+     "alt": "Revuelto",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/gateway-models/revuelto_models/gallery/img3.jpg",
+     "mobile": null,
+     "alt": "Revuelto",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/revuelto/sliden1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Revuelto",
+     "w": 2560,
+     "h": 1440
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_family/revuelto/sliden2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Revuelto",
+     "w": 2560,
+     "h": 1440
+    }
+   ]
+  },
+  {
+   "type": "smartTitle",
+   "title": "Discover more about Lamborghini"
+  },
+  {
+   "type": "crosslinksEndPage",
+   "items": [
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "PRE-OWNED",
+     "subtitle": "YOUR NEXT LAMBORGHINI",
+     "href": "/models/pre-owned",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/preowned.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/preowned_m.jpg",
+       "alt": "",
+       "w": 972,
+       "h": 900
+      }
+     ]
+    },
+    {
+     "type": "crosslinksEndPageObject",
+     "title": "Ad personam",
+     "subtitle": "Make it unique make it yours",
+     "href": "https://www.lamborghini.com/en-en/customization",
+     "images": [
+      {
+       "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/crosslink-adpersonam-desktop.jpg",
+       "mobile": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/gateway_models/crosslink-adpersonam-mobile.jpg",
+       "alt": "",
+       "w": 972,
+       "h": 900
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

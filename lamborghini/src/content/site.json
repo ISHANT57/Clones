@@ -1,0 +1,645 @@
+{
+ "logo": "/mirror/sites/it-en/files/DAM/lamborghini/logos/2024/03_26/logo_header_01.svg",
+ "menu": [
+  {
+   "title": "Models",
+   "href": "/models",
+   "children": [
+    {
+     "title": "Temerario",
+     "href": "/models/temerario",
+     "image": {
+      "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/temerario/menu-temerario.png",
+      "mobile": null,
+      "alt": "Temerario | Lamborghini.com",
+      "w": 1968,
+      "h": 765
+     },
+     "specs": [
+      {
+       "k": "MAX POWER (combined ICE+EE)",
+       "v": "920 CV"
+      },
+      {
+       "k": "MAX. SPEED",
+       "v": "343 km/h"
+      },
+      {
+       "k": "0-100 km/h",
+       "v": "2.7 s"
+      }
+     ]
+    },
+    {
+     "title": "Revuelto",
+     "href": "/models/revuelto-models",
+     "children": [
+      {
+       "title": "Revuelto SV",
+       "href": "/models/revuelto-models/revuelto-sv",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/revuelto/Revuelto%20SV-menu.png",
+        "mobile": null,
+        "alt": "Revuelto SV | Lamborghini.com",
+        "w": 1968,
+        "h": 764
+       },
+       "specs": [
+        {
+         "k": "POWER (combined ICE+EE)",
+         "v": "1015 CV"
+        },
+        {
+         "k": "MAX. SPEED",
+         "v": ">348 km/h"
+        },
+        {
+         "k": "0-100 km/h",
+         "v": "2.5 s"
+        }
+       ]
+      },
+      {
+       "title": "Revuelto",
+       "href": "/models/revuelto-models/revuelto",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/revuelto/menu-revuelto.png",
+        "mobile": null,
+        "alt": "Revuelto | Lamborghini.com",
+        "w": 1968,
+        "h": 765
+       },
+       "specs": [
+        {
+         "k": "POWER (combined ICE+EE)",
+         "v": "1015 CV"
+        },
+        {
+         "k": "MAX. SPEED",
+         "v": ">350 km/h"
+        },
+        {
+         "k": "0-100 km/h",
+         "v": "2.5 s"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Urus",
+     "href": "/models/urus",
+     "children": [
+      {
+       "title": "Urus SE Performante",
+       "href": "/models/urus/urus-se-performante",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/urus/Urus%20SE%20Performante-menu_v2.png",
+        "mobile": null,
+        "alt": "Urus SE Performante | Lamborghini.com",
+        "w": 1968,
+        "h": 762
+       },
+       "specs": [
+        {
+         "k": "POWER (combined ICE+EE)",
+         "v": "800 CV / 588 kW"
+        },
+        {
+         "k": "MAX. SPEED",
+         "v": "312 km/h"
+        },
+        {
+         "k": "0-100 km/h",
+         "v": "3.4s"
+        }
+       ]
+      },
+      {
+       "title": "Urus SE",
+       "href": "/models/urus/urus-se",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/urus/menu-urusse.png",
+        "mobile": null,
+        "alt": "Lamborghini Urus SE | Lamborghini.com",
+        "w": 1968,
+        "h": 765
+       },
+       "specs": [
+        {
+         "k": "POWER (combined ICE+EE)",
+         "v": "800 CV / 588 kW"
+        },
+        {
+         "k": "MAX. SPEED",
+         "v": "312 km/h"
+        },
+        {
+         "k": "0-100 km/h",
+         "v": "3.4s"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pre-Owned",
+     "href": "/models/pre-owned"
+    },
+    {
+     "title": "Few-off",
+     "href": "/models/few-off",
+     "children": [
+      {
+       "title": "Fenomeno Roadster",
+       "href": "/models/few-off/fenomeno-roadster",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-fenomenoroadster.png",
+        "mobile": null,
+        "alt": "Lamborghini Fenomeno Roadster | Lamborghini.com",
+        "w": 1968,
+        "h": 762
+       }
+      },
+      {
+       "title": "Fenomeno",
+       "href": "/models/few-off/fenomeno",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-fenomeno.png",
+        "mobile": null,
+        "alt": "Lamborghini Fenomeno | Lamborghini.com",
+        "w": 1968,
+        "h": 762
+       }
+      },
+      {
+       "title": "Countach LPI 800-4",
+       "href": "/models/few-off/countach-lpi-800-4",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-countach.png",
+        "mobile": null,
+        "alt": "Lamborghini Countach LPI 800-4 | Lamborghini.com",
+        "w": 1968,
+        "h": 765
+       },
+       "specs": [
+        {
+         "k": "POWER (CV) / POWER (KW)",
+         "v": "814 CV / 599 kW"
+        },
+        {
+         "k": "MAX. SPEED",
+         "v": "355 km/h"
+        },
+        {
+         "k": "0-100 km/h",
+         "v": "2.8 s"
+        }
+       ]
+      },
+      {
+       "title": "Sián Roadster",
+       "href": "/models/few-off/sian-roadster",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-sianroadster.png",
+        "mobile": null,
+        "alt": "Lamborghini Sián Roadster",
+        "w": 1968,
+        "h": 762
+       },
+       "specs": [
+        {
+         "k": "POWER (CV) / POWER (KW)",
+         "v": "819 CV / 602 kW"
+        },
+        {
+         "k": "MAX. SPEED",
+         "v": ">350 km/h"
+        },
+        {
+         "k": "0-100 km/h",
+         "v": "2.9 s"
+        }
+       ]
+      },
+      {
+       "title": "Sián FKP 37",
+       "href": "/models/few-off/sian-fkp-37",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-sian.png",
+        "mobile": null,
+        "alt": "Lamborghini SIÁN FKP 37 | Lamborghini.com",
+        "w": 1968,
+        "h": 762
+       },
+       "specs": [
+        {
+         "k": "POWER (CV) / POWER (KW)",
+         "v": "819 CV / 602 kW"
+        },
+        {
+         "k": "MAX. SPEED",
+         "v": ">350 km/h"
+        },
+        {
+         "k": "0-100 km/h",
+         "v": "2.8 s"
+        }
+       ]
+      },
+      {
+       "title": "Sesto Elemento",
+       "href": "https://www.lamborghini.com/en-en/history/few-off/sesto-elemento",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-sestoelemento.png",
+        "mobile": null,
+        "alt": "Lamborghini Sesto Elemento",
+        "w": 1968,
+        "h": 762
+       }
+      },
+      {
+       "title": "Centenario Roadster",
+       "href": "https://www.lamborghini.com/en-en/history/few-off/centenario-roadster",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-centenarioroadster.png",
+        "mobile": null,
+        "alt": "Lamborghini Centenario Roadster | Lamborghini.com",
+        "w": 1968,
+        "h": 764
+       }
+      },
+      {
+       "title": "Centenario",
+       "href": "https://www.lamborghini.com/en-en/history/few-off/centenario",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-centenario.png",
+        "mobile": null,
+        "alt": "Centenario | Lamborghini.com",
+        "w": 1968,
+        "h": 762
+       }
+      },
+      {
+       "title": "Veneno Roadster",
+       "href": "https://www.lamborghini.com/en-en/history/few-off/veneno-roadster",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-venenoroadster.png",
+        "mobile": null,
+        "alt": "Lamborghini Veneno Roadster | Lamborghini.com",
+        "w": 1968,
+        "h": 762
+       }
+      },
+      {
+       "title": "Veneno",
+       "href": "https://www.lamborghini.com/en-en/history/few-off/veneno",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-veneno.png",
+        "mobile": null,
+        "alt": "Veneno | Lamborghini.com",
+        "w": 1968,
+        "h": 762
+       }
+      },
+      {
+       "title": "Reventón Roadster",
+       "href": "https://www.lamborghini.com/en-en/history/few-off/reventon-roadster",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-reventonroadster.png",
+        "mobile": null,
+        "alt": "Lamborghini Reventón Roadster | Lamborghini.com",
+        "w": 1968,
+        "h": 762
+       }
+      },
+      {
+       "title": "Reventón",
+       "href": "https://www.lamborghini.com/en-en/history/few-off/reventon",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/few-off/menu-reventon.png",
+        "mobile": null,
+        "alt": "Lamborghini Reventon",
+        "w": 1968,
+        "h": 762
+       }
+      }
+     ]
+    },
+    {
+     "title": "Concept",
+     "href": "/models/concept",
+     "children": [
+      {
+       "title": "Terzo Millennio",
+       "href": "/models/concept/terzo-millennio",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/concept/menu-terzomillennio.png",
+        "mobile": null,
+        "alt": "Terzo Millennio",
+        "w": 1968,
+        "h": 762
+       }
+      },
+      {
+       "title": "Asterion",
+       "href": "/models/concept/asterion",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/concept/menu-asterion.png",
+        "mobile": null,
+        "alt": "Asterion",
+        "w": 1968,
+        "h": 765
+       }
+      },
+      {
+       "title": "Estoque",
+       "href": "/models/concept/estoque",
+       "image": {
+        "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/0_facelift_2025/menu_models/concept/menu-estoque.png",
+        "mobile": null,
+        "alt": "Estoque",
+        "w": 1968,
+        "h": 762
+       }
+      }
+     ]
+    },
+    {
+     "title": "Customization",
+     "href": "https://www.lamborghini.com/en-en/customization"
+    },
+    {
+     "title": "Accessories",
+     "href": "https://www.lamborghini.com/en-en/accessories"
+    }
+   ]
+  },
+  {
+   "title": "Ownership",
+   "href": "https://www.lamborghini.com/en-en/ownership",
+   "children": [
+    {
+     "title": "Connectivity",
+     "href": "https://www.lamborghini.com/en-en/ownership/connectivity"
+    },
+    {
+     "title": "Unica",
+     "href": "https://www.lamborghini.com/en-en/ownership/unica"
+    },
+    {
+     "title": "Mobility Program",
+     "href": "https://www.lamborghini.com/en-en/ownership/defeat-time/mobility-program"
+    },
+    {
+     "title": "Classics",
+     "href": "https://www.lamborghini.com/en-en/ownership/classics"
+    },
+    {
+     "title": "Defeat Time",
+     "href": "https://www.lamborghini.com/en-en/ownership/defeat-time"
+    },
+    {
+     "title": "Service",
+     "href": "https://www.lamborghini.com/en-en/ownership/defeat-time/service"
+    },
+    {
+     "title": "Recall Campaign",
+     "href": "https://www.lamborghini.com/en-en/ownership/recall-campaign"
+    }
+   ]
+  },
+  {
+   "title": "Dealerships",
+   "href": "https://www.lamborghini.com/en-en/dealerships"
+  },
+  {
+   "title": "Beyond",
+   "href": "https://www.lamborghini.com/en-en/beyond"
+  },
+  {
+   "title": "Company",
+   "href": "https://www.lamborghini.com/en-en/company",
+   "children": [
+    {
+     "title": "Corporate Governance",
+     "href": "https://www.lamborghini.com/en-en/company/corporate-governance"
+    },
+    {
+     "title": "Financials",
+     "href": "https://www.lamborghini.com/en-en/financials"
+    },
+    {
+     "title": "Sustainability",
+     "href": "https://www.lamborghini.com/en-en/company/sustainability"
+    },
+    {
+     "title": "Careers",
+     "href": "https://www.lamborghini.com/en-en/company/careers"
+    }
+   ]
+  },
+  {
+   "title": "Motorsport",
+   "href": "https://www.lamborghini.com/en-en/motorsport",
+   "children": [
+    {
+     "title": "GTP",
+     "href": "https://www.lamborghini.com/en-en/motorsport/gtp",
+     "children": [
+      {
+       "title": "SC63",
+       "href": "https://www.lamborghini.com/en-en/motorsport/gtp/sc63"
+      }
+     ]
+    },
+    {
+     "title": "Super Trofeo",
+     "href": "https://www.lamborghini.com/en-en/motorsport/super-trofeo",
+     "children": [
+      {
+       "title": "Super Trofeo Asia",
+       "href": "https://www.lamborghini.com/en-en/motorsport/super-trofeo/asia"
+      },
+      {
+       "title": "Super Trofeo Europe",
+       "href": "https://www.lamborghini.com/en-en/motorsport/super-trofeo/europe"
+      },
+      {
+       "title": "Super Trofeo North America",
+       "href": "https://www.lamborghini.com/en-en/motorsport/super-trofeo/north-america"
+      },
+      {
+       "title": "Super Trofeo World Finals",
+       "href": "https://www.lamborghini.com/en-en/motorsport/super-trofeo/grand-finals"
+      },
+      {
+       "title": "Calendar and Results",
+       "href": "https://www.lamborghini.com/en-en/motorsport/super-trofeo/calendar-%26-results"
+      }
+     ]
+    },
+    {
+     "title": "GT3",
+     "href": "https://www.lamborghini.com/en-en/motorsport/gt3"
+    },
+    {
+     "title": "Motorsport Models",
+     "href": "https://www.lamborghini.com/en-en/motorsport/motorsport-models",
+     "children": [
+      {
+       "title": "Temerario GT3",
+       "href": "https://www.lamborghini.com/en-en/motorsport/motorsport-models/temerario-gt3"
+      },
+      {
+       "title": "Huracán GT3 EVO2",
+       "href": "https://www.lamborghini.com/en-en/motorsport/motorsport-models/huracan-gt3-evo2"
+      },
+      {
+       "title": "Huracán Super Trofeo EVO2",
+       "href": "https://www.lamborghini.com/en-en/motorsport/motorsport-models/hurac%C3%A1n-super-trofeo-evo2"
+      },
+      {
+       "title": "SC18 Alston",
+       "href": "https://www.lamborghini.com/en-en/motorsport/motorsport-models/sc18-alston"
+      },
+      {
+       "title": "Essenza SCV12",
+       "href": "https://www.lamborghini.com/en-en/motorsport/motorsport-models/essenza-scv12"
+      },
+      {
+       "title": "SC20",
+       "href": "https://www.lamborghini.com/en-en/motorsport/motorsport-models/sc20"
+      },
+      {
+       "title": "Heritage",
+       "href": "https://www.lamborghini.com/en-en/motorsport/motorsport-models/heritage"
+      }
+     ]
+    },
+    {
+     "title": "Drivers",
+     "href": "https://www.lamborghini.com/en-en/motorsport/drivers"
+    },
+    {
+     "title": "Motorsport News",
+     "href": "https://www.lamborghini.com/en-en/motorsport/news"
+    },
+    {
+     "title": "Esports",
+     "href": "https://fastforworld.lamborghini.com/esports"
+    }
+   ]
+  },
+  {
+   "title": "Museum",
+   "href": "https://www.lamborghini.com/en-en/museum"
+  },
+  {
+   "title": "Store",
+   "href": "https://www.lamborghini.com/en-en/store"
+  },
+  {
+   "title": "News",
+   "href": "/news"
+  }
+ ],
+ "footerMenu": [
+  {
+   "title": "Company",
+   "href": "https://www.lamborghini.com/en-en/company"
+  },
+  {
+   "title": "Sustainability",
+   "href": "https://www.lamborghini.com/en-en/sustainability"
+  },
+  {
+   "title": "Cookie settings",
+   "href": "#onetrust-settings"
+  },
+  {
+   "title": "Financials",
+   "href": "https://www.lamborghini.com/en-en/financials"
+  },
+  {
+   "title": "Media Center",
+   "href": "https://media.lamborghini.com/english"
+  },
+  {
+   "title": "Sitemap",
+   "href": "https://www.lamborghini.com/en-en/sitemap"
+  },
+  {
+   "title": "Careers",
+   "href": "https://www.lamborghini.com/en-en/careers"
+  },
+  {
+   "title": "Recall Campaign",
+   "href": "https://www.lamborghini.com/en-en/ownership/recall-campaign"
+  },
+  {
+   "title": "Privacy & Legal",
+   "href": "https://www.lamborghini.com/en-en/privacy-legal"
+  },
+  {
+   "title": "Newsletter",
+   "href": "https://newsletter.lamborghini.com/en"
+  },
+  {
+   "title": "Contact us",
+   "href": "https://www.lamborghini.com/en-en/contact-us"
+  },
+  {
+   "title": "Accessibility",
+   "href": "https://www.lamborghini.com/en-en/accessibility"
+  }
+ ],
+ "social": [
+  {
+   "title": "Instagram",
+   "href": "https://www.instagram.com/lamborghini/?hl=en"
+  },
+  {
+   "title": "Threads",
+   "href": "https://www.threads.net/@lamborghini"
+  },
+  {
+   "title": "Facebook",
+   "href": "https://www.facebook.com/Lamborghini/"
+  },
+  {
+   "title": "Youtube",
+   "href": "https://www.youtube.com/channel/UC9DXZC8BCDOW6pYAQKgozqw"
+  },
+  {
+   "title": "Twitter",
+   "href": "https://twitter.com/Lamborghini"
+  },
+  {
+   "title": "TikTok",
+   "href": "https://www.tiktok.com/@lamborghini?lang=en"
+  },
+  {
+   "title": "Linkedin",
+   "href": "https://www.linkedin.com/company/automobili-lamborghini-s-p-a-"
+  },
+  {
+   "title": "WEIBO",
+   "href": "https://weibo.com/lamborghinichina?is_all=1"
+  },
+  {
+   "title": "Youku",
+   "href": "http://i.youku.com/i/UMjg0MDg1ODMy"
+  },
+  {
+   "title": "Wechat",
+   "href": "https://www.lamborghini.com/en-en/wechat"
+  },
+  {
+   "title": "Discord",
+   "href": "https://discord.gg/vet6ZBjpFd"
+  }
+ ],
+ "footerNote": "<p>This site is protected by reCAPTCHA and the <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a> and <a href=\"https://policies.google.com/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Terms of Service</a> of Google apply.<br><br>Copyright © 2026 Automobili Lamborghini S.p.A. a c<span>ompany with sole shareholder subject to the management and coordination of AUDI AG.</span><br>All rights reserved. VAT no. IT 00591801204<br><br>WARNING ABOUT ILLEGAL OFFERS OF ALLEGED SHARES OF AUTOMOBILI LAMBORGHINI S.P.A.<br>Automobili Lamborghini S.p.A. got the notice that several third parties across different countries are allegedly offering shares in Automobili Lamborghini S.p.A. These offers are unlawful and originate neither from Volkswagen Aktiengesellschaft nor from any of its subsidiaries.</p>",
+ "disclaimer": "The consumption and emissions values in the website refer to your geographical IP. This value might be unrealistic if you navigate using VPN or if the position of your Internet provider is imprecise. If you believe you are incorrectly geolocalized, contact your dealer to get valid consumption and emissions information in your area."
+}

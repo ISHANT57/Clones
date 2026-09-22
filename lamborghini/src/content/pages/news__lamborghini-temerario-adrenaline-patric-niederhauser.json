@@ -1,0 +1,149 @@
+{
+ "route": "/news/lamborghini-temerario-adrenaline-patric-niederhauser",
+ "kind": "pageNews",
+ "title": "Lamborghini Temerario: adrenaline with Patric Niederhauser",
+ "description": "The mountain roads near the Paul Ricard circuit become the perfect proving ground to experience Temerario",
+ "ogImage": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_20_patric/cover.jpg",
+ "date": "20 May 2026",
+ "disclaimer": "Energy consumption (weighted combined): 4,3-6,4 kWh/100 Km plus 10,3-11,2 l/100km; CO2 emissions (weighted combined): 252-272 g/km; CO2 class (weighted combined): G; CO2 class with discharged battery: G; Fuel consumption with discharged battery (combined): 14 l/100km",
+ "blocks": [
+  {
+   "type": "newsBasics",
+   "title": "Lamborghini Temerario: adrenaline with Patric Niederhauser",
+   "text": "The mountain roads near the Paul Ricard circuit become the perfect proving ground to experience Temerario",
+   "label": "NEWS",
+   "date": "20 May 2026",
+   "variant": "normal",
+   "tags": [
+    "TEMERARIO"
+   ],
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_20_patric/cover.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Temerario: adrenaline with Patric Niederhauser",
+     "w": 1920,
+     "h": 1080
+    }
+   ],
+   "ctas": [
+    {
+     "label": "Media contents",
+     "href": "https://media.lamborghini.com/english",
+     "external": true,
+     "style": "primary"
+    }
+   ]
+  },
+  {
+   "type": "videoWithPreview",
+   "video": true,
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_20_patric/snap.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Temerario: adrenaline with Patric Niederhauser",
+     "w": 1920,
+     "h": 1080
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>The mountain roads near the Paul Ricard circuit become the perfect proving ground to experience Temerario, the ‘fuoriclasse’ that redefines the concept of performance and driving pleasure.<br><br>In this setting, Patric Niederhauser, Lamborghini Squadra Corse factory driver, guides us through the philosophy of a super sports car conceived and engineered to deliver pure emotion on the road and to compete at the highest level of grand touring racing in its GT3 version.</p>",
+   "images": [
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_20_patric/c1.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Temerario: adrenaline with Patric Niederhauser",
+     "w": 1200,
+     "h": 1000
+    },
+    {
+     "src": "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/news/2026/05_20_patric/c2.jpg",
+     "mobile": null,
+     "alt": "Lamborghini Temerario: adrenaline with Patric Niederhauser",
+     "w": 1200,
+     "h": 1000
+    }
+   ]
+  },
+  {
+   "type": "paragraphs",
+   "text": "<p>At the heart of it all is the new 4.0-liter twin-turbo V8 developed in Sant’Agata Bolognese, capable of delivering extremely high torque from low revs up to 10,000 rpm. <em>“Just when you think it’s time to shift up, it keeps going and going. Those are the moments when the goosebumps truly kick in”</em>, says the driver behind the wheel.<br><br>Temerario combines extreme performance and driving pleasure, through advanced driving dynamics. <em>“What makes it unique is that every input has an immediate response. You don’t need to think : there is a connection between you and the car,”</em> concludes Patric.</p>"
+  },
+  {
+   "type": "newsList",
+   "title": "RELATED NEWS",
+   "tags": [],
+   "items": [
+    {
+     "type": "newsCard",
+     "title": "Lamborghini Temerario joins the Italian State Police fleet",
+     "text": "A continuing collaboration spanning more than twenty years, uniting automotive technology and civic commitment",
+     "label": "NEWS",
+     "date": "4 September 2026",
+     "variant": "normal",
+     "tags": [
+      "TEMERARIO"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_04_police/cover.jpg",
+       "mobile": null,
+       "alt": "Lamborghini Temerario joins the Italian State Police fleet",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/lamborghini-temerario-joins-italian-state-police-fleet",
+     "ts": 1788530400
+    },
+    {
+     "type": "newsCard",
+     "title": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+     "text": "The Super Veloce lineage has shaped Lamborghini history,  from Miura SV to Revuelto SV",
+     "label": "NEWS",
+     "date": "1 September 2026",
+     "variant": "normal",
+     "tags": [
+      "TEMERARIO"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/09_01_sv/rev2/cover.jpg",
+       "mobile": null,
+       "alt": "Super Veloce: 55 years of history from Miura SV to Revuelto SV",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/super-veloce-55-years-of-history-from-miura-sv-to-revuelto-sv",
+     "ts": 1788242400
+    },
+    {
+     "type": "newsCard",
+     "title": "Inspired by Performance. Built for parents",
+     "text": "Automobili Lamborghini and Silver Cross launch a limited edition stroller inspired by Lamborghini design",
+     "label": "NEWS",
+     "date": "27 August 2026",
+     "variant": "normal",
+     "tags": [
+      "TEMERARIO"
+     ],
+     "images": [
+      {
+       "src": "/mirror/sites/it-en/files/DAM/lamborghini/news/2026/08_27_parenthood/cover.jpg",
+       "mobile": null,
+       "alt": "Inspired by Performance. Built for parents",
+       "w": 1920,
+       "h": 1080
+      }
+     ],
+     "href": "/news/inspired-by-performance-built-for-parents",
+     "ts": 1787806800
+    }
+   ]
+  }
+ ]
+}
